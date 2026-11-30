@@ -19,8 +19,6 @@ description: "Scambio, relazione, contatto, contagio"
 
 <div class="turno s-paolo" markdown>
 
-<span class="tc">0:01:04</span>
-
 <a id="p1"></a><span class="chi">Paolo Marcucci</span> Buonasera a tutti, grazie di essere qui, grazie di essere tornati a questa nuova edizione. Siamo alla quarta; gli anni passati facevamo sempre sei serate, quest’anno ne abbiamo aggiunta una – appunto novembre, che di solito non facevamo. Il calendario del 2013 prevede due serate a metà mese, al contrario della tradizione, che era sempre l’ultimo giovedì. Il programma l’avete visto per mail o sulle locandine; l’unica eccezione è aprile, perché andiamo a martedì 23: il 25, ultimo giovedì del mese, non era praticabile.
 
 <div class="riquadro" markdown>
@@ -71,19 +69,13 @@ GIOVEDÌ 30-5-2013
 
 </div>
 
-<span class="tc">0:02:17</span>
-
 <a id="p8"></a>Prima di parlare del cibo, che è l’argomento di stasera, due parole sulle due uscite che pensiamo di fare anche quest’anno – viaggi culturali, come li abbiamo definiti, sempre legati ai temi delle serate. Una a Milano, al Museo del Novecento, che avevamo in programma la settimana scorsa e che abbiamo dovuto spostare a dicembre o a gennaio; l’altra a Roma in primavera, fra marzo e aprile, con un percorso ancora da definire. Vi terremo informati. Approfitto per farvi salutare dal professor Lorenzo Poggi, qui accanto a me.
 
 </div>
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">0:03:22</span>
-
 <a id="p9"></a><span class="chi">Lorenzo Poggi</span> Grazie, e di nuovo buonasera. Mi fa molto piacere rivedere alcuni di voi e conoscerne altri; mi fa piacere soprattutto che siate così assidui e frequentiate un discorso come il nostro, quello della filosofia, che non è molto attuale ma che in fondo rappresenta la nostra tradizione: dalla Grecia in poi, un atteggiamento non ideologico, razionale, volto alla scoperta di ciò che si può dimostrare, di ciò che è legato alla ragione e che riguarda la nostra vita quotidiana – non troppo lontano da essa, ma che tenta di darle una spiegazione e un’interpretazione al di là della tradizione religiosa o mitica. Questa affezione al ragionamento distingue da sempre la nostra cultura, e mi sembra un atteggiamento essenziale di fronte ai problemi del nostro tempo.
-
-<span class="tc">0:04:55</span>
 
 <a id="p10"></a>A Milano vedremo probabilmente il Museo del Novecento, perché ci permette un discorso sull’arte del Novecento legato alla storia ma anche alla nostra attualità. Il viaggio a Roma toccherà più punti della città, con un po’ di visita turistica letta però con gli occhiali della filosofia. Vedremo anche qualcosa di particolare: Madama Lucrezia, una delle statue parlanti di Roma, quella dei pettegolezzi. E poi i papi: metà sono sepolti in San Pietro, l’altra metà altrove, e quasi nessuno va a vedere quelle tombe – noi faremo visita a quell’altra metà, anche per par condicio. Da Trevi ci sposteremo al Pantheon, a piazza Navona; se ci riesce andremo a vedere il museo delle anime del purgatorio – è rimasto, anche se il Limbo è stato soppresso. E faremo una cosa importantissima: vedremo Caravaggio, con un discorso sull’arte e sulla visione della religione. Re Enrico IV a un certo punto vuole certe rappresentazioni nella chiesa di San Luigi dei Francesi, proprio per rendere evidente che è diventato cattolico e ha rinunciato al calvinismo: «Parigi val bene una messa».
 
@@ -91,23 +83,15 @@ GIOVEDÌ 30-5-2013
 
 <div class="turno s-paolo" markdown>
 
-<span class="tc">0:07:46</span>
-
 <a id="p11"></a><span class="chi">Paolo Marcucci</span> Ho visto sul Corriere della Sera una pubblicità della sua fondazione, *Convivio. A tavola tra cibo e sapere*, che parla proprio di convivio, di serate sul cibo e sulla mente. Mi ha colpito: vuol dire che lo spirito del tempo l’abbiamo colto, che anche altrove si fanno serate come le nostre.
 
 ![Immagine 1 – Il cibo](img/001.jpg){ loading=lazy style="width:49%" }
-
-<span class="tc">0:08:09</span>
 
 <a id="p12"></a>Il cibo è sempre stato un problema per l’uomo: o per la fame, o perché oggi magari mangiamo troppo. Non in tutto il mondo, però: l’ultimo indice globale della fame, presentato a Milano in ottobre, mostra vaste aree ancora colorate di rosso e di arancione.
 
 ![Immagine 2 – Il cibo](img/002.jpg){ loading=lazy style="width:59%" }
 
-<span class="tc">0:08:54</span>
-
 <a id="p13"></a>Il cibo ha avuto un effetto profondo sul nostro modo di agire e di pensare, in positivo e in negativo. Da qui il titolo della serata, *Il cibo e il contagio*. Contagio in senso cattivo: le malattie trasmesse attraverso il cibo – il morbo della mucca pazza, l’aviaria, il colera, la brucellosi, l’epatite A, l’AIDS nei paesi più poveri, dove il cibo viene premasticato. Ma c’è stato anche il contagio positivo, lo scambio con le altre persone e con le altre esperienze: i pomodori (dal Cile e dall’Ecuador), le patate (dal Centro America), il caffè (forse dall’Etiopia), senza i quali non avremmo molte delle nostre pietanze; e di conseguenza anche la produzione dell’arte e della cultura.
-
-<span class="tc">0:09:57</span>
 
 <a id="p14"></a>Affronteremo il tema da più angolazioni: quello che appare oggi nella vita quotidiana, il punto di vista filosofico – e qui abbiamo il nostro maestro – la simbologia cristiana del cibo, e nell’ultima parte illustreremo nove oggetti del British Museum attinenti al tema.
 
@@ -125,25 +109,15 @@ Si dice che siamo ciò che si mangia…
 
 </div>
 
-<span class="tc">0:10:21</span>
-
 <a id="p18"></a>Il cibo ormai è dappertutto: ho messo Benedetta Parodi, i cuochi più famosi, Gualtiero Marchesi e l’emergente Carlo Cracco. Se ne parla in televisione e alla radio, nelle riviste, nei libri; i grandi chef sono delle stelle e le guide come la Michelin sono vendute come non mai: il cibo è uno dei discorsi più ricorrenti nella nostra vita. Anche noi, nelle nostre serate, il cibo lo facciamo – il catering di stasera è esattamente questo. E ci sono i cuochi che vengono a cucinare a casa.
 
 ![Immagine 3 – Il cibo](img/003.jpg){ loading=lazy style="width:59%" }
 
-<span class="tc">0:11:09</span>
-
 <a id="p19"></a>Mi ricordo la rubrica di Beniamino Placido su la Repubblica, vent’anni fa. Quando ci fu l’arrivo degli albanesi, riportava l’intervista a un albanese sbarcato in Italia: guardando la tv italiana era rimasto colpito dalle pubblicità per cani e gatti. Se hanno da mangiare i cani e i gatti – pensava – ne avranno anche per noi. E quella sera si imbarcò.
-
-<span class="tc">0:11:29</span>
 
 <a id="p20"></a>Pensiamo alla globalizzazione delle cucine: la cucina kosher, la cucina araba, il kebab (tipico cibo di strada), i negozi e i ristoranti cinesi e indiani. La globalizzazione ha portato anche a un accentramento del potere sulla dinamica dei prezzi: dodici società multinazionali controllano oltre 1.000 miliardi di materie prime, quasi tutto il mercato dei generi alimentari di grosso taglio – il grano, il riso – e controllano l’acqua, le foreste, il legname. È quanto emerge dall’ultimo rapporto di Symbola, citato da Aldo Bonomi sul *Sole 24 Ore* del 28 ottobre 2012.
 
-<span class="tc">0:12:21</span>
-
 <a id="p21"></a>Un altro aspetto: il cibo nelle società ricche come le nostre. Il tema ebbe uno spunto nuovo a metà degli anni Settanta, quando andava di moda il cibo macrobiotico. Perché? Perché l’Italia era ormai un paese ricco e poteva permettersi di non preoccuparsi della fame e di pensare invece alla qualità. Poi è arrivato anche il digiuno dell’anoressia, che si distingue dal digiuno ascetico dei santi.
-
-<span class="tc">0:13:05</span>
 
 <a id="p22"></a>Qualche anno dopo, nel 1982, nacque *Arcigola*, una rivista molto d’élite che parlava di cibo e si ispirava alle ricerche storiche di Carlo Petrini nelle Langhe e di Nuto Revelli. Da lì nascerà Slow Food; e poi il Salone del Gusto di Torino, i GAS, i gruppi d’acquisto, la filiera corta. A casa mia, e penso anche da voi, mio padre aveva l’orto: non sapevo che fosse filiera corta. C’è però il rovescio della medaglia, perché filiera corta significa importare meno dai paesi poveri, che invece hanno bisogno di esportare. Non è un mondo facile. Il cibo è anche quello delle mense scolastiche: i genitori vogliono sapere che cosa mangiano i loro figli, e ci sono le mense scolastiche a chilometro zero – a Montelupo, naturalmente, le abbiamo da diversi anni.
 
@@ -151,11 +125,7 @@ Si dice che siamo ciò che si mangia…
 
 ![Immagine 5 – Il cibo](img/005.jpg){ loading=lazy style="width:47%" }
 
-<span class="tc">0:14:31</span>
-
 <a id="p23"></a>Parliamo di dieta perché mangiamo troppo, ma non è stato sempre così. Pensiamo al Medioevo, dove la fame atavica inseguiva tutti; ma anche solo a cinquant’anni fa, a *Pane, amore e fantasia* di Comencini con Vittorio De Sica e alla battuta famosa: “Che te mangi? Pane. E che ci metti dentro? Fantasia, maresciallo”.
-
-<span class="tc">0:15:08</span>
 
 <a id="p24"></a>Abbiamo studiato la dieta a zona, quella di Barry Sears. L’eccesso di cibo ha fatto sì anche che i prezzi si abbassassero: è stato calcolato che dal 1870 il prezzo medio del cibo è diminuito di tredici volte in termini di costo effettivo.
 
@@ -175,15 +145,11 @@ Ma non è stato sempre così: basta vedere qualche dato e qualche grafico.
 
 </div>
 
-<span class="tc">0:15:30</span>
-
 <a id="p30"></a>Dal punto di vista economico: oggi il PIL dell’agricoltura in Italia è pari al 2%, mentre gli occupati sono il 3-4% del totale. Se guardiamo questo grafico dell’ISTAT, che parte dal 1861, la linea blu degli occupati in agricoltura parte dal 70% e arriva oggi al 2%. Per millenni – per diecimila, ventimila anni – la nostra attività principale è stata procurarci il cibo; solo dal 1860 la curva comincia a scendere. Questo ci fa intuire quanto sia profondo il nostro rapporto con il cibo, e quanta evoluzione industriale e di produttività vi sia stata applicata: ora con il 2% si riesce a sfamare in eccesso tutta la popolazione.
 
 ![Immagine 6 – Il cibo](img/006.jpg){ loading=lazy style="width:47%" }
 
 ![Immagine 7 – Il cibo](img/007.jpg){ loading=lazy style="width:47%" }
-
-<span class="tc">0:16:45</span>
 
 <a id="p31"></a>La storia dell’alimentazione è intrinsecamente connessa con la storia dell’umanità, e non poteva che intrecciarsi con la vita quotidiana, con la letteratura e con l’arte. Pensiamo a che cosa abbia significato il rito dell’uccisione del maiale nelle nostre campagne – non secoli fa, ma fino a pochi anni fa – o la trebbiatura del grano, o la vendemmia.
 
@@ -193,27 +159,19 @@ Ma non è stato sempre così: basta vedere qualche dato e qualche grafico.
 
 ![Immagine 10 – Il cibo](img/010.jpg){ loading=lazy style="width:59%" }
 
-<span class="tc">0:17:20</span>
-
 <a id="p32"></a>Il cibo, a riprova della sua titanica importanza nella vita, è stato celebrato da molte forme d’arte, dalla pittura alla cinematografia alla letteratura; nella pittura spicca per notorietà il contributo di Giuseppe Arcimboldo, ma si va da Caravaggio a Velázquez, da Carracci a Guttuso, da Vermeer a Gauguin. Questo è un disegno di Pieter Bruegel, *La cucina magra*, del 1563. Sono tutti magrissimi, secchi; non c’è niente da mangiare. C’è un grasso sulla porta che sta tentando di scappare, mentre gli altri tentano di richiamarlo – è un’allegoria, e lui scappa perché ha paura di essere mangiato a sua volta. Guardate il caminetto: povero, piccolo, vuoto. Mi ha ricordato il caminetto dipinto sul muro di Pinocchio.
 
 ![Immagine 11 – Il cibo](img/011.jpg){ loading=lazy style="width:47%" }
 
 ![Immagine 12 – Il cibo](img/012.jpg){ loading=lazy style="width:47%" }
 
-<span class="tc">0:18:11</span>
-
 <a id="p33"></a>L’altra faccia della medaglia è *La cucina grassa*: qui il magro, invece di essere richiamato dentro, viene spinto fuori a calci.
 
 ![Immagine 13 – Il cibo](img/013.jpg){ loading=lazy style="width:59%" }
 
-<span class="tc">0:18:34</span>
-
 <a id="p34"></a>Pensate a Renzo che porta i polli a don Abbondio come pagamento; oppure a quest’altro dipinto, di Bruegel il Giovane, sul pagamento delle decime, dove i contadini portano polli e uova. Il cibo non solo come mezzo di sostentamento, ma come mezzo di pagamento della gente umile: basti pensare, ancora oggi, ai regali al dottore.
 
 ![Immagine 14 – Il cibo](img/014.jpg){ loading=lazy style="width:59%" }
-
-<span class="tc">0:19:03</span>
 
 <a id="p35"></a>Una piccola carrellata: *Il mangiafagioli* di Annibale Carracci, e poi l’*Arcimboldo*. Notate come il mangiafagioli guarda davanti a sé, sorvegliando l’ambiente – perché quando si mangia non si sa mai – e come tiene la mano sinistra sopra il pane già cominciato, per metterlo al sicuro.
 
@@ -221,15 +179,11 @@ Ma non è stato sempre così: basta vedere qualche dato e qualche grafico.
 
 ![Immagine 16 – Il cibo](img/016.jpg){ loading=lazy style="width:47%" }
 
-<span class="tc">0:19:39</span>
-
 <a id="p36"></a>E poi, come diceva Lorenzo: se c’è una mano che regge il mondo, questa mano impugna una forchetta. Vermeer, *La lattaia*, bellissima. Guttuso, *Il mercato della Vucciria a Palermo*, con questa esplosione del cibo in tutti i suoi colori.
 
 ![Immagine 17 – Il cibo](img/017.jpg){ loading=lazy style="width:47%" }
 
 ![Immagine 18 – Il cibo](img/018.jpg){ loading=lazy style="width:47%" }
-
-<span class="tc">0:20:04</span>
 
 <a id="p37"></a>Cibo e letteratura, velocissimamente: Proust, Joyce. Quello che volevo presentarvi però è Marinetti, che nel 1930 pubblicò il *Manifesto della cucina futurista*, dove professava l’abolizione della pastasciutta: «assurda religione gastronomica italiana». Un’eresia terribile, da futuristi. Ci fu anche un cuoco francese che aderì al manifesto e aveva inventato le cotolette cotte al fuoco della battaglia; poi scoppiò la guerra e quel cuoco morì in trincea. Aveva fatto le cotolette d’attacco e le cotolette di ritirata. Marinetti, peraltro, lo beccarono poi mentre mangiava un bel piatto di pasta.
 
@@ -256,31 +210,19 @@ Ma non è stato sempre così: basta vedere qualche dato e qualche grafico.
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">0:22:01</span>
-
 <a id="p44"></a><span class="chi">Lorenzo Poggi</span> La pasta è un’eresia, dice Marinetti. Ma gli spaghetti e il pomodoro sono esattamente il simbolo della trasformazione e dello sviluppo dell’umanità. Perché? Lo spaghetto è un’invenzione araba: il tentativo di fare una pasta secca che regga all’umidità e si possa conservare. È disidratata: quando la si cuoce le si restituisce l’acqua. Ed è rotondo perché così si disidrata bene – anche la forma è importante.
-
-<span class="tc">0:22:48</span>
 
 <a id="p45"></a>Il pomodoro viene dalle Americhe e si afferma fra Cinquecento e Seicento; l’aglio è antichissimo, l’olio pure; il peperoncino di nuovo dalle Americhe. E il basilico ha anche una funzione sacra, perché fiorì sulla croce. Sant’Elena, la madre di Costantino, andò a cercare la croce di Cristo e ne trovò tre, perché c’erano anche quelle dei due ladroni: su quella di Cristo spuntò una pianta di basilico. *Basilikós*, la pianta sacra. Nelle chiese ortodosse il basilico c’è sempre.
 
-<span class="tc">0:23:55</span>
-
 <a id="p46"></a>Quindi lo spaghetto al pomodoro, che sembra la cosa più nostra del mondo, è il frutto della contaminazione. Ecco la contaminazione come elemento che regge la storia: si mettono insieme cose di provenienze diversissime, e proprio quelle costituiscono l’elemento di sviluppo e di innovazione, e costruiscono quello che noi sentiamo come la nostra identità profonda. Non mangiamo soltanto il cibo: noi *siamo* il cibo. L’uomo è ciò che mangia, da sempre.
 
-<span class="tc">0:25:05</span>
-
 <a id="p47"></a>Quando andiamo a cercare le nostre radici, ci accorgiamo che le nostre radici sono fatte di contaminazione, di accoglimento di elementi diversissimi; e che la nostra crescita, la nostra identità, è consistita nel saperli mettere insieme e nel farne un’occasione di sviluppo.
-
-<span class="tc">0:25:45</span>
 
 <a id="p48"></a>Che cosa c’è, nella cucina, che cresce e sviluppa? Il lievito. Tutta la storia dell’origine della cultura è legata al lievito come simbolo, come metafora e come oggetto.
 
 </div>
 
 <div class="turno s-paolo" markdown>
-
-<span class="tc">0:26:12</span>
 
 <a id="p49"></a><span class="chi">Paolo Marcucci</span> Tornando alla letteratura: Maigret, Pepe Carvalho, il commissario Montalbano, Shakespeare, il conte Ugolino, Hannibal. Volevo però fermarmi sul Marchese de Sade, *Le 120 giornate di Sodoma*, dove ai libertini è fatto divieto assoluto di molestare le tre cuoche: per la sacralità del cibo.
 
@@ -321,25 +263,17 @@ Le loro indagini vengono spesso inframmezzate da gustosi manicaretti (di cui a v
 
 </div>
 
-<span class="tc">0:27:07</span>
-
 <a id="p64"></a>Lo stesso tema, visto con gli occhi del potere, lo ribalterà Pasolini con *Salò o le 120 giornate di Sodoma*, del 1975: lì il potere assoluto è far mangiare la merda. Queste sono alcune immagini tratte dal film.
 
 ![Immagine 20 – Il cibo](img/020.jpg){ loading=lazy style="width:52%" }
-
-<span class="tc">0:27:57</span>
 
 <a id="p65"></a>Possiamo anche parlare degli oggetti – ne parleremo più in dettaglio nell’ultima parte – per esempio la forchetta. Lorenzo parlava della forchetta. È interessantissima: l’anno scorso, a una festa del Rinascimento in Francia, allo Château de Blois, ne hanno parlato. Presente a Costantinopoli fin dall’anno Mille e diffusa fra il XV e il XVI secolo nel resto d’Europa, fu a lungo guardata con sospetto, perché la forma simile al forcone ricordava il diavolo: un arnese da trattare con cautela. Guelfi e ghibellini la disponevano diversamente attorno al piatto: i guelfi alla destra, come noi; i ghibellini dove oggi mettiamo le posate da frutta.
 
 ![Immagine 21 – Il cibo](img/021.jpg){ loading=lazy style="width:59%" }
 
-<span class="tc">0:28:50</span>
-
 <a id="p66"></a>Thomas Coryate (1577-1617), un inglese che viaggiava in Italia e poi raccontava – il suo *Coryat’s Crudities*, del 1611, fu il primo libro di viaggio per gli inglesi in Europa – nel 1608 rimase stupito. Fino al Seicento e al Settecento l’Italia era considerata la meta di tutti gli intellettuali e dei raffinati, mentre in Inghilterra erano ancora piuttosto barbari. Lui si stupiva che in Italia i ricchi, mentre con una mano tenevano il coltello per tagliare la carne, con l’altra impugnassero la forchetta: e si domandava perché usare un simile oggetto, quando Dio ci ha dato le mani.
 
 ![Immagine 22 – Il cibo](img/022.jpg){ loading=lazy style="width:59%" }
-
-<span class="tc">0:29:41</span>
 
 <a id="p67"></a>La tavola rotonda ci riporta un po’ a queste nostre serate di Pensieri a tavola: comunanza, scambio di idee. Questo è un dipinto del XV secolo.
 
@@ -361,8 +295,6 @@ Fonte: *Garzantina Medioevo*, p. 1515
 </div>
 
 ![Immagine 23 – Il cibo](img/023.jpg){ loading=lazy style="width:59%" }
-
-<span class="tc">0:30:00</span>
 
 <a id="p73"></a>Per finire, due battute sul cibo di strada, che è anche la prima esperienza che ha legato il cibo al guadagno – forse i primi ristoranti. Questa è una fotografia di un venditore di lampredotto e trippa a Firenze di fronte al Cibreo. Il cibo di strada nasce probabilmente insieme al concetto di mercato e di città: quando nacquero i primi mercati e le prime borse, la gente si riuniva, e qualcosa bisognava pur mangiare. Altre due immagini: le caldarroste, e di nuovo i banchi di trippa e salumi.
 
@@ -402,43 +334,23 @@ Ma sono mondi diversi, legittimi tutti e due, ma due mondi diversi: da una parte
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">0:31:17</span>
-
 <a id="p83"></a><span class="chi">Lorenzo Poggi</span> Il cibo come simbolo, come segno, come emblema del rapporto con l’esterno. È il rapporto strettissimo dell’uomo con la natura: il mondo esterno passa attraverso il cibo. Ma è anche relazione con gli altri – lo diciamo anche noi: *compagno*, da *cum panis*. E quando con una persona vogliamo tenere le distanze: non ci ho mica mangiato la pappa insieme.
-
-<span class="tc">0:32:12</span>
 
 <a id="p84"></a>Il mondo si sta dividendo fra quelli che vorrebbero mangiare e quelli che vorrebbero mangiare di meno; fra chi ha fame e chi vorrebbe essere più magro. E chi è magro, chi riesce ad avere con il cibo una relazione molto raffinata, sentita come equilibrata, si sente in qualche modo superiore agli altri – e questo richiede sacrificio. Il nostro mondo ha cambiato i termini della questione, ma resta l’idea del cibo come relazione. Ed è un rapporto con l’altro, con il diverso. Dicevamo il lievito: il lievito fa crescere, ed è qualcosa di estraneo all’acqua e alla farina. È una pallina che ha in sé qualcosa della vita, della natura. L’uomo, quando comincia a elaborare il cibo, sente nel lievito qualcosa che lo mette in contatto con forze della natura che riesce a utilizzare senza conoscerle né controllarle del tutto.
 
-<span class="tc">0:34:14</span>
-
 <a id="p85"></a>Il lievito arriva fino a noi in storie che hanno la forma del dono. Chi lo porta agli uomini? La madre. C’è una leggenda sarda, diffusa anche in altre versioni, che parla della Madonna bambina che va a scuola dalla Sibilla: la Sibilla aveva tutte le conoscenze e faceva anche la maestra. La Madonna si accorge che la Sibilla fa un pane buonissimo, lievitato, leggero, mentre sua madre Sant’Anna fa un panaccio azzimo, duro, che è un supplizio da mangiare. Vede che la Sibilla mescola nella pasta una pallina di una certa sostanza; e allora, non vista, la prende e se la mette sotto l’ascella. La porta alla mamma, e Sant’Anna da quel momento farà un pane lievitatissimo, e darà il lievito a tutte le altre donne. È per questo che abbiamo l’incavo sotto l’ascella.
-
-<span class="tc">0:35:45</span>
 
 <a id="p86"></a>Sono i segni che il nostro corpo porta: altre volte abbiamo parlato di segni legati alla religione. Anche il solco del sedere – e anche quello è legato al cibo, perché abbiamo mangiato la mela proibita nel paradiso terrestre e ci hanno cacciati e l’Angelo ha dato un calcio ad Adamo.
 
-<span class="tc">0:36:26</span>
-
 <a id="p87"></a>Guardate la parola *lievito* e la parola *allievo*: hanno la stessa radice. L’allievo è colui che si sviluppa, che cresce. Il lievito è qualcosa di estraneo che fa crescere la pasta: l’estraneo, il rapporto con l’altro, che diventa sviluppo.
-
-<span class="tc">0:37:14</span>
 
 <a id="p88"></a>E poi il cibo va cotto: la cottura è il primo passo. Gli animali mangiano per vivere; l’uomo mangia per vivere, ma vive anche per mangiare – cioè fa del mangiare un’operazione di cultura, un intervento sulla natura, un controllo di quelle forze. Il fuoco è il primo strumento di trasformazione della natura. Noi non mangiamo la natura: mangiamo una natura elaborata, simbolizzata. Ciò che non è cotto, che non è culturalmente lavorato, non ci piace: è nudo e crudo.
 
-<span class="tc">0:38:53</span>
-
 <a id="p89"></a>«Sì, ma ora c’è chi mangia il sushi.» Prima chi mangiava il pesce crudo era il gatto, quando qualcuno puliva il pesce; oggi il gatto il pesce crudo non lo vede più, perché nessuno lo pulisce più. Ma il sushi non è crudo: è una natura cruda che è però elaborata, tagliata, con tutta la cultura del condimento, degli aromi, della preparazione, della forma. È raffinatissima.
-
-<span class="tc">0:39:53</span>
 
 <a id="p90"></a>Il fuoco lo ha donato agli uomini Prometeo. E con quello ha donato anche la speranza vana di poter sfuggire al male, di controllare il mondo. Giove glielo rimprovera proprio: gli hai dato il fuoco, ma gli hai dato anche delle vane speranze; e per questo lo incatena e gli manda l’aquila a mangiargli il fegato. Il cibo è questo primo tentativo di controllo. Anche Sant’Antonio abate è uno che ha donato il fuoco agli uomini – strano, è un Prometeo anche lui. È un grande santo: tutti i contadini una volta lo avevano nelle stalle, perché protegge gli animali, e si presenta sempre con un maialino. Ed è un santo legato al fuoco: cura il «fuoco di Sant’Antonio», che oggi è l’herpes zoster ma che una volta era anche altro, l’avvelenamento da segale cornuta, che restringeva i vasi e dava il «mal degli ardenti». Nel Medioevo era sempre il segno che stava per scoppiare una carestia, perché la segale si coltiva in zone poco adatte e si riempie di quel parassita quando la popolazione è superiore al cibo che si riesce a produrre.
 
-<span class="tc">0:42:07</span>
-
 <a id="p91"></a>Come fa Sant’Antonio a donare il fuoco? La leggenda dice che era nato da un peccato: due pellegrini che andavano a Santiago fecero l’amore durante il pellegrinaggio, ed è nato lui. Per fargli scontare il peccato, da bambino lo mandarono all’inferno a fare il portiere. Naturalmente fece amicizia con i dannati e li faceva uscire, così cacciarono anche lui. Uscendo, infilò in un tizzone del fuoco infernale la sua ferula di finocchio vuota – come quella di Prometeo, vedete la finezza – e il maialino ci intinse la punta della coda; una volta all’aperto, scosse la ferula, il maialino scosse la coda, e le scintille furono donate a tutti gli uomini.
-
-<span class="tc">0:43:44</span>
 
 <a id="p92"></a>L’altro lievito, l’altro rapporto con la natura, è il vino. Anche il vino fermenta, anche nel vino c’è il mistero dell’utilizzo del mondo esterno, e insieme quel senso misterioso della natura che non può essere controllato fino in fondo: si simbolizza nell’avvento del dio del vino, Dioniso, Bacco, il dio straniero, che arriva sulla nave all’improvviso – come gli albanesi che ricordava Paolo, come i migranti – ma che porta qualcosa che fa fermentare, che fa crescere.
 
@@ -449,17 +361,11 @@ Ma sono mondi diversi, legittimi tutti e due, ma due mondi diversi: da una parte
 
 <div class="turno s-paolo" markdown>
 
-<span class="tc">1:09:18</span>
-
 <a id="p93"></a><span class="chi">Paolo Marcucci</span> In questa parte tratteremo il rapporto dell’uomo con il cibo nel mito e nella fede, in particolare nella simbologia cristiana. L’importanza della Chiesa e della sua simbologia è fondamentale per la nostra storia: l’importanza del cibo per l’uomo, nella nostra società, non può non passare attraverso le icone e i simboli del mito prima, e i simboli della fede cristiana poi.
-
-<span class="tc">1:09:53</span>
 
 <a id="p94"></a>Iniziamo dal mito, dalla divorazione: il simbolo rappresenta letteralmente il timore di essere mangiati, divorati, o anche di essere avviluppati, di sprofondare nella melma. Jung cita il passo biblico di Giona nel ventre della balena. Anche Pinocchio, di cui abbiamo parlato stasera, ci dice qualcosa sull’essere mangiati. La divorazione è anche il simbolo della paura dell’incesto – la paura di essere divorati dalla propria madre, che a sua volta si nasconde dietro diverse forme dell’immaginazione: la strega, il lupo, l’orco, il drago che mangiano i bambini. Questa, per esempio, è una xilografia del 1473, dal Libro di Belial, che simboleggia questa paura ancestrale.
 
 ![Immagine 26 – Il cibo](img/026.jpg){ loading=lazy style="width:51%" }
-
-<span class="tc">1:10:38</span>
 
 <a id="p95"></a>C’è poi il cibo come continuazione del rapporto con i morti: da qui la tradizione di offrire banchetti ai defunti in certe giornate. Nei culti ctoni greci si offrivano verdure cotte, uova, galli e a volte pesci, e da bere una mistura di miele, acqua, latte e vino. James Hillman, nel saggio *Il sogno e il mondo infero*, affronta l’argomento: il mondo infero è l’opposto dell’emisfero dei vivi, chi sta al di sotto cammina con i piedi sul soffitto, e perciò la digestione procede in maniera inversa e gli escrementi arrivano alla bocca. È un mondo invertito, pervertito. E così, al contrario del mondo diurno, i funghi che noi mangiamo sono in realtà le anime dei morti che spuntano nella terra dei vivi, perché provengono dal di sotto: i funghi di mezzanotte de *La tempesta* di Shakespeare, dove Prospero si rivolge ai folletti «il cui divertimento fa crescere i funghi di mezzanotte».
 
@@ -483,11 +389,7 @@ E al contrario, nel mondo diurno, ad esempio, i funghi sono le anime dei morti c
 
 ![Immagine 27 – Il cibo](img/027.jpg){ loading=lazy style="width:59%" }
 
-<span class="tc">1:12:18</span>
-
 <a id="p101"></a>Ma i simboli più potenti, quelli che ci hanno condizionato, sono probabilmente quelli cristiani: il pane, la comunione di cui parlava Lorenzo, la cena, la moltiplicazione dei pani e dei pesci, l’ultima cena.
-
-<span class="tc">1:12:48</span>
 
 <a id="p102"></a>Nelle rappresentazioni dell’ultima cena non c’è sempre stata la costanza dei dodici discepoli: sono stati due, tre, cinque, sei. Le raffigurazioni più antiche sono del pane con i pesci. Perché i pesci? Perché il nome greco del pesce, *ichthys*, è l’acrostico di Gesù Cristo Figlio di Dio Salvatore.
 
@@ -519,15 +421,11 @@ E al contrario, nel mondo diurno, ad esempio, i funghi sono le anime dei morti c
 
 </div>
 
-<span class="tc">1:13:38</span>
-
 <a id="p115"></a>Queste raffigurazioni hanno pervaso i cimiteri e le catacombe: con esse si voleva ricordare che il pane della Santa Cena è il pane della vita che Gesù dà ai suoi, la vita eterna. Il pane è in questo caso una forte affermazione della resurrezione, iscritta come sublime risarcimento sulle tombe dei cristiani perseguitati. Ecco un’immagine dalla catacomba di San Callisto a Roma, del III secolo: i pani e i pesci. Questo invece è un sarcofago cristiano del VI secolo, a Vienna, con le spighe e i grani.
 
 ![Immagine 28 – Il cibo](img/028.jpg){ loading=lazy style="width:47%" }
 
 ![Immagine 29 – Il cibo](img/029.jpg){ loading=lazy style="width:47%" }
-
-<span class="tc">1:14:14</span>
 
 <a id="p116"></a>Diverse fasi del cristianesimo hanno privilegiato momenti diversi. A partire dal IV secolo l’atmosfera religiosa cambiò completamente: il cristianesimo si pose a stupire il mondo che aveva appena conquistato, e si trascurò l’ultima cena per rappresentare soprattutto la moltiplicazione dei pani e dei pesci, segno della potenza di Gesù Cristo e prova della sua divinità. Questa è una porta lignea della chiesa di Santa Sabina a Roma; questo un mosaico in una chiesa in Israele; questo Lambert Lombard (1505-1566), il miracolo dei pani e dei pesci; questo Benvenuto Tisi detto il Garofalo; questo Leandro Bassano, fra fine Cinquecento e inizio Seicento.
 
@@ -541,17 +439,11 @@ E al contrario, nel mondo diurno, ad esempio, i funghi sono le anime dei morti c
 
 ![Immagine 34 – Il cibo](img/034.jpg){ loading=lazy style="width:59%" }
 
-<span class="tc">1:15:29</span>
-
 <a id="p117"></a>Dopo alcune generazioni la Chiesa cominciò a valorizzare il nuovo sacramento dell’Eucaristia, fissando a questo scopo delle forme di culto: la liturgia prese il posto della religiosità. Il pane divenne importantissimo: fino ad allora si usava il pane ordinario, quello che si mangiava ogni giorno, e per nutrirsene occorre spezzarlo, e questo simboleggiava meravigliosamente il corpo di Cristo spezzato per noi. Questa è la *Fractio panis* del II secolo, nel cimitero di Priscilla a Roma: in questo caso gli apostoli non sono dodici, ma cinque.
 
 ![Immagine 35 – Il cibo](img/035.jpg){ loading=lazy style="width:59%" }
 
-<span class="tc">1:16:22</span>
-
 <a id="p118"></a>A partire dal IV secolo il pane diventa il ricettacolo di Cristo, secondo la dottrina della transustanziazione, cioè la conversione della sostanza del pane in quella del corpo di Gesù, che avviene durante la celebrazione eucaristica, dopo la pronuncia delle parole della consacrazione.
-
-<span class="tc">1:16:47</span>
 
 <a id="p119"></a>Assunto quel valore, cominciano le dispute teologiche. Non si poteva più usare il pane comune: nel VI secolo si discusse a lungo se si dovesse usare pane con o senza lievito, e in Occidente prevalse il pane azzimo, in Oriente quello comune. La farina doveva essere pura – e chi doveva sceglierla, i chicchi di grano dei bambini innocenti o dei preti che avessero recitato prima le lodi? E il mugnaio non doveva forse rivestirsi di un camice speciale per preparare la farina del pane consacrato? Quanta segale era lecito mescolare al frumento? E non sarebbe stato più prezioso il pane fatto con il latte invece che con l’acqua, con un po’ di burro e di miele? Tutte queste questioni furono lungamente dibattute fra il IX e il XIV secolo: a noi sembrano cose da poco, ma allora erano importantissime.
 
@@ -567,8 +459,6 @@ Tutte questioni lungamente dibattute tra il IX e il XIV secolo. Una parrocchia, 
 
 </div>
 
-<span class="tc">1:18:04</span>
-
 <a id="p123"></a>Questo è il ferro da ostie più antico che abbiamo in Italia, conservato al Museo del Vino di Torgiano, in provincia di Perugia. Questa è un’ostia del rito copto etiopico, dove la croce centrale simboleggia il cuore e le quattro croci accanto sono le piaghe delle mani e dei piedi; quelle più ai lati sono la flagellazione.
 
 ![Immagine 36 – Il cibo](img/036.jpg){ loading=lazy style="width:45%" }
@@ -579,15 +469,11 @@ Tutte questioni lungamente dibattute tra il IX e il XIV secolo. Una parrocchia, 
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">1:18:58</span>
-
 <a id="p124"></a><span class="chi">Lorenzo Poggi</span> Una precisazione sulla parola *ostia*: ostia è la vittima sacrificale, il cui sacrificio ci mette in rapporto con la divinità. Ma *hostia* ha la stessa radice di *hostis*, che è il nemico, e insieme di *hospes*, l’ospite. La parola è la stessa: chi ospita e chi è ospitato sono comunque *hospes*. Vedete: nelle storie delle parole ci siamo noi – non siamo noi a parlare il linguaggio, è il linguaggio che ci parla. E di nuovo torna il rapporto con l’esterno, con il rischio dell’assunzione dell’esterno, ma insieme la salvezza: tutto nella stessa parola.
 
 </div>
 
 <div class="turno s-paolo" markdown>
-
-<span class="tc">1:20:14</span>
 
 <a id="p125"></a><span class="chi">Paolo Marcucci</span> Il più antico stampo di pietra fu trovato a Cartagine: prima dei ferri da ostia si facevano stampi in pietra a forma di ostia. Le ostie venivano distribuite anche durante i pellegrinaggi e i giubilei, perché i pellegrini si sostenessero fino all’ora dei pasti.
 
@@ -615,19 +501,13 @@ La decorazione degli stampi per ostie aveva come temi principali l’agnello pas
 
 </div>
 
-<span class="tc">1:20:58</span>
-
 <a id="p134"></a>Che cosa facevano i mugnai per il pane? Lo incidevano in un certo modo, e in certi luoghi si fa ancora, per consentire una spezzatura che facesse meno briciole possibile, per non disperdere il corpo di Cristo. Le due incisioni erano la croce latina – la nostra – e la croce greca, dove l’intersezione avviene al centro. Nelle chiese ortodosse si usava invece quest’altro stampo, che significa «Gesù Cristo vince».
 
 ![Immagine 38 – Il cibo](img/038.jpg){ loading=lazy style="width:59%" }
 
 ![Immagine 39 – Il cibo](img/039.jpg){ loading=lazy style="width:50%" }
 
-<span class="tc">1:21:54</span>
-
 <a id="p135"></a>Fin dai tempi più remoti è stato uso generale nutrirsi, specie in viaggio, di pane e vino, o di pane e acqua. Il pane è il simbolo per antonomasia del nutrimento: sudarsi il pane, mangiare pane e fiele, mangiare pane nero, lungo come un giorno senza pane, *panem et circenses*, non farsi mancare il pane, buono come il pane, levarsi il pane di bocca.
-
-<span class="tc">1:22:17</span>
 
 <a id="p136"></a>Lorenzo rammentava Sant’Antonio: San Paolo eremita e Sant’Antonio sono nutriti nel deserto dal pane portato da un corvo. Questo è il dipinto di Velázquez che raffigura il momento.
 
@@ -644,8 +524,6 @@ La decorazione degli stampi per ostie aveva come temi principali l’agnello pas
 </div>
 
 ![Immagine 40 – Il cibo](img/040.jpg){ loading=lazy style="width:53%" }
-
-<span class="tc">1:22:51</span>
 
 <a id="p141"></a>Un’altra simbologia è la manna. Nel XV secolo la *Bibbia dei poveri* (la *Biblia pauperum*, una raccolta di immagini medievali sulla vita di Gesù legate alle vicende dell’antica storia di Israele che la prefigurano) accomuna il dono del pane e del vino fatto da Melchisedec ad Abramo (Gen 14,18), il miracolo della manna e l’istituzione dell’Eucaristia, considerandoli la prefigurazione del sacramento della comunione. Questo è Melchisedec che offre il pane ad Abramo, mosaico del VI secolo. La manna è una melata prodotta da una cocciniglia sulle tamerici del deserto: è importante, ma non è sufficiente come alimento spirituale – serve solo perché gli israeliti non muoiano nel deserto, non li salva. La simbologia cristiana crea invece il rapporto fra la manna e l’ostia come prefigurazione dell’ultima cena. Anche il miracolo della manna fu rappresentato a lungo, soprattutto dal XIV al XVII secolo – Raffaello, Poussin, Tintoretto, Veronese: questo è il Tintoretto del 1577; anche il Vasari si cimentò sul tema; questo è Scipione Compagno, 1624; e questa *La caduta della manna* di Nicolas Poussin, del 1637-1639.
 
@@ -678,8 +556,6 @@ Gli israeliti se ne cibarono nel deserto.
 ![Immagine 45 – Il cibo](img/045.jpg){ loading=lazy style="width:47%" }
 
 ![Immagine 46 – Il cibo](img/046.jpg){ loading=lazy style="width:47%" }
-
-<span class="tc">1:25:04</span>
 
 <a id="p148"></a>Si arriva così alla Santa Cena. Nelle chiese protestanti non si dà solo l’ostia ma anche il vino – i due elementi di cui diceva Lorenzo. Questa è l’ultima cena nel mosaico di Sant’Apollinare Nuovo a Ravenna, del 520: qui gli apostoli sono dodici. Questa è un’illustrazione dalla *Bibbia dei poveri* del XV secolo: al centro l’istituzione della Santa Cena, a destra il passato – la manna – e a sinistra il presente, l’ostia. È la storia che lega l’ultima cena, la manna nel deserto e la comunione.
 
@@ -723,8 +599,6 @@ Si sa che questa dottrina è stata promulgata già alla metà dell’XI secolo.
 
 ![Immagine 48 – Il cibo](img/048.jpg){ loading=lazy style="width:47%" }
 
-<span class="tc">1:26:38</span>
-
 <a id="p162"></a>L’ultima immagine di questa parte non poteva che essere uno dei capolavori: *L’ultima cena* di Leonardo da Vinci, a Milano.
 
 ![Immagine 49 – Il cibo](img/049.jpg){ loading=lazy style="width:59%" }
@@ -733,51 +607,27 @@ Si sa che questa dottrina è stata promulgata già alla metà dell’XI secolo.
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">1:26:55</span>
-
 <a id="p163"></a><span class="chi">Lorenzo Poggi</span> Riprendiamo dalla prima parte: il morto. Che c’entra il morto con il cibo? C’è il cibo dei morti – il pan dei santi, i cibi che si mangiano in certe ricorrenze dell’anno. Perché? Perché anche la morte è una trasformazione. Se il cibo è trasformazione, controllo della trasformazione della natura, anche il morto viene affidato alla terra e subisce una trasformazione che l’uomo non conosce, ma che simbolizza, e che è simile a quella del cibo.
-
-<span class="tc">1:27:46</span>
 
 <a id="p164"></a>L’altra trasformazione simile è quella del vino. Ecco perché vino e pane sono le offerte per i defunti, e ci sono le libagioni fatte sulle tombe: perché il vino è sangue, e l’aggiunta di sangue porta vita, la sottrazione porta morte.
 
-<span class="tc">1:28:19</span>
-
 <a id="p165"></a>Nel cibo e nel vino c’è la conferma dell’utilizzo di forze della natura non completamente conosciute, delle quali l’uomo approfitta: la sua fortuna consiste nel poterle utilizzare, nel poterle lavorare. Chi sono gli uomini? Sono quelli che cuociono i cibi, quelli che accendono il fuoco e quelli che seppelliscono i morti. Quando gli archeologi trovano questi segni in un giacimento, sanno con certezza che è stata sede di una comunità umana.
-
-<span class="tc">1:29:19</span>
 
 <a id="p166"></a>I greci chiamavano *ananke* la necessità nei confronti della quale non si può avere mutamento; il compito dell’uomo è mettersi in ordine con questa necessità, e il cibo è un modo per farlo.
 
-<span class="tc">1:29:57</span>
-
 <a id="p167"></a>Vicino al pane, il vino. Il dio del vino è Dioniso, Bacco: un dio straniero – di nuovo l’estraneo che serve a far crescere, a trasformare in qualcosa di diverso e di migliore. E Bacco viene dal mare, straniero, e quando giunge a terra suscita timore. Perché danza, perché è invasato come le Baccanti, perché ha in sé *hybris*. I greci chiamavano *epidemía* questo diffondersi: per noi la parola indica una malattia che si propaga, per loro era la comunicazione di questa forza, di questo elemento estraneo che il dio trasmette agli altri.
-
-<span class="tc">1:31:46</span>
 
 <a id="p168"></a>Le stesse forze della natura, sfruttate ma non completamente conosciute, sono in gioco nel rapporto sessuale fra uomo e donna: anche lì c’è qualcosa che non si conosce interamente ma che costituisce la forza dell’uomo, perché è un rapporto con l’esterno, con l’estraneo, che in quell’unione riesce a riprodurre la vita. La dea si chiama Venere, e l’atteggiamento che suscita lo chiamano *pandemia* – anche noi abbiamo le malattie veneree, che sono un’altra cosa, ma il modo di rapportarsi al mondo è quello.
 
-<span class="tc">1:32:55</span>
-
 <a id="p169"></a>Lo ritroviamo al fondamento della religione cristiana, lo ritroviamo nella Bibbia. Perché il male? Perché gli uomini hanno tentato di controllare la natura – come? Mangiando Dio. Nel paradiso terrestre il serpente tenta Eva: mangiate, *eritis sicut dii*, sarete come Dio. Perché mangerete che cosa? Dio, e diverrete Dio. E loro ci provano, perché se saranno Dio sconfiggeranno il male, la morte, la sofferenza. Non ce la fanno, e li cacciano fuori. Poi viene il cristianesimo, che dice addirittura che mangiamo Dio e siamo Dio – figli di Dio, e della stessa natura. Ecco il mangiare sacro: il rapporto con l’esterno, con il mondo sacralizzato.
-
-<span class="tc">1:34:52</span>
 
 <a id="p170"></a>Anche oggi le religioni hanno proibizioni alimentari. Gli ebrei mangiano solo ciò che il macellaio rabbinico ha preparato: gli animali non possono essere uccisi in un certo modo, non possono essere soffocati, altrimenti sono impuri. Devono mangiare kasher. I musulmani hanno proibizioni precise: devono mangiare *halal*. E ormai anche nei supermercati troviamo un reparto dedicato.
 
-<span class="tc">1:35:57</span>
-
 <a id="p171"></a>Una ricerca dice che negli Stati Uniti i cibi *halal* e *kasher* consumati sono in quantità enormemente superiore a quella dei musulmani e degli ebrei presenti. Vuol dire che anche persone comuni, che non appartengono a quelle religioni, li mangiano. Perché? Perché nella ricerca del biologico, del chilometro zero, del cibo sano, non ci si fida più della scienza, dell’ufficialità, delle sigle – e si riscopre il valore della religione. Guardate dove siamo andati a riscoprirla: si ha più fiducia nel rabbino che nell’etichetta che dovrebbe ricostruire l’origine di un prodotto.
-
-<span class="tc">1:37:14</span>
 
 <a id="p172"></a>Il nostro rapporto con il cibo è cambiato. Era il rapporto con la relazione: la cena era il momento in cui la famiglia si riuniva; c’erano le ricette, che erano tradizione; il cibo era identità familiare e rapporto con gli altri. La società di oggi ha frammentato tutto questo: il pranzo sta scomparendo, il pasto più importante diventa la cena, come nella tradizione anglosassone. Manca quasi sempre quel rapporto. Cucinare pare una fatica inutile: bisogna comprarlo già pronto, rapidissimo. È cibo di strada – non nel senso di cui parlava Paolo, ma nel senso che si mangia per strada, mentre ci si sposta da un punto all’altro.
 
-<span class="tc">1:38:41</span>
-
 <a id="p173"></a>Il fatto che ci siano lo Slow Food e i ristoranti che riscoprono la tradizione come fosse una riscoperta storica vuol dire che la tradizione non c’è più: che l’attualità è un’altra cosa, e che quella la si deve riscoprire come un oggetto da museo.
-
-<span class="tc">1:39:05</span>
 
 <a id="p174"></a>Ma la cosa fondamentale rimane: il pane e il vino hanno in sé una profondità simbolica che ritroviamo nella religione e nel nostro modo di concepire il mondo. A proposito di Bacco: Nietzsche diceva che l’arte sorge da due dèi, Dioniso e Apollo – Apollo è il dio della forma e della razionalità, Dioniso quello dell’immediatezza, dell’istinto, della pulsione.
 
@@ -788,11 +638,7 @@ Si sa che questa dottrina è stata promulgata già alla metà dell’XI secolo.
 
 <div class="turno s-paolo" markdown>
 
-<span class="tc">2:13:32</span>
-
 <span class="chi">Paolo Marcucci</span> Prima di chiudere, permettetemi un ringraziamento al Caffè Centofiori, che stasera ci ha allietato con la cena.
-
-<span class="tc">2:13:51</span>
 
 <a id="p175"></a>Una comunicazione di servizio: il 24 e 25 novembre qui a Montelupo c’è il festival delle cose invisibili, e il professor Lorenzo terrà un dialogo a due sul tema del genio – al palazzo del Podestà, dove c’era prima il vecchio museo.
 
@@ -800,21 +646,15 @@ Si sa che questa dottrina è stata promulgata già alla metà dell’XI secolo.
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">2:14:33</span>
-
 <a id="p176"></a><span class="chi">Lorenzo Poggi</span> «Il genio e il gentiluomo». Parleremo di relatività, della matematizzazione; io non sono così bravo, quindi dialogherò con un professore di fisica, e proverò a mettere in evidenza quali siano i caratteri della teoria della relatività rispetto alla nostra cultura e al nostro modo di concepire il mondo. Il 24 novembre, che è anche il mio compleanno.
 
 </div>
 
 <div class="turno s-paolo" markdown>
 
-<span class="tc">2:15:34</span>
-
 <a id="p177"></a><span class="chi">Paolo Marcucci</span> Per quest’ultima parte guarderemo nove pezzi esposti al British Museum, attinenti al tema di questa sera, con spunti tratti dal libro di Neil MacGregor, direttore del museo, *La storia del mondo in 100 oggetti*.
 
 ![Immagine 50 – Il cibo](img/050.jpg){ loading=lazy style="width:59%" }
-
-<span class="tc">2:16:07</span>
 
 <a id="p178"></a>Il chopper di Olduvai risale a circa due milioni di anni fa: un manufatto in pietra rinvenuto in Tanzania, che serviva alla macellazione degli animali, a rompere le ossa, e anche a staccare le cortecce dagli alberi. L’uomo è sempre stato un opportunista nella competizione con gli altri animali per il cibo – un opportunista di talento, però: non avendo armi proprie, né artigli né forza fisica, ha dovuto adattarsi, e molte volte mangiava i resti di quello che i predatori lasciavano. Questo è stato il primo strumento che ci ha permesso un’evoluzione.
 
@@ -856,8 +696,6 @@ Gli oggetti quindi dicono molto su chi li ha fabbricati: dal momento in cui i no
 
 </div>
 
-<span class="tc">2:17:35</span>
-
 <a id="p187"></a>L’altro è un’ascia da pugno, la prima invenzione tecnologica di questo genere: risale a un milione e duecento-un milione e quattrocentomila anni fa, sempre dalla zona di Olduvai, in Tanzania. Ha una forma molto più sofisticata del chopper: poteva tagliare, squartare, tagliare le pelli – e con le pelli ci si poteva rivestire. Per un milione di anni ha rappresentato l’intero armamentario tecnologico dell’uomo. Ed è stato importantissimo anche perché, rendendo più facile uccidere gli animali e procurarsi il cibo, ha lasciato più tempo – tempo per scambiarsi le idee. Soprattutto, è stato un biglietto per l’estero: con quello strumento l’uomo poteva spostarsi, ed è ciò che ha permesso le prime migrazioni dall’Africa.
 
 ![Immagine 52 – Il cibo](img/052.jpg){ loading=lazy style="width:67%" }
@@ -894,8 +732,6 @@ L’ascia era diventata il biglietto per il resto del mondo.
 
 </div>
 
-<span class="tc">2:19:52</span>
-
 <a id="p195"></a>Questo è forse il pezzo che personalmente mi è piaciuto di più: le renne che nuotano, un capolavoro di circa undicimila anni fa, ritrovato in Francia, scolpito su un osso di mammut. Un maschio dietro e una femmina di renna che stanno attraversando il fiume. Ci fa vedere che l’uomo di allora aveva già capacità di osservazione – in fondo era il cibo che attraversava il fiume – e che aveva passato molto tempo a guardare quegli animali, perché le corna sono ripiegate all’indietro, come fanno le renne quando nuotano. È una vera opera d’arte, molto commovente.
 
 ![Immagine 53 – Il cibo](img/053.jpg){ loading=lazy style="width:48%" }
@@ -929,8 +765,6 @@ Ma l’esplosione nel cervello umano di questa creatività e immaginazione ha pe
 Questa immagine di renne non aveva una funzione pratica, era pura forma: la rappresentazione di un mondo che l’uomo era in grado di sperimentare, ma anche di immaginare.
 
 </div>
-
-<span class="tc">2:21:17</span>
 
 <a id="p201"></a>Questo è un pestello in pietra di circa seimila anni fa, dalla Nuova Guinea. Undicimila anni fa, quando c’erano le renne, era il periodo dell’ultima glaciazione; seimila anni fa la glaciazione si era ritirata, erano cresciute le erbe, erano venuti fuori il frumento e gli altri cereali, i mari si erano alzati, era cambiata la morfologia della terra. Non più solo carne cotta sul fuoco, dunque: con questo pestello si sminuzzavano erbe e cereali. In Medio Oriente il frumento e il grano, in Cina il riso, in Africa il sorgo.
 
@@ -966,8 +800,6 @@ Gli uomini vivevano adesso in villaggi di 200-300 persone, una densità abitativ
 
 </div>
 
-<span class="tc">2:22:55</span>
-
 <a id="p213"></a>Quando prima Lorenzo diceva che l’uomo non mangia solo per vivere ma vive anche per mangiare, il pestello dimostra chiaramente il passaggio. Essendo noi svantaggiati rispetto agli altri animali, abbiamo dovuto usare il cervello, che in un processo di autoalimentazione si è evoluto: il frumento e il riso in natura sono quasi immangiabili, hanno bisogno di essere sminuzzati, bolliti – una sequenza di passaggi che gli animali non possono nemmeno concepire. È la differenza fondamentale.
 
 <div class="riquadro" markdown>
@@ -995,8 +827,6 @@ Sfruttando l’intelligenza abbiamo così avuto un vantaggio competitivo, perch�
 Si ritiene che questo pestello, vera opera d’arte, per la sua forma e nonostante l’usura, non sia stato usato quotidianamente, ma in occasione di rituali, feste, riunioni e celebrazioni di momenti chiave della vita.
 
 </div>
-
-<span class="tc">2:24:13</span>
 
 <a id="p222"></a>Questa è la statuetta degli amanti di Ain Sakhri, rinvenuta nei pressi di Betlemme, di circa novemila anni fa. È legata al cibo per un motivo: finita la glaciazione c’era più cibo a disposizione, e forse più tempo per cominciare a pensare a noi stessi. Gli amanti sono seduti, intrecciati con le gambe e le braccia. Gli animali non dovevano più migrare, quindi non dovevamo più seguire il cibo, e ci si poteva fermare in certi luoghi. Quello che sorprende è che, vista da angolazioni diverse, la statuetta può sembrare un pene, una vagina, un paio di seni; ed è piccolissima, dieci centimetri.
 
@@ -1036,11 +866,7 @@ La statuetta è stata ritrovata nel deserto di Giudea in una grotta, insieme ad 
 
 </div>
 
-<span class="tc">2:26:23</span>
-
 <a id="p232"></a>Pensate: in quel momento tutti gli abitanti del globo, da calcoli fatti, erano forse cinque milioni e mezzo o sei – l’attuale popolazione di Londra. Allora il rapporto con l’ambiente poteva essere aggressivo, perché l’ambiente lo consentiva; i miliardi che siamo adesso non ce lo consentono più. Forse la prossima apocalisse, come si dice, sarà per il possesso dell’acqua; e forse, come dicono alcuni, dovremmo rivedere la nostra dieta, diminuendo la percentuale di proteine animali a favore di quelle vegetali, che consumano meno acqua.
-
-<span class="tc">2:27:36</span>
 
 <a id="p233"></a>Questo è un vaso Jōmon, del Giappone, di circa cinquemila anni fa. Vasi di questa tipologia sono però nati fra i sedici e i diciassettemila anni fa, molto prima che dalle nostre parti fosse scoperta la ceramica – in genere si riteneva che la ceramica fosse nata alla fine della glaciazione. È importante per il cibo, perché un vaso in ceramica permette la conservazione: non si deteriora, è stabile. E si può cuocere: in Giappone, in quel periodo, si viveva ancora di caccia ma si mangiavano soprattutto noci e prodotti selvatici, tutto cibo che doveva essere cotto. Sostanzialmente la zuppa è nata in Giappone, e il vaso lo dimostra. Quella foglia d’oro che si vede all’interno è posticcia: questi vasi furono ricercati dagli imperatori degli ultimi due o tre secoli e venivano ulteriormente valorizzati così.
 
@@ -1080,8 +906,6 @@ I vasi così riscoperti dagli antiquari in quel periodo ebbero una nuova vita in
 
 </div>
 
-<span class="tc">2:30:04</span>
-
 <a id="p244"></a>Questi sono i fiaschi di Basse-Yutz, ritrovati in Francia, del 450 a.C. circa. Ciò che sorprende è che – come diceva Lorenzo – in quel periodo dalla Russia al Portogallo non c’era quasi nulla nel mezzo: qualche villaggio, ma non moneta, non cultura. Eppure questi vasi non sono d’importazione, sono prodotti di quella zona; sono stati ritrovati in tombe insieme ad altri oggetti provenienti soprattutto dall’Italia, che era il centro del mondo culturale di quel periodo insieme alla Grecia. Ricordano molto l’arte etrusca. Sulla sommità di uno dei fiaschi ci sono tre cani che si guardano: è lì che doveva posarsi l’occhio del commensale sulla tavola imbandita. Pezzi di estrema raffinatezza.
 
 ![Immagine 57 – Il cibo](img/057.jpg){ loading=lazy style="width:59%" }
@@ -1116,8 +940,6 @@ Su ciascun fiasco ci sono 120 frammenti di corallo, e la lavorazione è raffinat
 
 </div>
 
-<span class="tc">2:32:30</span>
-
 <a id="p256"></a>Un altro oggetto è la coppa Warren, che prende il nome dal proprietario che l’acquistò; è stata ritrovata a Gerusalemme e risale a un periodo fra il 5 e il 15 d.C. Serviva per bere nei banchetti romani. Le figure sono scene di omosessualità: a sinistra un giovane a cavalcioni di uno più anziano – si vede dalla barba – a destra due giovinetti; in basso un bambino che spia dalla porta. La cosa interessante è che la scena è ambientata idealmente in Grecia, non a Roma: non è la fotografia dell’ambiente romano, ma una collocazione ideale, perché l’omosessualità, piuttosto diffusa in un certo livello della società romana, veniva pensata in quel contesto.
 
 ![Immagine 58 – Il cibo](img/058.jpg){ loading=lazy style="width:59%" }
@@ -1143,8 +965,6 @@ La coppa raffigura due varianti di un atto omosessuale:
 <a id="p259"></a>La cosa interessante è che la scena è ambientata nella Grecia classica, nei miti della cultura greca: questo forniva un alibi e, strappandola alla pornografia, la trasformava in arte.
 
 </div>
-
-<span class="tc">2:34:42</span>
 
 <a id="p260"></a>L’ultimo oggetto è la pepaiola di Hoxne, ritrovata in Inghilterra e databile fra il 350 e il 400 d.C., alla fine dell’impero romano. Serviva a macinare il pepe, ed è la prova che il pepe era arrivato nelle classi alte della provincia romana d’Inghilterra. Il pepe aveva un valore inestimabile: pensate che i Visigoti, quando attaccarono Roma nel 408, per convincersi ad andarsene vollero, oltre a oro, argento e vesti, una tonnellata di pepe.
 
@@ -1194,8 +1014,6 @@ Giuliana non tornò più a riprendere il tesoro, che è rimasto lì sepolto per 
 
 </div>
 
-<span class="tc">2:35:53</span>
-
 <a id="p276"></a>Sul pepe consiglio un saggio di Carlo Maria Cipolla, *Allegro ma non troppo*, dove tratta della teoria del pepe e ricostruisce come Pietro l’Eremita, che predicava la crociata, in realtà andasse a prendere ben altro, e non solo per motivi di fede; o di come la guerra dei Cent’anni sia scoppiata per il controllo delle zone viticole francesi, essendo il vino inglese notoriamente pessimo. Il pepe e le spezie sono rammentati più volte nel *Cantico dei Cantici*.
 
 ![Immagine 60 – Il cibo](img/060.jpg){ loading=lazy style="width:58%" }
@@ -1216,75 +1034,41 @@ Giuliana non tornò più a riprendere il tesoro, che è rimasto lì sepolto per 
 
 </div>
 
-<span class="tc">2:37:03</span>
-
 <a id="p280"></a>All’inizio del V secolo, dunque, questa spezia si era già fatta strada per tutto l’impero romano, dall’India all’East Anglia, dove la pepaiola è stata ritrovata; la Gran Bretagna era diventata parte dell’impero nel 43 d.C., trecento anni prima. Per arrivare fino in Inghilterra il pepe doveva fare un percorso lunghissimo: con la nave, attraverso l’Africa, il Mediterraneo, fino a Roma e da lì su. Voleva dire molti soldi: se lo potevano permettere solo le famiglie più ricche. La pepaiola apparteneva a una famiglia nobile che, alla caduta dell’impero, dovette abbandonare tutti i beni in Inghilterra: furono sepolti, probabilmente nella terra della villa, e sono rimasti lì fino al 1992, quando li ha ritrovati un contadino. Si è capito chi fosse il proprietario perché insieme alla pepaiola sono stati ritrovati altri oggetti di valore, fra cui un braccialetto con un’incisione che nominava Giuliana. Da qui l’importanza del pepe in tutta la storia economica di quel periodo: basti pensare alla Compagnia delle Indie, nata qualche secolo dopo per andare a prendere le spezie in Oriente e in India.
 
 </div>
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">2:39:16</span>
-
 <a id="p281"></a><span class="chi">Lorenzo Poggi</span> Abbiamo già visto il cibo come rapporto con la natura, e il pane come elemento tipicamente umano. Quando Omero vuole dirci che i ciclopi sono simili agli uomini, giganteschi ma non umani, dice che Polifemo appare non come un uomo che mangia pane, ma come un picco selvoso. Se è uomo mangia pane, altrimenti è un picco selvoso: la distinzione è proprio nel cibo.
-
-<span class="tc">2:40:08</span>
 
 <a id="p282"></a>Nell’età dell’oro, dice Esiodo, si mangiano solo frutta e verdura, perché siamo in pace con la natura e nessuno uccide gli animali, che sono nostri compagni e abitano la natura con noi, e non oggetti di sfruttamento.
 
-<span class="tc">2:40:39</span>
-
 <a id="p283"></a>Finché la città, dice Platone nella *Repubblica*, si mantiene una città fondata e pensa alla propria sopravvivenza, è una città che mangia vegetariano: solo cibi vegetali e frutta. Quando invece si espande e diventa una città che conquista, allora entrano nella dieta le carni. C’è una relazione strettissima fra il cibo, l’atteggiamento nei confronti del mondo e la posizione sociale.
-
-<span class="tc">2:41:16</span>
 
 <a id="p284"></a>Alessandro Magno – lo dice il nome – mangia da imperatore. Quanto mangia? Mangia molte carni. Così narrano i biografi: un divoratore enorme e temuto. Enrico VIII, basta vedere le sue effigi. Sono nobili soprattutto del nord, imperatori e re, e devono far capire quanto siano potenti e aggressivi, sia verso gli altri sia verso il mondo: proprio perché sono mangiatori di carne.
 
-<span class="tc">2:42:57</span>
-
 <a id="p285"></a>Quando invece si fonda la città e la si vuole in accordo con la natura – Platone, *Repubblica* – che cosa si mangia? Legumi, miele, formaggio. Ma non carne. E di nuovo: Pitagora. Pitagora ci ha lasciato la dieta: quella che una volta chiamavamo dieta pitagorica.
-
-<span class="tc">2:43:44</span>
 
 <a id="p286"></a>A lui, nonostante tutte le verdure, non piacevano le fave. E ci muore, per questo. I crotoniati si accorsero che i pitagorici, usciti dalla scuola di Pitagora, stavano occupando tutti i posti dirigenziali nella città di Crotone: stavano tentando un golpe, mettevano i loro uomini nei posti, avevano fatto una legge elettorale particolare, li nominavano direttamente. Allora decisero di defenestrarli – e non per modo di dire: li fecero proprio passare dalla finestra. Era tutta gente seria, competentissima, sussiegosa, che non rideva mai perché il riso scompone, e che non mangiava carne e soprattutto non mangiava fave.
 
-<span class="tc">2:45:01</span>
-
 <a id="p287"></a>Defenestrati quelli, i crotoniati andarono al covo della scuola e vi dettero fuoco; molti perirono nell’incendio, altri fuggirono. Anche Pitagora, ormai vecchio, scappò di notte in mutande e si trovò davanti un campo di fave. E pur di non sdraiarsi in mezzo all’odiato baccello, per non essere visto, rimase in piedi: così lo videro, e fecero anche di lui quello che avevano fatto agli altri.
-
-<span class="tc">2:45:47</span>
 
 Tutta la nostra storia medievale, dove la differenza fra le classi si capisce da ciò che si mangia, la ritroviamo in queste cose.
 
-<span class="tc">2:46:07</span>
-
 <a id="p288"></a>Il cristianesimo non ha una dieta alimentare particolare. San Paolo dice semplicemente che bisogna essere moderati – è aggiornatissimo, San Paolo: bisogna mangiare poco, variato, ma di tutto. È la verità della fede: una verità perfetta, molto equilibrata. Il santo invece accentua il distacco dal mondo anche come distacco dal cibo.
-
-<span class="tc">2:46:58</span>
 
 <a id="p289"></a>Nel Medioevo, per i poveri, c’è il famoso pentolone di Altopascio: vicino all’ospedale del Tau, dove arrivano i pellegrini, arde sempre il fuoco sotto una caldaia immensa dove viene cotta la zuppa per i pellegrini e per i poveri. Quando cresce il numero dei pellegrini si aggiunge acqua – brodi lunghi –, e tutto quello che viene donato finisce lì dentro. L’immagine del pentolone di Altopascio è rimasta nella nostra storia.
 
-<span class="tc">2:47:42</span>
-
 <a id="p290"></a>Succede lo stesso nelle case: sul fuoco c’è il paiolo, e dentro si bolle tutto quello che c’è; se c’è del pane vecchio lo si mette e ci si butta sopra un po’ di quella brodaglia, che rimane a bollire. Se non viene finita rimane, e si aggiunge. Non è che tutte le sere si metta la pentola in lavastoviglie. C’è un momento in cui viene lavata: per la Quaresima. Perché prima delle Ceneri, per essere sicuri che non ci sia rimasto qualche brincello di carne, si pulisce il paiolo, si consuma quello che c’è, e poi si rimette l’acqua e tutte le verdure.
-
-<span class="tc">2:49:44</span>
 
 <a id="p291"></a>San Paolo dunque non ha dato ai cristiani una dieta religiosa; però la moderazione. Il santo invece fa un cammino ascetico di separazione dal cibo: Santa Fina, Santa Caterina da Siena. Caterina, donna esemplare, santa del Medioevo, patteggia con Dio la mortificazione del proprio corpo. Il suo biografo ne è entusiasta: lei è analfabeta, è lui che scrive per lei, che scrive tutte le lettere – e Caterina ne manda in giro ai papi, perché pensa di parlare per Dio. Fa della mortificazione del corpo attraverso il cibo uno strumento di patteggiamento con Dio per ottenere qualcosa: il ritorno del papa da Avignone a Roma; e per la madre, monna Lapa, vuole che muoia dopo di lei. Vuole restare vergine, e lo dice subito, a dodici-sedici anni. È la ventiduesima figlia di monna Lapa, gemella: la sorella gemella muore subito e a lei tocca tutto il latte della mamma – sennò erano guai per tutte e due. E non è nemmeno l’ultima, perché dopo Caterina monna Lapa avrà ancora figli.
 
-<span class="tc">2:52:37</span>
-
 <a id="p292"></a>Monna Lapa, per dissuaderla, la porta a Bagno Vignoni, alle terme, per farle vedere gli uomini nudi: «quando li avrai visti, poi deciderai». Ma Caterina naturalmente va a bagno la sera, vestita di un lungo camice, e va a mettersi allo sbocco dell’acqua calda, e si prende anche delle ustioni.
-
-<span class="tc">2:53:32</span>
 
 <a id="p293"></a>Arriva fino al punto di non mangiare più niente, tanto da essere in punto di morte; e il suo biografo, che la assiste fino in fondo, le fa avere un pezzetto di pane con sopra un po’ di miele. Caterina lo mette in bocca e dice che è troppo, che la vogliono avvelenare, che non può mangiare tutta quella roba.
 
-<span class="tc">2:53:51</span>
-
 <a id="p294"></a>Quindi il cibo – rapporto con il mondo, strumento di salvezza, di rapporto con Dio – nell’uomo del Medioevo diventa, proprio per questa importanza simbolica fondamentale, un elemento trascinante. Ci lasciamo qui per ora, ma è solo un aspetto. Grazie.
-
-<span class="tc">2:54:36</span>
 
 Grazie a voi, e arrivederci alla prossima volta.
 

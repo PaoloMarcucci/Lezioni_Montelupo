@@ -19,55 +19,33 @@ description: "C’è ancora posto per l’utopia e per la rivoluzione?"
 
 <div class="turno s-paolo" markdown>
 
-<span class="tc">0:05:46</span>
-
 <span class="chi">Paolo Marcucci</span> Grazie di essere venuti. Iniziamo la serata di stasera. Volevamo, come abbiamo fatto l’anno scorso, far circolare nella pausa – anzi, nelle pause – questo elenco di titoli: abbiamo provato a buttare giù qualcosa per il prossimo anno. Naturalmente c’è posto anche per vostre proposte, e nelle ultime due serate di quest’anno faremo la classifica di quelli che hanno ottenuto più preferenze, che saranno poi i temi che proporremo l’anno prossimo. Lorenzo, vuoi anticipare due parole su questi temi?
 
 </div>
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">0:06:44</span>
-
 <a id="p1"></a><span class="chi">Lorenzo Poggi</span> Sì. Dunque, vi anticipo: abbiamo fatto dieci titoli, dieci possibili tematiche, che vedete scritte. Rapidamente. La prima: «Paure e manie degli italiani», accentuate, come dire, da due fattori. Il primo è che è venuto meno quello che era la prospettiva sicura e il conforto della religione: la religione è sempre più qualcosa che riguarda la carità, la relazione con gli altri, e sempre meno qualcosa di sacro che va al di là, che rassicura come mistero; quindi questo elemento consolatorio ha ormai scarsa presa, e questo aumenta l’angoscia. L’altro elemento, se ci pensate, è l’incontrollabilità, in fondo, delle condizioni di vita: condizioni di vita che apparivano controllabili, in qualche modo comprensibili, diventano invece sempre più lontane, sempre più difficilmente controllabili. Quello che era visto come uno sviluppo sicuro – pensate alla delusione dell’America nella crisi attuale –... E quindi queste incertezze aumentano, e ci sembrava opportuno interrogarci su paure, manie, angosce attuali del carattere del nostro popolo.
-
-<span class="tc">0:08:36</span>
 
 <a id="p2"></a>La seconda è «La percezione del colore tra storia simbolica e innovazioni tecniche». Questa è una cosa nuova, ma particolarmente interessante, perché il colore è parte integrante, fondamentale della nostra esistenza e della nostra vita: ha un valore simbolico, ma è anche qualcosa che si gestisce con le emozioni, e ci sono fortissime innovazioni tecniche. Una cosa sola, poi passiamo all’altra: pensate che noi siamo abituati a vedere colori metallizzati – quasi tutte le automobili, anche se sono nere o bianche, ormai sono metallizzate ; nell’antichità, nel Medioevo, l’unico colore metallizzato esistente era quello degli insetti, se ci pensate: era l’unico colore metallizzato visibile. E quindi pensate alla diversità, alla trasformazione della percezione. Comunque il discorso sul colore credo si spieghi da sé.
 
-<span class="tc">0:09:46</span>
-
 <a id="p3"></a>Poi abbiamo un discorso sull’arte – qui abbiamo già lavorato un po’ sul titolo: «Dall’originale all’orinale», breve, dell’arte a cavallo di due secoli. Cioè: dall’opera che vale perché è fatta dall’artista, perché l’artista in essa si esprime, e quindi ha valore perché originale, all’orinale, il famoso orinatoio di Duchamp, cioè un oggetto che non è più fatto dall’artista ma è preso dalla realtà. In questo breve viaggio a cavallo di due secoli vedremo se riusciremo a chiarire questa cosa.
-
-<span class="tc">0:10:28</span>
 
 <a id="p4"></a>«Fedeltà e tradimento nella vita amorosa»: qui non commenterei, perché credo che si capisca che cosa sia; vedremo di darne una dimensione filosofica, se ci riusciamo. «L’Europa che verrà»: anche questo credo che non abbia bisogno di essere commentato; proveremo insieme a fare delle illazioni sui caratteri del tempo presente e sui possibili, prevedibili sviluppi futuri.
 
-<span class="tc">0:11:00</span>
-
 <a id="p5"></a>Il sesto è «L’ospite inquietante». «L’ospite inquietante» è la definizione che Nietzsche dà del nichilismo: questo ospite inquietante che si aggira è inquietante perché porta l’inquietudine dell’incertezza, del dubbio, la fine di quelli che erano i riferimenti sicuri, dei valori che invece non danno più affidamento e stanno scomparendo. Quindi vedremo questo aspetto.
-
-<span class="tc">0:11:42</span>
 
 <a id="p6"></a>«La storia dell’anima»: il fatto che l’uomo si sia dotato di un’anima e che questa in qualche modo si relazioni con il corpo, che ci sia questo dualismo che compone l’essere umano, ha una lunghissima storia nel pensiero e nella filosofia che caratterizzano la nostra cultura. Proviamo insieme a ripercorrerne i punti essenziali, a capire. Pensate che in Cartesio l’anima diventa l’elemento nel quale si comprende e trova definizione tutto il resto del mondo; fino a lui, fino a Cartesio, l’anima era sempre stata qualcosa di definito in sé, che abitava qualcosa di diverso. Solo un accenno: pensate a che cos’è l’anima. Con questa storia dell’anima proveremo a ripercorrere certi elementi salienti della nostra cultura.
 
-<span class="tc">0:12:47</span>
-
 La sto facendo troppo lunga, rapidamente. «Filosofia dell’ignoranza»: questo è un po’ difficile, e per semplificarlo mi sa che l’ho reso più difficile. Quando conosciamo, sentiamo che c’è altro da conoscere; ma come sappiamo che c’è altro, se non lo conosciamo? Da qui il problema, detto in termini tecnici: ci appoggiamo a un realismo epistemico o ci accontentiamo di un realismo metafisico? Non ditelo in giro, se no dicono: «Ma questo che dice?». Vabbè, era così, perché a volte i linguaggi diventano anche un po’ criptici. Comunque proveremo a fare questo discorso.
 
-<span class="tc">0:14:02</span>
-
 «L’esistenza tra pubblicità e spettacolo»: credo che questo sia un tema attualissimo. Ciò che noi facciamo, in fondo, è metterci in vetrina. Una delle ultime cose è fare il *selfie* e metterlo subito sui social: ci si mette subito in vetrina appena abbiamo una nuova immagine di noi, e mi «vetrinizzo» qualche volta anche mentre faccio delle cose che non sarebbe proprio bene mettere in vetrina; ma ormai è così. Anche l’intimo non è più intimo, perché è diventato roba da vetrina: qualche tempo fa vennero di moda dei pantaloni che facevano vedere quello che di solito si era sempre tenuto dentro i pantaloni, le mutande, che naturalmente dovevano essere firmate, perché si facevano vedere. Quindi c’è nel nostro tempo una vetrinizzazione di ciò che invece è intimo. Vabbè, parleremo della vetrina.
-
-<span class="tc">0:15:09</span>
 
 <a id="p7"></a>E l’ultima: «Che cos’è la moda?». Anche qui, pensate, la moda che cos’è? È stato fatto un calcolo – perché ci sono delle ricerche accuratissime – secondo cui ogni quarant’anni le gonne delle signore raggiungono la posizione che avevano quarant’anni prima: quindi, se partiamo dalla gonna lunga, dopo quarant’anni riarriviamo alla gonna lunga. È stato fatto uno studio accurato; vi dico soltanto questo, poi ne parleremo. Allora tocca a voi: scegliete e fate anche altre proposte.
 
 </div>
 
 <div class="turno s-paolo" markdown>
-
-<span class="tc">0:15:49</span>
 
 <a id="p8"></a><span class="chi">Paolo Marcucci</span> Le scelte sono naturalmente fino a un massimo di sette, che è il numero delle nostre serate annuali. Detto questo, partiamo con l’argomento di stasera, con la mia prima parte. Il tema di stasera, la rivoluzione e l’utopia, si può affrontare da molti punti di vista: si usa il termine «rivoluzione» in molti contesti, rivoluzione nell’arte, nella medicina eccetera. Faremo una breve storia delle rivoluzioni e poi, in questa prima parte, ci focalizzeremo sul periodo italiano dagli anni Cinquanta agli anni Settanta, in cui c’è stato il periodo massimo della rivoluzione; da qui anche l’immagine iniziale del frontespizio, con l’eskimo, con cui Lorenzo si è presentato stasera: l’eskimo originale di quel tempo.
 
@@ -82,8 +60,6 @@ Il tema è vasto e si può affrontare da molti punti di vista.
 <a id="p11"></a>Faremo una brevissima storia delle rivoluzioni e una focalizzazione sul tema della rivoluzione degli anni Sessanta/Settanta e delle implicazioni economiche, sociali e politiche di oggi.
 
 </div>
-
-<span class="tc">0:17:08</span>
 
 <a id="p12"></a>L’etimologia della parola «rivoluzione» viene da «rivoltare», «rivolgere»: significa sostanzialmente sollevazione di un popolo per sconvolgere l’ordine costituito. Il termine ha anche un’accezione un po’ ambigua, perché può essere positivo o negativo: cioè un nuovo ordinamento, una porta sull’avvenire, oppure, al contrario, il crollo, il rovesciamento, dal punto di vista di chi ha il potere in quel momento. Quindi è un termine che si può interpretare in due modi. I rivoluzionari che cosa dicono? Sostanzialmente una cosa sola, che era un po’ il motto del ’68: «Vogliamo il mondo, questo mondo, e lo vogliamo ora». La rivoluzione è anche uno slancio verso il futuro, una proiezione per quello che sarà dopo di noi, e forse anche un riscatto del passato. I rivoluzionari non vogliono più aspettare un domani, un aldilà: vogliono il mondo in quel momento.
 
@@ -104,8 +80,6 @@ Il tema è vasto e si può affrontare da molti punti di vista.
 <a id="p17"></a>I rivoluzionari non possono più aspettare le promesse, non hanno più pazienza e non accetteranno più solo la ricompensa dell’Aldilà.
 
 </div>
-
-<span class="tc">0:18:16</span>
 
 <a id="p18"></a>Entriamo nella parte geopolitica. Le prime rivoluzioni nel mondo occidentale sono state quelle liberali borghesi. Le due rivoluzioni inglesi, la prima del 1642 e la seconda del 1688, in cui vennero sconfitti sostanzialmente i monarchici e si diede vita al primo Parlamento del mondo occidentale: questa è la prima rivoluzione, quella inglese, liberale. La Rivoluzione americana, in cui tredici Stati si ribellarono al dominio inglese sull’America e formarono il primo nucleo di Stati che sarebbero poi diventati gli Stati Uniti d’America. La Rivoluzione francese, per antonomasia l’inizio della nostra età contemporanea: è la nascita della borghesia che prende il potere al posto dell’aristocrazia, con la proclamazione dei diritti dell’uomo eccetera.
 
@@ -145,8 +119,6 @@ Il tema è vasto e si può affrontare da molti punti di vista.
 
 </div>
 
-<span class="tc">0:19:18</span>
-
 <a id="p32"></a>Prima delle rivoluzioni socialiste, però, nasce tutta una cultura che porterà poi allo svolgersi delle rivoluzioni socialiste, cioè la cultura dei lavoratori. Il primo momento è il 1848, con la pubblicazione del *Manifesto del Partito Comunista* di Marx ed Engels, che era stato commissionato dalla Lega dei Comunisti. «Uno spettro si aggira per l’Europa: lo spettro del comunismo», lo sappiamo tutti; e finisce con «Proletari di tutti i paesi, unitevi!».
 
 ![Immagine 6 – C’è ancora posto per l’utopia e per la rivoluzione?](img/006.jpg){ loading=lazy style="width:30%" }
@@ -185,8 +157,6 @@ Finisce con la frase: «Proletari di tutti i paesi, unitevi!»
 
 </div>
 
-<span class="tc">0:20:00</span>
-
 <a id="p43"></a>Nel *Manifesto* sono famosi i dieci punti, che sono importanti perché verranno ricordati spesso nella storia anche dai non comunisti: l’espropriazione della proprietà fondiaria, l’imposta fortemente progressiva, l’abolizione del diritto di successione... non sto a leggerli tutti. «Proletari di tutti i paesi, unitevi»: nasce l’Internazionale del 1864, conosciuta come Prima Internazionale. L’idea è che i popoli, indipendentemente dall’etnia e dalla religione, hanno sostanzialmente gli stessi problemi e quindi si devono unire tutti insieme per risolvere i problemi dei lavoratori: questo è lo scopo principale.
 
 ![Immagine 7 – C’è ancora posto per l’utopia e per la rivoluzione?](img/007.jpg){ loading=lazy style="width:59%" }
@@ -204,8 +174,6 @@ L’idea è che gli uomini sono uguali e che ognuno è ciò che è non in conseg
 <a id="p46"></a>L’Internazionale si pose soprattutto degli obiettivi pratici da conseguire per migliorare la condizione dei lavoratori: tra questi si ricorda la limitazione della giornata lavorativa a otto ore.
 
 </div>
-
-<span class="tc">0:20:51</span>
 
 <a id="p47"></a>Nascono i sindacati. In Italia la FIOM è il primo: nasce a Livorno – nasce tutto a Livorno, il Partito Comunista, la FIOM; chissà che cosa nasce ora a Livorno – il 6 giugno 1901. La FIOM darà poi vita alla CGIL, ma prima nasce la FIOM. Tra l’altro fu il primo sindacato a firmare un contratto collettivo – prima i contratti collettivi non esistevano : la FIOM firma il contratto collettivo il 3 dicembre 1906 con la fabbrica di automobili Itala di Torino.
 
@@ -227,8 +195,6 @@ L’idea è che gli uomini sono uguali e che ognuno è ciò che è non in conseg
 
 </div>
 
-<span class="tc">0:21:33</span>
-
 <a id="p54"></a>Nel 1924 nasce «l’Unità». Che cosa vuol dire che nasce «l’Unità»? Non è soltanto un quotidiano: vuol dire che fino a quel momento i lavoratori non avevano avuto una voce intellettuale che li rappresentasse. Il «Corriere della Sera», che era il giornale del tempo, era espressione di un mondo capitalista che lo finanziava – naturalmente è così, è l’ordine delle cose ; e quindi i lavoratori, autotassandosi, fondano un loro giornale, affinché si possano dire e rappresentare anche le loro esigenze. Questo è lo spirito della nascita dell’«Unità».
 
 ![Immagine 9 – C’è ancora posto per l’utopia e per la rivoluzione?](img/009.jpg){ loading=lazy style="width:59%" }
@@ -245,8 +211,6 @@ L’idea è che gli uomini sono uguali e che ognuno è ciò che è non in conseg
 
 </div>
 
-<span class="tc">0:22:17</span>
-
 <a id="p58"></a>Le case del popolo nascono alla fine dell’Ottocento e si diffondono nel Novecento, nei primi anni del Novecento. Ho messo qui un’immagine della casa del popolo tratta da *Berlinguer ti voglio bene* di Giuseppe Bertolucci, del 1977, con Roberto Benigni. Per chi ha frequentato un po’ le case del popolo, erano un po’ scuole di vita, se si può dire, anche di democrazia; se vi ricordate, alcune scene di questo film le rappresentano bene.
 
 ![Immagine 10 – C’è ancora posto per l’utopia e per la rivoluzione?](img/010.jpg){ loading=lazy style="width:59%" }
@@ -262,8 +226,6 @@ L’idea è che gli uomini sono uguali e che ognuno è ciò che è non in conseg
 <a id="p62"></a>Immagine della casa del popolo tratta da *Berlinguer ti voglio bene*, film del 1977 diretto da Giuseppe Bertolucci, con Roberto Benigni.
 
 </div>
-
-<span class="tc">0:22:50</span>
 
 <a id="p63"></a>Tutto questo aveva preparato il terreno, anche a livello internazionale, perché si sviluppassero le rivoluzioni socialiste. E avviene proprio questo: la Rivoluzione russa del 1917, in cui contro lo zar si proclama la Repubblica socialista; la Rivoluzione cinese, in cui nel 1949 Mao Zedong prende il potere insieme al popolo nella Cina millenaria – se ci pensate, è una rivoluzione enorme – a cui seguirà poi la Rivoluzione culturale: sarebbe da fare un discorso molto particolare su questo tipo di rivoluzione, ma non c’è tempo, magari un’altra volta. La Rivoluzione cubana, del 1953, che si conclude sostanzialmente nel 1959 con la fuga di Batista e la presa del potere da parte di Fidel Castro e Che Guevara. Fidel Castro nel 1953 fu arrestato, e fu allora che pronunciò la frase famosa, durante il processo: «La storia mi assolverà». Questa è l’immagine di Che Guevara e Fidel Castro in quel periodo.
 
@@ -301,8 +263,6 @@ Nella notte tra il 24 e il 25 ottobre i bolscevichi assaltano il Palazzo d’Inv
 
 </div>
 
-<span class="tc">0:24:28</span>
-
 <a id="p75"></a>Queste rivoluzioni che abbiamo passato brevemente in rassegna ci fanno vedere come si muove la storia. Perché la storia si muove: ci sembra che sia sempre tutto uguale, ma non è così, perché la storia produce eventi. Abbiamo visto le rivoluzioni liberali, le rivoluzioni socialiste; se ci mettiamo in mezzo, fino alla metà del secolo scorso, le due guerre mondiali, vediamo che la storia, quando si muove, si muove, e si muove anche in fretta.
 
 <div class="riquadro" markdown>
@@ -319,8 +279,6 @@ A volte sembra che il mondo sia sempre fermo e rimanga lo stesso.
 
 </div>
 
-<span class="tc">0:25:01</span>
-
 <a id="p80"></a>Ma le rivoluzioni socialiste quale ordine volevano abbattere? Perché rivoluzione, abbiamo visto, significa rivoltare, abbattere lo stato precedente. Questa è una rappresentazione di inizio Novecento del sistema capitalistico: vedete, c’è una base piuttosto ampia che regge tutta la costruzione economica che c’è sopra, con i militari, i sacerdoti eccetera. Questa invece è una rappresentazione un po’ più moderna di questa piramide: vedete, la base si è un po’ ristretta, perché c’è una classe media più ampia rispetto al passato. Qui è scritto in inglese, l’ho un po’ tradotto, ma vuol dire questo: quando quelli in cima guardano sotto vedono merda – scusate la parola ; quando quelli sotto guardano sopra vedono solo stronzi – scusate di nuovo la parola – sostanzialmente.
 
 ![Immagine 14 – C’è ancora posto per l’utopia e per la rivoluzione?](img/014.jpg){ loading=lazy style="width:47%" }
@@ -331,15 +289,11 @@ A volte sembra che il mondo sia sempre fermo e rimanga lo stesso.
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">0:26:10</span>
-
 <span class="chi">Lorenzo Poggi</span> È un’immagine bellissima. A proposito, visto che ormai abbiamo cominciato con queste parole: vi ricordate la famosa frase del ’68, che era un proclama? «Quando la merda avrà valore, i poveri nasceranno senza culo».
 
 </div>
 
 <div class="turno s-paolo" markdown>
-
-<span class="tc">0:26:31</span>
 
 <a id="p81"></a><span class="chi">Paolo Marcucci</span> Ma il sistema capitalistico su che cosa si basa? Su che cosa si basava e su che cosa si basa oggi? Diritto di proprietà; esistenza del capitale, da cui il nome; ricorso da parte dell’imprenditore all’acquisto della forza lavoro dell’essere umano, e quindi il salariato; e organizzazione del mercato dove vendere le merci. Queste sono le condizioni con cui si sviluppa il capitalismo.
 
@@ -363,8 +317,6 @@ Idee che circolavano nella matrice europea e che sono state ideologizzate princi
 
 </div>
 
-<span class="tc">0:27:02</span>
-
 <a id="p88"></a>Da dove nasce il capitalismo? Nasce nel Settecento, si forma ideologicamente nel Settecento, e viene messo in letteratura, in teoria economica; viene rappresentato spesso con questo episodio. Ci spostiamo in Francia: c’è un incontro tra Colbert, che era il ministro delle finanze di quel periodo, e un commerciante, Le Gendre. Il ministro, che era in «visita pastorale», gli chiede: «Che cosa posso fare per voi?». Il commerciante risponde: «Che cosa potete fare per noi? Lasciarci fare»: *laissez-faire*. Il *laissez-faire* è il motto del capitalismo, che nasce appunto nel Settecento in Francia.
 
 ![Immagine 16 – C’è ancora posto per l’utopia e per la rivoluzione?](img/016.jpg){ loading=lazy style="width:59%" }
@@ -381,8 +333,6 @@ Idee che circolavano nella matrice europea e che sono state ideologizzate princi
 
 </div>
 
-<span class="tc">0:28:03</span>
-
 <a id="p93"></a>Questa era la premessa. Per tutto il Novecento la domanda popolare era questa: a che cosa ci si può riferire, al modello liberale capitalistico o al modello socialista? Abbiamo visto che c’erano state sia le rivoluzioni socialiste sia quelle liberali, e questo è durato per quasi tutto il Novecento. Gli anni della rivoluzione: cito il ’68, il femminismo, il ’77, l’episodio delle Brigate Rosse, gli autonomi, Lotta Continua eccetera.
 
 ![Immagine 17 – C’è ancora posto per l’utopia e per la rivoluzione?](img/017.jpg){ loading=lazy style="width:59%" }
@@ -397,15 +347,11 @@ Se esiste un simbolo di tutto quel periodo, è sicuramente un capo di abbigliame
 
 </div>
 
-<span class="tc">0:28:47</span>
-
 <a id="p96"></a>Perché ho messo l’eskimo all’inizio come simbolo di questo periodo? Vedete, questa è una fotografia del ’68, con questi ragazzi che indossano l’eskimo. L’eskimo è ricordato anche da una famosa canzone di Guccini: «Portavo allora un eskimo innocente / dettato solo dalla povertà... / e tu lo porteresti e non puoi più», eccetera.
 
 ![Immagine 18 – C’è ancora posto per l’utopia e per la rivoluzione?](img/018.jpg){ loading=lazy style="width:47%" }
 
 ![Immagine 19 – C’è ancora posto per l’utopia e per la rivoluzione?](img/019.jpg){ loading=lazy style="width:47%" }
-
-<span class="tc">0:29:11</span>
 
 <a id="p97"></a>Questo discorso dell’eskimo mi è venuto in mente l’anno scorso, quando sono andato a un incontro al Museo del Tessuto di Prato – era solo la sede, perché si parlava di economia dei distretti industriali : nella sala accanto c’era quest’eskimo. Allora mi è venuta l’idea, perché avevamo già programmato i titoli per l’anno successivo, e gli ho fatto la foto: era questo. L’eskimo è un po’ il simbolo di quel periodo, abbiamo detto; però dietro l’eskimo, che è storia sociale, c’è anche la storia economica, perché quei ragazzi che si mettevano l’eskimo e andavano in giro tutti con l’eskimo... qualcuno li doveva produrre, e li producevano a Prato.
 
@@ -423,8 +369,6 @@ Se esiste un simbolo di tutto quel periodo, è sicuramente un capo di abbigliame
 
 </div>
 
-<span class="tc">0:30:00</span>
-
 <a id="p102"></a>Quindi gli industriali che venivano contestati dai ragazzi in realtà si arricchivano con la vendita dell’eskimo; e questo mi era sembrato un elemento interessante da portare stasera qui a rappresentarci. È uno dei punti fondamentali, questo tra il consumismo e la rivoluzione. C’è stato il boom economico: questa è un’immagine forse un po’ sfocata, non si vede bene, però si vede la 500 con cui si va a fare merenda, il picnic fuori. Era una cosa che i nostri genitori non si potevano certo permettere e che da lì in avanti invece cominciano a permettersi; e quindi c’è questa diatriba tra il consumismo e la rivoluzione.
 
 ![Immagine 21 – C’è ancora posto per l’utopia e per la rivoluzione?](img/021.jpg){ loading=lazy style="width:59%" }
@@ -438,8 +382,6 @@ Se esiste un simbolo di tutto quel periodo, è sicuramente un capo di abbigliame
 <a id="p105"></a>L’accusa di consumismo da una parte, e la consapevolezza che il sistema economico del boom stava esaurendosi.
 
 </div>
-
-<span class="tc">0:30:56</span>
 
 <a id="p106"></a>Negli anni Settanta, infatti, c’è questa contrapposizione tra la linea del Partito Comunista di quel periodo e i ragazzi del ’68 e del ’77, che erano più incentrati sul «soddisfacimento dei bisogni e l’affermazione dei desideri»: questo era un po’ lo slogan. Vi ricordate la famosa contestazione fatta a Lama nel febbraio del ’77, all’Università di Roma, quando fu assaltato sul palco da parte degli autonomi: questa era un po’ tutta la contrapposizione di quel periodo. Famosa poi, il 7 dicembre del ’68, la contestazione alla Scala, che si lega anche alla canzone *Contessa* di Paolo Pietrangeli, se vi ricordate, famosa in quel periodo.
 
@@ -471,8 +413,6 @@ Cambiare veramente la vita? Migliorare le condizioni economiche non era più il 
 
 </div>
 
-<span class="tc">0:31:48</span>
-
 <a id="p112"></a>Poi la rivoluzione naturalmente non fu fatta, e la scelta fu quella di restare all’interno del sistema occidentale; però quei trenta, venticinque anni di lotte hanno lasciato un’eredità sociale e culturale molto importante, di cui a volte ora non ci rendiamo conto, ma che è fondamentale. L’elenco così, di passaggio: il diritto del lavoro, compreso l’articolo 18; la riforma del diritto di famiglia; il diritto allo studio e la scuola per tutti; amministrazioni locali funzionanti e oneste, dove i casi di corruzione in quel periodo, nelle regioni con certe caratteristiche, erano davvero rari, rarissimi. Il divorzio: la legge del 1970 e il referendum del 1974, che vota per il mantenimento della legge.
 
 <div class="riquadro" markdown>
@@ -490,8 +430,6 @@ Diritti civili: divorzio (1970 la legge, 1974 il referendum), aborto.
 </div>
 
 ![Immagine 24 – C’è ancora posto per l’utopia e per la rivoluzione?](img/024.jpg){ loading=lazy style="width:59%" }
-
-<span class="tc">0:32:50</span>
 
 <a id="p117"></a>La rivoluzione delle donne: questa è un’immagine di quegli anni in cui si vede il simbolo del triangolo delle donne. C’è una rivoluzione culturale e sociale, non solo per le donne, ma naturalmente – essendo le donne il 50% della popolazione – di conseguenza anche per gli uomini. *Porci con le ali*: qualcuno forse se lo ricorda, circolava nelle scuole, si passava di mano in mano, perché rappresentava la liberazione da questo punto di vista, la libertà sessuale e anche politica; è un punto importante della liberazione di quel periodo. L’aborto: dopo la legge 194 del 22 maggio 1978, nel 1981 c’è il referendum – siamo già al 1981 – prevalgono i no e rimane la legge sull’aborto.
 
@@ -529,15 +467,11 @@ La legge n. 194 è quella del 22 maggio 1978, con la quale sono venuti a cadere 
 
 </div>
 
-<span class="tc">0:33:53</span>
-
 <a id="p124"></a>Sono un po’ gli ultimi fuochi di quel mondo. Questa è la famosa fotografia in cui si vede Benigni che prende in braccio Berlinguer (Roma, Pincio, 17 giugno 1983). In quel periodo c’è anche la canzone di Gaber, *Qualcuno era comunista*: «Qualcuno era comunista perché la rivoluzione oggi no, domani forse, ma dopodomani sicuramente». È un po’ questo; un periodo che poi naturalmente si conclude con la morte di Berlinguer, l’11 giugno 1984.
 
 ![Immagine 28 – C’è ancora posto per l’utopia e per la rivoluzione?](img/028.jpg){ loading=lazy style="width:47%" }
 
 ![Immagine 29 – C’è ancora posto per l’utopia e per la rivoluzione?](img/029.jpg){ loading=lazy style="width:47%" }
-
-<span class="tc">0:34:29</span>
 
 <a id="p125"></a>Nella seconda parte affronteremo tutte le questioni economiche, sociali e politiche di quel liberalismo e di quel capitalismo; però questo ci serviva come introduzione, per capire che cosa la rivoluzione avesse voluto esprimere e a che cosa si fosse voluta contrapporre, con che cosa si fosse cimentata. Su questo ti darei la parola per la tua parte.
 
@@ -545,55 +479,29 @@ La legge n. 194 è quella del 22 maggio 1978, con la quale sono venuti a cadere 
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">0:34:59</span>
-
 <a id="p126"></a><span class="chi">Lorenzo Poggi</span> Abbiamo seguito Paolo in questo bellissimo discorso, toccando i punti salienti. Facciamo una considerazione: ripartiamo da dove è partito, ripartiamo da Marx, dal vecchio Marx, che diceva una cosa fondamentale agli operai: «Proletari di tutto il mondo, unitevi». In fondo che cosa vuol dire? Vuol dire che, se il lavoro deve diventare un elemento fondante nella storia, bisogna che chi porta il lavoro, il lavoratore, lo imponga; e lo imponga con la lotta, con gli scioperi, con il rischio di fare scioperi a oltranza e arrivare a non poter mangiare, ma tentando di affermare il proprio potere politico e di diventare attore della storia; se no la storia la faranno gli altri. Quindi Marx diceva «unitevi», perché se non vi unite e non riuscite a imporvi rimarrete sempre ai margini della storia: dovete imporvi, e per imporsi occorre l’unità e occorre lottare. Contro chi? Contro l’avversario, contro chi detiene il capitale e ha invece interesse a fare del lavoro una variabile dipendente, soggetta soltanto alle regole del mercato, e quindi, valendosi dell’esercito industriale di riserva – i disoccupati, tantissimi – ad abbassare al minimo il costo del lavoro, i salari.
-
-<span class="tc">0:37:12</span>
 
 <a id="p127"></a>Quindi il ragionamento era molto semplice: non uscire dal capitale – Marx non parla di rivoluzione in questo senso – ma trovare all’interno stesso della struttura capitalista l’elemento che in qualche modo la mette in crisi, che mette in crisi il principio fondante del capitale, la massimizzazione del profitto, facendolo dipendere da altre variabili, che non sono soltanto economiche ma – come potremmo chiamarle? – umanistiche, politiche, chiamiamole come ci pare, ma non certo di mercato.
 
-<span class="tc">0:38:03</span>
-
 <a id="p128"></a>Quindi la rivoluzione, da quel momento in poi... Hegel l’aveva teorizzata – faccio due minuti soltanto, un po’ di professione. Hegel l’aveva già teorizzata nella *Fenomenologia dello spirito*, dove aveva parlato dello scontro servo-signore, della lotta tra signoria e servitù per il riconoscimento: lo scontro tra due volontà, la volontà del servo e quella del padrone. Riusciva vittorioso il padrone, però poi la relazione con il mondo la gestiva il servo, ed era il servo a portare avanti lo sviluppo dello spirito. Marx rilegge questo discorso di Hegel e lo traduce in termini economici: due volontà, la volontà incarnata dal capitale e dal capitalista e la volontà del proletario, dell’operaio, di far valere quello che è l’elemento portante della sua vita, il lavoro.
-
-<span class="tc">0:39:12</span>
 
 <a id="p129"></a>Abbiamo visto – lo vedremo anche con Paolo – che abbiamo una Repubblica fondata sul lavoro, quindi il lavoro come elemento fondamentale. Di questo oggi credo sia rimasto molto poco, quasi nulla, se ci pensate un attimo: il lavoro non solo è difficile da trovare, ma difficilmente riesce anche a spuntare qualcosa che lo faccia diventare un elemento che si contrappone alla legge del mercato e al profitto. È diventato un elemento dipendente.
 
-<span class="tc">0:40:00</span>
-
 <a id="p130"></a>Si chiama «capitale umano». C’è una reminiscenza classica, se ci possiamo scherzare un po’. Al tempo dei Romani, quando c’era la schiavitù, c’erano i notai che registravano l’eredità, e nelle cose ereditate c’erano gli *instrumenta* *sine voce*, che erano gli aratri, e poi gli *instrumenta* *cum voce*, che erano gli schiavi: erano tutti pezzi che servivano per lavorare la proprietà terriera. Io dico che ci sono tuttora quelli *cum voce* e quelli *sine voce*: c’è il capitale finanziario e c’è il capitale umano, ma sempre capitale. Quindi è un elemento estremamente interessante, questo della riduzione a merce, e quindi della riduzione a elemento dipendente; ma su questo torneremo, perché capite che è un elemento fondante del nostro discorso.
-
-<span class="tc">0:41:15</span>
 
 <a id="p131"></a>Marx dice che con la rivoluzione, cioè se si riuscirà a scardinare quello che è stato messo in atto dalla borghesia capitalista e i lavoratori riusciranno ad affermare un mutamento, riusciranno anche a riscattarsi dall’alienazione. L’alienazione consiste – qui siamo nei *Manoscritti economico-filosofici* del ’44; lo dico, se no che figura ci faccio: c’è la filosofia e poi non abbiamo riferimenti –... Dicevo: lì precisamente dice che cosa vuol dire alienazione. Vuol dire, dice Marx, che il lavoro è un’attività prettamente umana: l’uomo con il lavoro si relaziona al mondo e per mezzo di questo soddisfa i suoi bisogni e in qualche modo realizza anche i suoi desideri, si guadagna la propria vita; vive come uomo con il lavoro.
 
-<span class="tc">0:42:34</span>
-
 <a id="p132"></a>Ma quando il lavoro diventa una parte del capitale, e quindi una merce sottoposta alle leggi del mercato, perde questa natura umana e diventa qualcosa di alienante. Perché? Perché l’operaio non vive come essere umano, cioè come chi si relaziona in modo costruttivo, creativo con il mondo per realizzare i propri disegni e concretizzare in oggetti, con il lavoro, i desideri e i bisogni. No: lo fa quando non lavora. Quando lavora è asservito alla macchina. Quindi, dice Marx, nel tempo che dovrebbe essere il tempo di realizzazione della caratteristica umana, l’operaio dipende da un altro, dipende dalla macchina, è poco più che un pezzo della macchina.
-
-<span class="tc">0:43:39</span>
 
 <a id="p133"></a>Nella parte, invece, che è il suo tempo libero – perché il tempo impiegato in quel modo gli serve per pagarsi il tempo libero – mangia, abita una casa, magari fa anche l’amore e ha dei figli, che vanno a ingrossare le file del proletariato futuro; e infatti la caratteristica dell’essere proletario è avere come proprietà i figli, la prole. E quindi, dice Marx: fare figli, dormire, mangiare, abitare lo fanno anche gli animali; non sono solo funzioni umane, sono anche funzioni animali: anche gli animali si nutrono. Quindi l’uomo che cosa fa? Quando dovrebbe essere umano, e relazionarsi al mondo con il lavoro e trasformarlo per soddisfare i propri bisogni e i propri desideri, è poco più di un animale, perché dipende da altri, non è libero, dipende da qualcosa che si chiama mercato. E quando invece è libero, è libero solo di esplicare le sue funzioni, ma quelle sono funzioni animali. Per questo è alienato. Dovrà riscattarsi da questo, e si riscatterà quando imporrà al mercato, con la propria forza contrattuale, le esigenze umane.
 
-<span class="tc">0:45:26</span>
-
 <a id="p134"></a>E qui c’è il vecchio Marx, con tutti i discorsi che sappiamo. Capite che questo oggi non ha nessun significato. Nel ’68 ne parlavamo, ci andammo vicini: c’era un po’ di rivoluzione nell’aria. C’era rivoluzione perché gli americani si rifiutavano di andare nel Vietnam, perché erano stufi di fare la guerra; gli Stati Uniti mandavano i soldati – sapete come – per pochi mesi, per cui era una guerra moltiplicata all’infinito, e moltissimi andavano in guerra. Si andò vicini alla rivoluzione perché nelle università, in tutte le parti del mondo, c’erano rivolte studentesche; ma si andò vicini alla rivoluzione per cose che in fondo erano marginali rispetto a quelle che capitano oggi: per avere più libertà, più libertà di comportamento. Le donne si battevano per essere riconosciute, indipendenti, per avere anche più libertà sessuale, per eliminare l’autorità di qualche persona autoritaria, e non autorevole, che era al potere.
-
-<span class="tc">0:46:55</span>
 
 <a id="p135"></a>Ma sono cose da poco rispetto a quello che subiscono i giovani oggi, se ci si pensa, che hanno 600 euro al mese con un contratto co.co.pro., che dura non si sa nemmeno quanto, e non hanno prospettive di futuro. Ma non è solo questo, è qualcosa di più profondo: questo mina due elementi fondanti dell’essere della società. La prospettiva storica, cioè il fatto che la storia abbia una linea, uno svolgimento, e che il presente prepari un futuro; e mina un altro aspetto, quello di programmare la propria condotta secondo una prospettiva lunga di preparazione al futuro. Per cui spesso e volentieri vediamo che uno dei problemi dei ragazzi è proprio quello di cogliere quello che c’è immediatamente da cogliere e godere, senza pensare alle conseguenze. Perché? Perché non ci sono più prospettive, perché non resta altro che l’immediatezza del presente, la soddisfazione immediata, perché gli abbiamo chiuso il futuro.
 
-<span class="tc">0:48:24</span>
-
 <a id="p136"></a>Non è che il futuro sia chiuso: è che manca questo tipo di prospettiva, che è venuta meno; e venendo meno questo tipo di prospettiva, viene meno la speranza nella rivoluzione. Perché la rivoluzione che cos’è? È partire dalle condizioni esistenti per procurare da lì un futuro migliore: è la nostra visione della storia, quella che ha come precedente la visione giudaico-cristiana del tempo, la linea del tempo.
 
-<span class="tc">0:49:17</span>
-
 <a id="p137"></a>È venuto meno il concetto di una volontà contraria alla mia. Perché i giovani non si ribellano? Perché non fanno proteste come nel ’68, quando si facevano in fondo per la libertà sessuale – sì, cose importantissime, ma rispetto a queste direi abbastanza marginali? Perché non c’è più l’idea umanistica di una volontà che si contrappone alla tua: l’operaio non se la prende più con il padrone, perché il padrone lo...
-
-<span class="tc">0:50:00</span>
 
 <a id="p138"></a>...lo sente come sottoposto, lui stesso, a un’altra forza, che è quella del mercato: una forza anonima, che non ha più la faccia di una persona. E siccome è anonima e lontana – lontana come identificazione, ma vicinissima negli effetti – ribellarsi, fare la rivoluzione, diventa difficile. Abbiamo ucciso l’umanesimo, in questo senso, e quindi non abbiamo più un nemico da combattere: abbiamo quasi una natura, un destino. Il mercato, che non è nessuno, ma che impone a tutti le sue leggi ineluttabili, che non hanno nulla a che vedere con l’umanità, con le prospettive, con la capacità di trasformare il presente per fare un futuro più degno di essere vissuto. Mi fermo, perché vi sto facendo un discorso lunghissimo, non adatto alla cena.
 
@@ -604,11 +512,7 @@ La legge n. 194 è quella del 22 maggio 1978, con la quale sono venuti a cadere 
 
 <div class="turno s-paolo" markdown>
 
-<span class="tc">1:31:15</span>
-
 <span class="chi">Paolo Marcucci</span> Bene, iniziamo con l’ultima parte. Consentitemi di fare un ringraziamento agli amici del Caffè Centofiori. Grazie.
-
-<span class="tc">1:31:52</span>
 
 <a id="p139"></a>Allora, ripartiamo, riprendiamo il discorso partendo dal titolo: «C’è ancora posto per l’utopia e per la rivoluzione?». Questo era il tema di stasera. La risposta sicuramente può essere sì e no, e ora cercheremo un po’ di spiegarlo. Fukuyama nel 1989 fece uscire un saggio, *The End of History*, cioè *La fine della storia*, in cui diceva sostanzialmente che la storia come l’abbiamo vista prima, la storia con la «S» maiuscola, era finita con la vittoria del capitalismo liberaldemocratico sul comunismo. E su questo non ci sono dubbi, perché è andata effettivamente così, quasi in tutto il mondo. Dei due schemi che abbiamo visto all’inizio, della scelta che aveva attraversato tutto il Novecento, uno è completamente cancellato dalle aspettative popolari: il modello socialista non esiste più nell’immaginario, è rimasto solo il modello liberale capitalistico.
 
@@ -625,8 +529,6 @@ E su questa vittoria non ci sono ombre di dubbio.
 </div>
 
 ![Immagine 30 – C’è ancora posto per l’utopia e per la rivoluzione?](img/030.jpg){ loading=lazy style="width:59%" }
-
-<span class="tc">1:33:13</span>
 
 <a id="p142"></a>Questo è il perimetro del modello liberale capitalistico, ed è diventato l’unico perimetro della nostra ideologia: qui non si tratta più di creare un mondo nuovo, un uomo nuovo; si tratta solo di gestire al meglio la società all’interno di questo perimetro. Le regole e i principi fondamentali sono quelli del capitalismo liberale: tutto si svolge all’interno di questo cerchio. Questo comporta anche dei rischi – ora lo vedremo – perché un solo modello di riferimento porta dei rischi; e questo nonostante in Europa, per esempio, si sia costruito un tipo di società di circa mezzo miliardo di persone, tra le più ricche del pianeta. Però il modello liberale che si sta imponendo comporta dei pericoli; vediamo un po’ quali.
 
@@ -646,13 +548,9 @@ E che rischi corriamo…
 
 </div>
 
-<span class="tc">1:34:22</span>
-
 <a id="p146"></a>Intanto, questa è una fotografia che ho fatto passando in macchina a Firenze, a febbraio: su un muro c’era questa scritta, «Ognuno per sé, miseria per tutti». Qualcuno comincia probabilmente a farsi qualche domanda; sociologicamente mi pareva interessante farvela vedere.
 
 ![Immagine 32 – C’è ancora posto per l’utopia e per la rivoluzione?](img/032.jpg){ loading=lazy style="width:30%" }
-
-<span class="tc">1:34:45</span>
 
 <a id="p147"></a>Diceva prima Lorenzo che il lavoro è diventato il principio cardine su cui si basa la nostra esistenza: non è più un mezzo per poter vivere, ma è diventato il fine stesso. Lorenzo citava prima la Costituzione italiana, l’articolo 1: «L’Italia è una Repubblica democratica, fondata sul lavoro». Interessante un aneddoto su questo. Sapete che la Costituzione italiana fu oggetto di discussioni lunghissime tra l’area comunista e quella democristiana, tanto per capirsi; e chi trovò la soluzione per il primo articolo fu Fanfani, perché l’articolo 1 era declinato «fondata sui lavoratori», e questo era troppo di matrice sovietica. Allora Fanfani trovò questa soluzione, «fondata sul lavoro», che è un po’ più morbida rispetto a «lavoratori».
 
@@ -672,8 +570,6 @@ E per questo è diventato l’obiettivo principale delle «riforme» degli ultim
 
 </div>
 
-<span class="tc">1:35:57</span>
-
 <a id="p153"></a>Però il lavoro in questi anni, da quando è finita l’epoca rivoluzionaria, è stato molto ridimensionato nelle proprie aspettative. Lo si vede bene da un grafico – questo è del professor Alberto Bagnai – che mostra gli Stati Uniti, l’Italia e la Germania: si vede che dalla metà degli anni Settanta tutto continua a declinare. Che cos’è? È la percentuale della quota dei salari sul prodotto interno lordo, cioè la percentuale sul totale di un Paese, fatto 100: dalla metà degli anni Settanta in tutti i Paesi è in continua discesa, in Italia in maniera particolare – è la linea verde. Al di là di tanti discorsi, la sostanza è questa.
 
 ![Immagine 33 – C’è ancora posto per l’utopia e per la rivoluzione?](img/033.jpg){ loading=lazy style="width:52%" }
@@ -688,13 +584,9 @@ E per questo è diventato l’obiettivo principale delle «riforme» degli ultim
 
 </div>
 
-<span class="tc">1:37:15</span>
-
 <a id="p156"></a>La rivoluzione capitalistica. Abbiamo detto che il capitalismo ha vinto rispetto al modello socialista che gli si contrapponeva, e questo perché si è dimostrato molto flessibile, anche rispetto alla sua stessa natura, a come era nato. I modelli, principalmente, in tutto l’Ottocento e il Novecento sono questi: liberale, socialdemocratico e conservatore; tre elementi, tre accezioni dello stesso modello. Questo è un po’ lo schema che lo rappresenta (Web Learning, Università di Napoli Federico II): abbiamo il modello conservatore, tipico della Germania, con una variante familista in Italia e in Spagna; il modello liberale degli Stati Uniti, con una variante leggermente diversa in Inghilterra; e il modello socialdemocratico dei Paesi scandinavi, Svezia eccetera. Tutti e tre questi modelli, però, hanno un’identità comune, che è quella dei principi liberali.
 
 ![Immagine 34 – C’è ancora posto per l’utopia e per la rivoluzione?](img/034.jpg){ loading=lazy style="width:53%" }
-
-<span class="tc">1:38:23</span>
 
 <a id="p157"></a>Allora, che cosa è successo negli ultimi quindici-vent’anni? Che si sono affacciati nel mondo modelli liberali diversi. Il primo è quello, per esempio, della Russia di Putin: la Russia ora si pone come concorrente dell’Occidente – pensiamo alle questioni di adesso sull’Ucraina, per esempio, o agli approcci che sta avendo in questo momento con la Grecia, nel caso ci fosse un’uscita della Grecia dall’euro, speriamo di no – e quindi si propone come alternativa. Ma che cosa vuol dire? Vuol dire che il modello capitalistico della Russia qualcuno l’ha definito «democratura», l’incrocio tra democrazia e dittatura: cioè sostanzialmente si dice al popolo «io vi garantisco sicurezza e stabilità, e voi lasciate perdere i temi politici». Questa è un po’ la sintesi di questa natura.
 
@@ -718,11 +610,7 @@ E per questo è diventato l’obiettivo principale delle «riforme» degli ultim
 
 </div>
 
-<span class="tc">1:39:38</span>
-
 <a id="p166"></a>L’esempio della Grecia di questo periodo, se ci avete fatto caso nelle cronache riportate dai giornali, è quello del conflitto tra il ministro delle finanze tedesco, Wolfgang Schäuble, e quello greco, Yanis Varoufakis.
-
-<span class="tc">1:40:00</span>
 
 <a id="p167"></a>Che cosa ha fatto la Grecia? Ha votato democraticamente per Tsipras, per un certo programma: cambiare le politiche nei rapporti con l’Europa. Poi potrebbe riuscirci o non riuscirci, questo è un altro problema. Schäuble che cosa gli ha detto? «Voi siete in un programma, il programma stabilito dall’Europa, e le elezioni non cambiano il programma»: cioè un’entità superiore al popolo sovrano. Che abbia torto o ragione – non entro qui nel merito della questione greca – dal punto di vista democratico questo è importante.
 
@@ -742,11 +630,7 @@ Poi ci possono riuscire o meno: ma è interessante il concetto antidemocratico.
 
 </div>
 
-<span class="tc">1:40:46</span>
-
 <a id="p173"></a>Questo discorso l’aveva già fatto, mi pare, Tremonti, una decina, dodici-tredici anni fa, quando diceva sostanzialmente che nel percorso dei governi europei – ma anche un po’ occidentali, europei in particolare – il margine di scelta di un governo, che sia di sinistra o di destra, è veramente poco, perché le regole sono già state fissate all’interno di quel modello liberale di cui dicevamo prima: in Europa, per esempio, dalla BCE, dalla Commissione europea eccetera. E quindi le possibilità di intervento sono ridotte a poco.
-
-<span class="tc">1:41:31</span>
 
 <a id="p174"></a>È morto due giorni fa proprio Lee Kuan Yew, colui che ha inventato – tra virgolette – il capitalismo a Singapore, il «capitalismo dal volto asiatico»: è un capitalismo che si avvicina molto a quello di Putin e che, guarda caso, è stato preso come esempio dalla Cina di Deng Xiaoping, che l’ha detto quando partirono le riforme del capitalismo di Stato, di quella che è diventata ora la Cina: l’ha preso come modello di riferimento. Allo schema di prima si sono aggiunti negli ultimi vent’anni altri tre modelli: il modello cinese-asiatico, il modello russo e il modello turco, perché anche il modello turco va proprio in questa direzione.
 
@@ -764,8 +648,6 @@ Poi ci possono riuscire o meno: ma è interessante il concetto antidemocratico.
 
 ![Immagine 35 – C’è ancora posto per l’utopia e per la rivoluzione?](img/035.jpg){ loading=lazy style="width:59%" }
 
-<span class="tc">1:42:25</span>
-
 <a id="p179"></a>Che cosa è successo? Sostanzialmente che il legame che negli ultimi 200-250 anni ha unito lo Stato liberale, il capitalismo e la democrazia si sta interrompendo. Questa è la frattura interessante, e pericolosa, dal punto di vista filosofico e intellettuale: capitalismo e democrazia per 250 anni hanno viaggiato in parallelo, e ora non è più così certo. Quindi c’è questo pericolo che si sta profilando.
 
 <div class="riquadro" markdown>
@@ -781,8 +663,6 @@ Poi ci possono riuscire o meno: ma è interessante il concetto antidemocratico.
 <a id="p184"></a>Questo cambiamento ha un significato storico e mondiale: fino a oggi il capitalismo sembrava essere inestricabilmente associato alla democrazia (non sono certo mancati casi di dittatura… il Cile… ma il senso generale era quello).
 
 </div>
-
-<span class="tc">1:43:00</span>
 
 <a id="p185"></a>Oltre a questo c’è un altro problema, di carattere economico, perché dopo duecento anni di crescita quasi ininterrotta del capitalismo si sta delineando una «stagnazione secolare». Questo termine l’ha rilanciato Larry Summers, un economista americano; qualcuno ci aveva pensato dopo la crisi del 1929 in America. Sostanzialmente noi ci siamo abituati a crescere, come economia, dagli anni Settanta – quelli di cui diceva prima Lorenzo: tra i problemi dei giovani d’oggi e quelli che avevano da questo punto di vista negli anni Settanta ci corre tanto – perché prima eravamo abituati a crescere a tassi di PIL del 4, 5, 6, a volte anche 7%, i tassi cinesi di oggi, sostanzialmente. Invece ora c’è la stagnazione secolare: se guardate il telegiornale la sera, quando danno le previsioni dell’Istat o del governo, 0,01... Questo significa, in termini di lungo periodo, stagnazione secolare: vuol dire che l’economia non cresce più.
 
@@ -804,11 +684,7 @@ Poi ci possono riuscire o meno: ma è interessante il concetto antidemocratico.
 
 </div>
 
-<span class="tc">1:44:25</span>
-
 <a id="p192"></a>Perché? Krugman, economista americano, ha usato una metafora: dice che il sistema capitalistico assomiglia alla bicicletta, deve sempre andare; nel momento in cui non va, non avendo le rotelle, cade. Quindi deve sempre andare, con due elementi fondamentali: la crescita demografica, cioè la popolazione, e l’incremento della produttività, cioè la tecnica applicata all’industria per produrre sempre di più. Sono questi i due motori fondamentali dello sviluppo economico, e anche questo si è interrotto.
-
-<span class="tc">1:45:13</span>
 
 <a id="p193"></a>Uno studio in questa direzione l’ha fornito anche la nostra Banca d’Italia, a settembre dell’anno scorso (settembre 2014), e dice che da trent’anni – cioè sostanzialmente dalla fine degli anni della rivoluzione; si riparte sempre da quel punto lì – c’è un reddito stagnante, in termini reali, per il 99% delle famiglie, quelle che non fanno parte dell’1% più ricco della popolazione.
 
@@ -823,8 +699,6 @@ Poi ci possono riuscire o meno: ma è interessante il concetto antidemocratico.
 <a id="p197"></a>Il lavoro tenta di mostrare come congetture pessimistiche siano state formulate in passato dopo tutte le recessioni più profonde. Tali congetture si sono poi dimostrate fallaci non perché costruite sulla base di teorie erronee o dati incompleti, né per le difficoltà di prevedere l’introduzione di nuove tecnologie, ma perché avevano sottovalutato le potenzialità delle tecnologie già esistenti.
 
 </div>
-
-<span class="tc">1:45:51</span>
 
 <a id="p198"></a>Nel dibattito internazionale del 2014 irrompe uno studio importantissimo, quello di Thomas Piketty, l’economista francese che pubblica in America questo studio, *Il capitale nel XXI secolo*. Sostanzialmente Piketty sostiene che la struttura sociale ed economica della nostra società sta ritornando ai livelli dell’Ottocento; quindi tutte quelle battaglie che abbiamo visto prima si stanno disperdendo, perché quando l’economia è stagnante prevale la rendita finanziaria – prevale quando l’economia non cresce più – e quindi viene privilegiato non chi lavora, ma chi possiede patrimoni e capitali. L’aspetto interessante di questo studio di Piketty è che contano molto le ricchezze ereditarie: ora non è più il tempo in cui si formano i grandi patrimoni, ma contano molto le ricchezze che si ricevono, proprio perché l’economia da questo punto di vista è quasi ferma – 0,0 è la crescita annua – e questo ci riporta all’economia dell’Ottocento.
 
@@ -848,8 +722,6 @@ La tesi fondamentale è che l’economia e la società occidentale stanno tornan
 
 </div>
 
-<span class="tc">1:47:23</span>
-
 <a id="p205"></a>Quello che è importante e interessante stasera per il tema della rivoluzione e dell’utopia è che noi – credo la stragrande maggioranza di questa sala – abbiamo vissuto nei trent’anni d’oro dell’economia. Forse non ci rendiamo conto di questa nostra grande fortuna, per non usare un’altra parola che inizia con «c» e finisce con «o»: è il «trentennio dorato», gli anni che vanno dal ’50 all’80, in cui si sono fuse crescita economica e libertà civili e democratiche. Questo noi ora lo stiamo perdendo, e andiamo sempre più verso una disuguaglianza massima; poi lo vediamo.
 
 <div class="riquadro" markdown>
@@ -863,8 +735,6 @@ L’eccezione, l’anomalia più importante, l’abbiamo avuta per un lungo peri
 (Federico Rampini, «la Repubblica», 18 aprile 2014)
 
 </div>
-
-<span class="tc">1:48:18</span>
 
 <a id="p208"></a>È interessante che lo studio di Piketty si soffermi sui Paesi che avevano più dati a disposizione, cioè l’America, la Francia e l’Inghilterra; un po’ meno l’Italia, solo dal dopoguerra in avanti. Vi ricordate quando abbiamo visto all’inizio il *Manifesto del Partito Comunista*, con quei dieci punti? Uno dei punti fondamentali era la tassazione progressiva. L’America è stato il primo Paese civile, liberale, democratico a imporre questa regola: il primo Paese a imporre l’imposta progressiva, per cui man mano che il reddito aumenta le tasse devono essere più alte rispetto agli scaglioni più bassi. È l’America che ha inventato questo meccanismo – sembra paradossale oggi, ma è così – e l’ha esportato in Germania e in Giappone, le due potenze che hanno perso la Seconda guerra mondiale: l’America, da vincitrice, ha imposto loro l’imposta progressiva, che non esisteva, come segno di civiltà. Pensate un po’ a che cosa voglia dire questa informazione.
 
@@ -894,33 +764,21 @@ L’eccezione, l’anomalia più importante, l’abbiamo avuta per un lungo peri
 
 </div>
 
-<span class="tc">1:49:40</span>
-
 <a id="p217"></a>Stiglitz, un altro economista famoso in America, dice: «Noi tutti abbiamo studiato nel trentennio d’oro e abbiamo finito per credere che quello fosse lo stato naturale». Non è così: quel periodo è stato un periodo...
-
-<span class="tc">1:50:00</span>
 
 <a id="p218"></a>...un periodo eccezionale, che probabilmente ci dobbiamo anche dimenticare, se non ci inventiamo qualcos’altro. L’America si sta interrogando su questo. Piketty dice che le disuguaglianze cresceranno ancora, se questa è la tendenza, e che si ritornerà all’Ottocento, con i nobili che erano l’1% della popolazione.
 
-<span class="tc">1:50:32</span>
-
 <a id="p219"></a>Vediamo qualche dato. Prima, però: uno, leggendo Piketty, potrebbe dire «ma Piketty è un rivoluzionario?». No, non è un rivoluzionario: Piketty è un liberale, un liberale del sistema capitalistico. Lui dice esattamente – da quello che abbiamo detto prima sembrerebbe un rivoluzionario : «Credo nel capitalismo, nei mercati aperti e nella proprietà privata. Mi considero liberale e penso che la proprietà privata sia parte della nostra libertà personale»; mentre il *Manifesto del Partito Comunista* diceva che ci vuole la statalizzazione dei mezzi, delle banche eccetera.
-
-<span class="tc">1:51:11</span>
 
 <a id="p220"></a>Guardiamo i dati che ha messo insieme Piketty: il rapporto tra capitale e reddito. Nel 1870 il capitale era sette volte il reddito; il punto più basso è quello del dopoguerra, naturalmente anche per gli effetti della guerra; però nel 1970, negli anni della rivoluzione, per rimanere nel tema di stasera, siamo ancora a livelli bassi. Dal 1970 in poi il grafico si impenna: vedete, siamo quasi ritornati ai livelli di fine Ottocento. Questo è fondamentale.
 
 ![Immagine 36 – C’è ancora posto per l’utopia e per la rivoluzione?](img/036.jpg){ loading=lazy style="width:59%" }
-
-<span class="tc">1:52:16</span>
 
 <a id="p221"></a>Poi c’è un’altra tendenza macroeconomica di fondo, che è il ritorno dell’Asia. Se vedete, nella parte finale – il totale fa sempre 100 – intorno al 2012 siamo ritornati come nel Settecento, quando l’Europa era poca cosa rispetto al resto. L’Asia sta ritornando: la Cina in questo momento ha comprato la Pirelli, lo sapete anche voi, ha un sacco di investimenti; il capitalismo di Stato cinese, che è partito dall’essere comunista, sta conquistando ora i mercati internazionali. L’Asia sta tornando. Se si guarda anche alla popolazione, si vede che l’Europa è in declino: è l’ultimo pezzettino in fondo, e il nostro peso è sempre più basso.
 
 ![Immagine 37 – C’è ancora posto per l’utopia e per la rivoluzione?](img/037.jpg){ loading=lazy style="width:47%" }
 
 ![Immagine 38 – C’è ancora posto per l’utopia e per la rivoluzione?](img/038.jpg){ loading=lazy style="width:47%" }
-
-<span class="tc">1:53:06</span>
 
 <a id="p222"></a>Per finire questa parte: ci sono oggi dei rivoluzionari? C’è qualche idea rivoluzionaria? Secondo me sì, qualche idea interessante c’è – sto parlando di idee e non di accordi geopolitici, che sono un’altra cosa ; però bisogna andare in America, e mi riallaccio a quello che ho detto prima. Prima di arrivare in America, però, permettetemi di tornare un attimo al Museo del Novecento di Firenze, dove siamo andati dieci giorni fa con chi di voi era presente. Nell’ultima sala, che abbiamo passato un po’ di corsa, c’erano in fondo le riviste fiorentine del primo Novecento – «Lacerba», «La Voce», «Leonardo» : c’era questa parete con tutte le riviste fiorentine attaccate.
 
@@ -936,8 +794,6 @@ L’eccezione, l’anomalia più importante, l’abbiamo avuta per un lungo peri
 
 </div>
 
-<span class="tc">1:54:10</span>
-
 <a id="p227"></a>Le riviste fiorentine si rifacevano prevalentemente al pragmatismo americano: la filosofia delle riviste fiorentine era quella di prendere come esempio non il ragionamento di per sé, ma la risoluzione dei problemi. C’è una corrente filosofica che è il pragmatismo americano, e le riviste fiorentine dei primi del Novecento si rifacevano a questa corrente. Mi è venuto in mente questo per vedere se ci sono elementi positivi nel panorama delle idee in questo momento, soprattutto da un punto di vista sociale ed economico; e secondo me qualche idea c’è, e anche interessante, rispetto alla stagnazione che magari vediamo qui da noi, in Europa.
 
 <div class="riquadro" markdown>
@@ -951,8 +807,6 @@ Che cosa vedevano i leonardiani nel pragmatismo americano? Calderoni sosteneva c
 <a id="p229"></a>Sulla breve vicenda di «Leonardo» cfr. Paolo Casini, *Alle origini del Novecento. «Leonardo», 1903-1907*, Bologna, il Mulino, 2002. – Giuliano il Sofista \[Giuseppe Prezzolini\], *Le varietà del pragmatismo (risposta a Mario Calderoni)*, in «Leonardo», II, 3, novembre 1904, seconda serie, p. 8.
 
 </div>
-
-<span class="tc">1:55:15</span>
 
 <a id="p230"></a>C’è stato un incontro a New York, a marzo 2015 («What’s wrong with the economy»), a cui hanno partecipato tutti i maggiori economisti mondiali, più il Fondo Monetario, che è una delle componenti della cosiddetta troika; hanno partecipato Citibank, rappresentanti della Banca d’Inghilterra, poi la Federal Reserve americana, riprendendo il tema della stagnazione secolare di cui abbiamo detto prima. Quello che è interessante è che, come abbiamo detto, i motori del sistema capitalistico sono due: la crescita demografica e la produttività industriale, o dell’economia. La crescita demografica si è un po’ fermata in tutto il mondo – la Cina ha già raggiunto il punto di non ritorno da questo punto di vista – e la produttività si è fermata perché le produzioni non sono più così innovative come ci si aspettava.
 
@@ -990,19 +844,11 @@ Che cosa vedevano i leonardiani nel pragmatismo americano? Calderoni sosteneva c
 
 </div>
 
-<span class="tc">1:56:40</span>
-
 <a id="p245"></a>L’America è stata il primo Paese occidentale, negli ultimi vent’anni, a stampare moneta: ne ha stampati 4.500 miliardi di dollari; la BCE ha iniziato ora con un programma di 1.500 miliardi, quindi l’America ha speso tre volte quello che pensiamo di spendere noi in Europa. Al di là di questo, in America c’è stato effettivamente un cambiamento nell’economia: per esempio hanno diminuito la disoccupazione, non c’è più la crisi come c’è da noi in Europa; però i salari sono fermi, il potere d’acquisto delle famiglie è fermo anche in America, e se si vanno a leggere i dati della disoccupazione includendo gli inattivi, pur essendo inferiori a quelli europei, sono sempre all’11%.
-
-<span class="tc">1:57:41</span>
 
 <a id="p246"></a>Che soluzione propongono i pragmatisti americani? Innanzitutto il Fondo Monetario – udite, udite – ha riconosciuto che c’è un nesso importante tra la stagnazione secolare, la stagnazione dei consumi e la concentrazione delle ricchezze in poche mani. Questo è già il primo punto di partenza: non lo dice un comunista, lo dice il Fondo Monetario Internazionale. Jacob Hacker, di Yale, dice che occorre ristabilire, recuperare una fiscalità progressiva sul patrimonio: era quello che diceva il *Manifesto del Partito Comunista* che abbiamo visto, nel 1848. La fiscalità deve essere proporzionata al reddito: più aumenta il reddito, più ci deve essere fiscalità. Lo dicono gli economisti, i capitalisti americani, che si rendono conto che i problemi di oggi vanno risolti pragmaticamente: non si può sempre e solo tagliare eccetera, soprattutto nei confronti del lavoro.
 
-<span class="tc">1:59:02</span>
-
 <a id="p247"></a>E la nuova parola è «pre-distribution». Il nostro sistema, quello europeo, occidentale, che cosa fa? Lo Stato, quando paghiamo le tasse, intermedia la fiscalità per poi redistribuire questi introiti a chi ne ha più bisogno: ognuno di noi paga qualcosa in base al reddito che ha e poi lo Stato fa l’assistenza; lo Stato si mette in mezzo per sopperire a quelle diversità sociali che tutte le economie hanno. In questa proposta dei pragmatisti americani si dice che va fatto a monte: per esempio la scuola, l’alta formazione, che crea poi la disparità sociale, perché chi frequenta le scuole migliori avrà i posti migliori...
-
-<span class="tc">2:00:00</span>
 
 <a id="p248"></a>...le migliori, che costano molto, saranno sempre solo per i più ricchi rispetto ai più poveri, e non c’è ricambio: l’ascensore sociale si è bloccato. Quindi occorre intervenire prima, a monte: questa è la pre-distribuzione. Questo per dire che qualche idea rivoluzionaria all’interno del perimetro liberale capitalistico effettivamente c’è, e in questo momento mi pare che sia concentrata soprattutto nella parte americana.
 
@@ -1010,95 +856,51 @@ Che cosa vedevano i leonardiani nel pragmatismo americano? Calderoni sosteneva c
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">2:00:36</span>
-
 <a id="p249"></a><span class="chi">Lorenzo Poggi</span> L’analisi di Paolo mi sembra un tantino pessimista, perché non siamo ben sicuri. L’America ha un debito pari a tre volte la sua ricchezza, e questo debito è nelle mani della Cina, perché è la Cina che ha acquistato il debito americano; per cui il capitalismo cinese, il più spietato esistente oggi, potrebbe mettere in ginocchio dall’oggi al domani gli Stati Uniti senza colpo ferire. Quindi lo spostamento del baricentro mondiale dall’Europa all’Asia, come diceva prima Paolo, è evidente.
-
-<span class="tc">2:01:34</span>
 
 <a id="p250"></a>Il capitalismo orientale, il capitalismo cinese, dal punto di vista umanistico, per capirci – cioè di quello che, come dicevamo, nella nostra storia dovrebbe essere promozione della democrazia, cioè un modo economico per soddisfare i bisogni e quindi dare sviluppo all’umanità, un capitalismo che è fondamento di civiltà e di democrazia in questo senso – quello cinese è veramente, da questo punto di vista, la negazione di tutto questo. Pensate: è fatto anche della vita della gente che non respira nelle città; ma questo fa parte del gioco. Quello più spietato è anche quello che funziona meglio e che ha maggior peso economico.
 
-<span class="tc">2:02:49</span>
-
 <a id="p251"></a>Quindi io penso – e avvio con voi una riflessione molto tranquilla, dopo cena – che un tentativo di chiarire, di risolvere il problema sia capire quale peso possa avere ancora questa dimensione umanistica, umana, nelle vicende dell’economia, nelle vicende del nostro tempo, e quindi anche nel titolo della rivoluzione, cioè del mutamento in senso positivo: perché la rivoluzione viene sempre fatta per migliorare, per far venire un futuro migliore del presente.
-
-<span class="tc">2:03:28</span>
 
 <a id="p252"></a>E poi anche in un altro senso, cioè nel senso dell’utopia. Capite che cos’è l’utopia: o è un pensiero che non ha nessuno spazio, perché è veramente fuori da ogni possibilità pragmatica di realizzarsi, oppure è una proposta che ha delle possibilità pragmatiche, magari razionalizzata all’estremo, estremizzata, ma che è un punto di riferimento. Come lo sono state tante utopie politiche nei secoli passati, da quella di Tommaso Moro alla *Città del Sole* di Campanella eccetera: prospettive possibili.
 
-<span class="tc">2:04:14</span>
-
 <a id="p253"></a>Ma perché ci sia spazio per l’innovazione, per la rivoluzione e per l’utopia, bisogna che il fattore umano, l’uomo, come esistenza e come scelta, abbia ancora una funzione e un peso nell’economia, nella realtà; e invece notiamo purtroppo che ne ha sempre meno. Una volta avevamo un ministro che diceva che con la cultura non si mangia: questo voleva dire che la cultura aveva valore solo se era funzionale all’economia.
-
-<span class="tc">2:05:01</span>
 
 Pensate al destino della filosofia, terribile: la filosofia non serve a nulla, va bene? Che cos’è la filosofia? «È quella cosa con la quale o senza la quale tutto rimane tale e quale»: per cui non serve a niente, è una delle espressioni più inutili, e quindi antieconomiche, esistenti. Il mondo occidentale ci si è baloccato con questo prodotto per anni. Io ci provo, insomma: ci si balocca anche così, dopo cena, però ci si balocca, è chiaro.
 
-<span class="tc">2:05:45</span>
-
 <a id="p254"></a>Quindi in fondo, se ci pensate, questa disumanizzazione, un po’ derivata dalla vecchia alienazione che abbiamo visto nel vecchio Marx, attraversa profondamente il nostro tempo. Perché ciò che ha valore... Guardate che anche i nostri ministri, magari ministri che hanno a che fare con la cultura, quando la promuovono dicono che serve: «Sì, serve soprattutto perché rilancia l’immagine del Paese, che porta turismo». Li sentite tutti così. Ma mai una volta che si dica: «Serve perché?». Serve perché promuove l’umanità, e l’umanità promossa serve a dare all’esistenza e alla comprensione dell’oggi una dimensione che ha senso. Che vuol dire «che ha senso»? Non che serve, ma che ha senso, è ordinata. Ordinata perché? Perché dà uno scopo all’esistenza, le dà dimensione: non è solo un’accettazione di ciò che è o semplicemente una soddisfazione di bisogni, è un dare significato.
-
-<span class="tc">2:07:18</span>
 
 <a id="p255"></a>Kierkegaard diceva che a un certo punto sprofonda nella noia e va verso il suicidio, perché amare tutte le donne senza che l’amore sia il punto di arrivo di una scelta, di una proposta di vita, di un’aspettativa di corrispondenza, porta alla noia. Non c’è godimento vero se non all’interno di un progetto; e il progetto non può essere solo «se mi serve o non mi serve», «se è utile o non è utile», «se è economico o non è economico»: non può essere solo quello. E queste dimensioni dell’esistenza vengono a poco a poco corrose, erose; rientrano sempre di più nella strumentalità della merce.
 
-<span class="tc">2:08:29</span>
-
 <a id="p256"></a>Parlavamo prima del ’68, quando le ragazze, liberandosi della schiavitù del consumismo – io sentivo le mie amiche, ne parlavano – dicevano: «Non compriamo più i vestiti di moda, andiamo in soffitta e mettiamoci la gonna rattoppata della nonna». E vennero fuori con la gonna lunga rattoppata della nonna. Un po’ la polizia le bastonò, le buttò fuori; dopo smisero di bastonarle, perché la moda faceva le gonne già rattoppate. È normale che i nostri figli – mio figlio l’ha fatto – comprino i jeans già rotti, già consumati. Mio figlio mi ha preso un paio di jeans che avevo e che adoperavo per imbiancare casa. Ha detto: «Ma scherzi? Li hai visti, così originali, con questo bello strappo qua, e anche un po’ di bianco?». No, non scherzo, guardateli. Che cosa vuol dire? Vuol dire che...
-
-<span class="tc">2:10:00</span>
 
 <a id="p257"></a>...ciò che è dimensione, scelta estetica, personale, diventa immediatamente questo. Avremo spazio per dire, se qualcuno vuole, che cos’è la moda, la vetrina. Però questo elemento è fondante, fondamentale, anche da un altro punto di vista: se queste dimensioni non sono più promosse, non sono più sentite come dimensioni aventi valore – non valore commerciale, ma come qualcosa di dignitoso, di degno dell’umanità – questo porta a un ritrarsi di tutto ciò che è umano, con la prevalenza della dimensione del capitalismo che conta, quello delle 400 famiglie che di fatto detengono gran parte, quasi la metà, delle finanze che circolano nel mondo. Capite a che punto è arrivata la dimensione del potere finanziario: sono loro che comandano l’economia.
 
-<span class="tc">2:11:33</span>
-
 <a id="p258"></a>Questo mercato, che è nessuno, che non ha faccia, lo comandano non direttamente, ma attraverso quelli che sono gli organi preposti, la Banca Mondiale, il Fondo Monetario Internazionale e così via. Non sono persone: sono qualcosa che sfugge alla dimensione della persona, tanto che non ha più dimensioni umane e personali. Guardate che non si sente più parlare nemmeno di capitalismo – a parte stasera: Paolo l’ha rammentato un mucchio di volte, il capitalismo – ma nessuno parla più di capitalismo, si parla di economia. Se uno parla di capitalismo già si colloca un po’ a sinistra, perché dire «capitalismo» è come se ci fosse un’altra ipotesi possibile di organizzazione economica; e non si dice: «Ma scherziamo davvero?». Nessuno parla d’altro.
-
-<span class="tc">2:12:34</span>
 
 <a id="p259"></a>Ma quando nel nostro mondo occidentale si afferma la democrazia, parliamo di partecipazione. Democrazia che cosa vuol dire? Vuol dire che l’individuo – una testa, un voto – decide, vota e sceglie la direzione politica del Paese di cui fa parte: contribuisce. Beh, intanto in un primo momento si disse: quelli che non hanno quattrini non decidono. Già dalla Rivoluzione inglese: nell’esercito di Cromwell c’erano i livellatori, e i livellatori dicevano: «No, no, tutti devono votare: tutti hanno una vita da vivere in questo Paese e tutti devono votare per le decisioni politiche che vengono prese». Fecero tutti i discorsi, i dibattiti – lo sapete dalla scuola – a Putney, e venne fuori: «No, è troppo facile: votano quelli che hanno un interesse stabile». «Stabile» vuol dire che pagano un tot di tasse; se no, capite, il suffragio universale in Italia quando arriva? Quindi, per essere veramente cittadino, devi partecipare con i soldi, se no che cittadino sei? È un discorso estremamente interessante.
 
-<span class="tc">2:14:18</span>
-
 <a id="p260"></a>Ma oggi la democrazia è essa stessa aggredita, e quindi è difficile pensare a una rivoluzione come a un mutamento politico che dia maggiore spazio e partecipazione all’uomo, all’individuo, perché lo spazio politico di per sé è molto ridotto: i politici decidono in accordo con quelli che sono i dettati della BCE, della troika, del mercato; semmai hanno la possibilità, più o meno, di aggiustare e amministrare, ma non di mutare le condizioni. Quindi chi vota, chi partecipa democraticamente alle elezioni del potere politico nel proprio Paese, sa che questo potere politico ha dei limiti, è limitato. Più di quando Marx diceva agli operai: «Se volete contare dovete imporvi, far valere il vostro lavoro e quindi acquistare potere economico rispetto al capitale e, di conseguenza, anche potere politico». Quindi, meno dimensione umana in questo.
-
-<span class="tc">2:15:54</span>
 
 <a id="p261"></a>Un altro elemento che insidia la democrazia, legato al carattere dello sviluppo del nostro tempo, è il fatto che le questioni sulle quali si è chiamati a prendere decisioni politiche sono spesso ad alto contenuto tecnico, e per essere comprese avrebbero bisogno di conoscenze molto elevate, che la gente comune di solito non ha e che alla gente comune di solito non si forniscono. Qui entriamo in un altro campo, ma voi sapete che i mezzi di informazione non si permetterebbero mai di dare veramente delle informazioni: hanno prima di tutto in vista lo spettacolo. Se guardate anche le trasmissioni più serie, quelle che mettono a confronto opinioni politiche, dalla faccia di chi c’è sapete già quello che diranno. È atteso lo scontro, perché lo scontro fa spettacolo: se si tirano dietro qualcosa, lo share aumenta; per cui il conduttore deve saper equilibrare, in modo da portare lo scontro fino a un certo punto. Certi personaggi, critici d’arte eccetera, sono invitati sia per la loro conoscenza, ma anche perché hanno un vigore – volete mettere? : quindi è quello che conta, non il contenuto. La nostra è veramente la società dello spettacolo.
 
-<span class="tc">2:17:51</span>
-
 Se quello è il modo di informare... Parlavamo prima dei social. Ma guardate, questa non è una critica: io apprezzo moltissimo queste cose – stiamo attenti, se no ci faccio la figura del vecchio, e non è vero, sono giovanissimo, a me piacciono queste cose ; è solo che le condizioni sono queste. E quindi, quando io voto e non riesco a essere informato, non voto più pensando di essere in grado di dare un voto consapevole e informato, ma voto perché quello mi è più simpatico o meno, o per fede di partito – posso sempre farlo, «io voto così» – ma è la stessa cosa. Quindi anche questo sta venendo meno, per questi due punti.
-
-<span class="tc">2:19:03</span>
 
 <a id="p262"></a>E io inviterei anche a riflettere su un ultimo punto, che però per me è fondamentale. Tanto siamo alla fine. La produzione industriale oggi ha un carattere diverso da quello che ha avuto nei decenni passati. Il superamento dell’industria keynesiana, dell’industria fordista, è oggettivo: non c’è più la catena di montaggio, a un certo punto non ci sono più nemmeno i robot in un certo modo; ci sono altri modi di produrre, e l’innovazione viene soprattutto come innovazione tecnologica legata alle nuove discipline informatiche, dall’applicazione dei nuovi strumenti di comunicazione e di comunicazione tra pensiero e macchina.
 
-<span class="tc">2:20:01</span>
-
 <a id="p263"></a>Questi nuovi strumenti avrebbero bisogno, più che in passato, di creatività, di innovazione, perché per quanto riguarda la produzione, quella va calando. Nei tempi passati l’innovazione tecnologica dell’industria portò in un primo momento al licenziamento di tanti lavoratori manuali – per cui c’erano anche quelli che distruggevano le macchine, i luddisti – ma poi portò a un incremento e quindi a nuove assunzioni. Oggi invece lo sviluppo tecnologico porta a una riduzione: non si era mai sentito dire che in banca ci sono troppi impiegati, che alla posta ce ne sono troppi; ed è solo un esempio minimo di quello che sta succedendo. L’innovazione porta a una riduzione, e non è vero che i posti in più creati dal nuovo lavoro creativo compensino quelli perduti: c’è una differenza, ci sono degli studi.
-
-<span class="tc">2:21:29</span>
 
 <a id="p264"></a>E quindi questo porta di nuovo a quella perdita di valore del lavoro di cui abbiamo detto prima. Quindi: o questo si risolve in maggior tempo libero, e quindi in maggiore disponibilità all’espansione di quelle capacità umane che sono anche la base per la nuova creatività – e quindi quelle non commercializzabili, quelle che riguardano il senso della vita, l’arte, la filosofia anche, la musica – nell’occuparsi di quelle che sono le nuove capacità umane e nel tradurle in miglioramento dell’esistenza per tutti; oppure riduciamo, e avremo una povertà sempre più diffusa e una concentrazione sempre maggiore della ricchezza. Tanto che siamo arrivati a caratteri che c’erano una volta nel Medioevo: i poveri che vengono fatti sopravvivere dalle istituzioni caritative, il calderone di Altopascio, nel quale tutti vanno e buttano dentro qualcosa in modo che ci sia zuppa per tutti; la tessera che viene data a quelli che non hanno un reddito sufficiente, per un massimo di un certo numero di euro al mese di spesa gratis... Un pezzo di Medioevo che ritorna anche nel nostro tempo.
 
-<span class="tc">2:23:08</span>
-
 <a id="p265"></a>C’è spazio per l’utopia e la creatività? Forse c’è spazio, se riusciamo a superare questo passaggio. L’Occidente ha ancora caratteri tecnologici elevati e può ancora contrapporsi all’Oriente; ma se lo fa mantenendo la propria posizione dovrà chiudersi, perché finora un quinto dell’umanità – quello di cui fortunatamente facciamo parte, il nostro – ha vissuto a spese degli altri quattro quinti. E quando la finanza è globalizzata e il mondo è globalizzato, la nostra società non regge se continua a non valorizzare certi aspetti.
 
-<span class="tc">2:24:13</span>
-
 <a id="p266"></a>I giovani: i giovani danno il loro meglio e sono il meglio dell’umanità. Dai 15 ai 30 anni abbiamo il meglio che possiamo essere e dare al mondo, all’umanità; e dai 15 ai 30 anni i nostri giovani sono ridotti in condizione precaria. I precari, in latino, erano quelli in ginocchio, che pregavano in qualche modo il *patronus* di fargli avere il fagottello con la roba da mangiare o qualcosa. Stiamo sprecando la parte migliore di noi stessi: da loro dovrebbero venire l’innovazione, la rivoluzione, e li abbiamo ridotti quasi a zero. Un sistema così credo che difficilmente si regga.
-
-<span class="tc">2:25:10</span>
 
 <a id="p267"></a>Non siamo troppo ottimisti, però lo spazio per la rivoluzione credo si sia molto ridotto. Questo non è colpa di nessuno: quando ci rivolgiamo a qualcuno, lo troviamo come funzione del sistema. E così non scoppia: manca l’atto di volontà a cui Hegel faceva risalire – e poi Marx lo riprese – il concetto di rivoluzione. Mi fermo qui, basta: mi sembra che per una sera sia anche troppo. Comunque riprenderemo questi argomenti: vedete, nei titoli ci sono delle precisazioni.
 
 </div>
 
 <div class="turno s-paolo" markdown>
-
-<span class="tc">2:26:12</span>
 
 <span class="chi">Paolo Marcucci</span> Grazie, diciamo. Grazie a voi di essere venuti. Se volete, il prossimo appuntamento è il 23 aprile, quando parleremo della pop art. Grazie, buonanotte a tutti.
 

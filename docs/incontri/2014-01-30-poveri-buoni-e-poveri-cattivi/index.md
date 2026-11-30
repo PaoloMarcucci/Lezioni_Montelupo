@@ -17,17 +17,11 @@ description: "Poveri buoni e poveri cattivi"
 
 <div class="turno s-paolo" markdown>
 
-<span class="tc">0:00:01</span>
-
 <span class="chi">Paolo Marcucci</span> Buonasera a tutti, e grazie a nome mio e di Lorenzo di essere venuti qua nonostante questa serata da tregenda, quasi. Il professore ha rischiato di non arrivare, ma per fortuna è qua con noi. Va bene, iniziamo.
-
-<span class="tc">0:00:43</span>
 
 <a id="p1"></a>Stasera l’argomento è il tema dei poveri, e vedrete che è un argomento vasto e che arriva da molto lontano. Inizio con dei proverbi, perché nella saggezza popolare c’è sempre un fondo di verità, e anche il contrario. La santità ha sempre fatto della povertà un vanto; però nei detti popolari la povertà è sempre qualcosa da combattere. C’è infatti questo proverbio: «La povertà è come la verginità: tutti la lodano e tutti cercano di disfarsene il prima possibile». Questa è un po’ la sintesi del tema di stasera.
 
 ![Immagine 1 – Poveri buoni e poveri cattivi](img/001.jpg){ loading=lazy style="width:58%" }
-
-<span class="tc">0:01:35</span>
 
 <a id="p2"></a>Come dicevo, la povertà ha attraversato tutti i secoli, tutta la storia dell’uomo; si è sempre riformulata diversamente, è mutata costantemente. Anche nella religione – la religione cattolica, la nostra in Occidente – ci sono delle frasi: «È più facile che un cammello passi per la cruna di un ago che un ricco entri nel regno dei cieli», oppure «Beati i poveri, perché di essi è il regno dei cieli», ecc. Effettivamente questa è stata la sfida che il cristianesimo, la religione, ma anche tutto l’Occidente, ha sempre messo sul tavolo.
 
@@ -49,11 +43,7 @@ Oggi non è più quella medievale, per fortuna, ma ha connotazioni diverse e rap
 
 </div>
 
-<span class="tc">0:02:15</span>
-
 <a id="p8"></a>Questa condizione di povertà è legata in qualche modo, lo vedremo, anche al concetto di merito; ed è anche un po’ quello che probabilmente ci dirà poi Lorenzo presentando questo libro, il libro dei vagabondi, dove il merito – la scala sociale a cui si appartiene – è legato alle condizioni attraverso cui il patto sociale si manifesta e si concretizza. Ancora oggi, quando sentiamo parlare di merito – parlo di politici di destra e di sinistra – bisogna stare un po’ attenti, perché il filo è sottile, molto sottile, con questa impostazione generale e politica del concetto.
-
-<span class="tc">0:03:13</span>
 
 <a id="p9"></a>Direi quindi che il concetto di povero ha attraversato un po’ tutta la storia dell’uomo. C’è una definizione di Mollat, uno storico francese: «Povero è colui che in modo permanente o temporaneo si trova in condizione di debolezza, di dipendenza, contraddistinta dalla mancanza di strumenti di potere e di considerazione sociale». Questa è una definizione che può attraversare tutti i secoli.
 
@@ -75,8 +65,6 @@ Oggi non è più quella medievale, per fortuna, ma ha connotazioni diverse e rap
 
 </div>
 
-<span class="tc">0:03:51</span>
-
 <a id="p16"></a>Da dove si parte? Si parte dal concetto che, se c’è disuguaglianza, se c’è un povero, vuol dire che ci sono anche dei ricchi; e se Dio mi ha permesso di essere ricco è perché le mie virtù e la mia intelligenza me lo hanno permesso. Allo stesso tempo c’è il rovescio della medaglia: se tu sei povero, è perché in fondo te lo sei meritato. E questo fin dall’origine della storia del nostro mondo occidentale.
 
 <div class="riquadro" markdown>
@@ -95,13 +83,9 @@ Oggi non è più quella medievale, per fortuna, ma ha connotazioni diverse e rap
 
 </div>
 
-<span class="tc">0:04:23</span>
-
 <a id="p23"></a>Però anche oggi: prendo un caso che mi ha colpito particolarmente, di un mese fa. Il sindaco di Londra, Boris Johnson, ha fatto questa dichiarazione: poveri, poco intelligenti. Anche se poi lui stesso ha fallito il test del quoziente d’intelligenza, e quindi c’è stata una rivalsa della storia che ha fatto giustizia. Però, quando Johnson parlava di poveri poco intelligenti, in realtà non parlava degli accattoni per strada, ma dei lavoratori normali, sostanzialmente di tutti noi. E questo è lo spirito fondamentale di quella dichiarazione.
 
 ![Immagine 2 – Poveri buoni e poveri cattivi](img/002.jpg){ loading=lazy style="width:42%" }
-
-<span class="tc">0:05:17</span>
 
 <a id="p24"></a>Su questo tema della povertà vedremo qualche dato più avanti: questo fenomeno si è molto accentuato negli ultimi venti-trent’anni. Anche Hollywood, per esempio, si è accorta di questa tendenza sociale e ha già fatto un film su questo tema. *Elysium* è un film quasi di fantascienza, ambientato nel 2154: il mondo è diviso in due blocchi, i ricchi, che vivono su un satellite, una stazione spaziale orbitante, e i poveri, che sono rimasti a vivere sulla Terra. Questa è la stazione orbitante dove vivono i ricchi, dove ci si può curare con delle macchine speciali a cui i poveri non possono accedere; e c’è una rivolta tutta giocata su questo tema. Questo per dire che anche Hollywood è già sopra questa direzione che sta prendendo la società e ci sta facendo dei film.
 
@@ -127,13 +111,9 @@ Il governo di Elysium stabilisce leggi sempre più rigide contro l’immigrazion
 
 </div>
 
-<span class="tc">0:06:24</span>
-
 <a id="p30"></a>Un’altra notizia che mi ha colpito, legata in qualche modo alla ricchezza contrapposta alla povertà, è questa sentenza di un giudice americano. Un ragazzo di famiglia ricca una sera, con l’auto, ha ucciso quattro persone, e il giudice poi l’ha assolto perché in quel momento era «malato», e ha coniato un nuovo termine, «affluenza», cioè un misto di «influenza» e «*affluence*». «Affluent» è il termine con cui si indicano le persone ricche: nelle banche oggi ci sono delle divisioni chiamate «*affluent*», dove si trattano i clienti ricchi, da un certo capitale in su. Ci sono le banche più piccole, che si rivolgono ai clienti *affluent* che possono avere mezzo milione di euro, fino a quelle più prestigiose, dove si parte da un minimo di 5-10 milioni di euro: tanto per dare una dimensione del fenomeno.
 
 ![Immagine 5 – Poveri buoni e poveri cattivi](img/005.jpg){ loading=lazy style="width:42%" }
-
-<span class="tc">0:07:40</span>
 
 <a id="p31"></a>Però questa traiettoria di cui dicevamo si scontra un po’ con la realtà che abbiamo sempre visto finora. Robert Reich ci dice che il 70% del PIL nella società occidentale deriva dai consumi della classe media; e negli ultimi dieci anni dalla classe media provengono invece sei lavoratori disoccupati su dieci. Che conseguenze può avere questo sul nostro modello di vita?
 
@@ -155,11 +135,7 @@ Che conseguenze sociali può avere il suo progressivo immiserimento?
 
 </div>
 
-<span class="tc">0:08:10</span>
-
 <a id="p38"></a>Alcuni, come Roberto Esposito, filosofo italiano, additano il neoliberismo come la dottrina che ha indirizzato la vita sociale in questa direzione. E dicono che il neoliberismo, sia quello di origine tedesca sia quello di origine americana, non si è impossessato dello Stato, ma è stato lo Stato a impossessarsi delle logiche neoliberiste. Questo è il concetto di Esposito.
-
-<span class="tc">0:08:54</span>
 
 <a id="p39"></a>Su questo gli ribatte l’ideologo del «Corriere della Sera», Ernesto Galli della Loggia, in un articolo pubblicato qualche giorno dopo quella dichiarazione di Esposito, intitolato «Come fare del liberismo un facile capro espiatorio», contestando proprio questa idea che andava contro il neoliberismo. Che cosa dice Ernesto Galli della Loggia? Dice che sostanzialmente questo modo di vivere cercando sempre il guadagno, sempre e comunque, è in realtà una pulsione dell’uomo che c’è sempre stata, che deriva dalla notte dei secoli, e che quindi non ha nulla a che vedere con questa versione del neoliberismo, che riguarda solo gli ultimi duecento anni. E dice che sono due gli elementi fondamentali avvenuti in Occidente.
 
@@ -167,15 +143,9 @@ Che conseguenze sociali può avere il suo progressivo immiserimento?
 
 ![Immagine 7 – Poveri buoni e poveri cattivi](img/007.jpg){ loading=lazy style="width:47%" }
 
-<span class="tc">0:10:00</span>
-
 <a id="p40"></a>Il primo è quello dovuto alla scoperta della scienza, la scienza che ha confutato tutta l’ideologia magico-spirituale dell’uomo, concentrandosi invece sull’oggettività. E il secondo è una centralità sempre più evidente del mondo occidentale nell’ultimo millennio, dovuta in gran parte anche all’evoluzione del cristianesimo, che ha messo l’individuo al centro dell’universo. Questo dice Ernesto Galli della Loggia.
 
-<span class="tc">0:10:38</span>
-
 <a id="p41"></a>Allora, un paio di considerazioni. Dette così come le dice Ernesto Galli della Loggia, quelle affermazioni secondo me – non so poi se Lorenzo vorrà dire la sua in merito – sono anche condivisibili, perché è vero che sono evoluzioni di lungo periodo; però, messe in quella maniera, danno l’idea che la storia abbia un solo verso, una sola direzione, cosa che non è assolutamente vera, perché a volte la storia va in una certa direzione e altre volte in un’altra.
-
-<span class="tc">0:11:19</span>
 
 <a id="p42"></a>Basta guardare questo grafico, che mostra la popolazione e la ricchezza mondiale. Come vedete, lo 0,7% della popolazione detiene il 41% della ricchezza, mentre il 68,7% delle persone possiede solo il 3% della ricchezza. Che cosa vuol dire? Che la storia si muove. Basta vedere i dati solo degli ultimi trent’anni: non so se si vedono bene, i colori più scuri sono la concentrazione della ricchezza detenuta dall’1% della popolazione. Vedete, sono tutti Paesi del mondo, e sono tutti in salita, quindi con un guadagno anche notevole: vuol dire che la storia si muove, e si muove in una certa direzione.
 
@@ -197,13 +167,9 @@ Che conseguenze sociali può avere il suo progressivo immiserimento?
 
 </div>
 
-<span class="tc">0:12:13</span>
-
 <a id="p45"></a>Un altro dato che mi ha colpito è questo rapporto dell’Università Cattolica di Milano sui giovani che vivono con i genitori, per fasce d’età, negli ultimi trent’anni, dal 1981 al 2010. Sia le donne sia gli uomini sono aumentati tra il 130 e il 150%. Questo è probabilmente sintomo anche di abitudini sociali cambiate rispetto al passato, ma è dovuto sicuramente anche alla crisi, alla mancanza di soldi che i giovani stanno vivendo; e non si parla di giovani di vent’anni, si parla di uomini e donne fatti, di 30-35 anni, non di ragazzini.
 
 ![Immagine 10 – Poveri buoni e poveri cattivi](img/010.jpg){ loading=lazy style="width:45%" }
-
-<span class="tc">0:13:01</span>
 
 <a id="p46"></a>Ritorniamo un attimo al punto da cui sono partito, il neoliberismo. Su che cosa si appoggia? Si appoggia sul tema del *laissez-faire*: è da lì che è partito tutto. Barbara Spinelli, per citare un’altra commentatrice, dice che è una teoria darwinista, che seleziona i più forti e distrugge tutto quello che sta intorno: società, persone, Stati, democrazia. Questo tema del neoliberismo l’abbiamo affrontato una volta, quando abbiamo fatto «Lo Stato degli antichi e lo Stato dei moderni», un paio di anni fa: ho ripreso un paio di slide per ricordare il punto.
 
@@ -229,11 +195,7 @@ Che conseguenze sociali può avere il suo progressivo immiserimento?
 
 </div>
 
-<span class="tc">0:13:47</span>
-
 <a id="p55"></a>Da che cosa nasce il *laissez-faire*? Nasce dall’incontro tra Colbert, il ministro francese del tempo, e un commerciante, Le Gendre. Colbert gli domanda: «Che cosa posso fare per voi?» – si presenta pensando di essere lui quello che porta un contributo allo sviluppo sociale – e invece il commerciante gli risponde: «Che cosa potete fare per noi? Lasciarci fare»: *laissez-faire*. Da lì nasce il liberalismo, che poi assume due varianti, quella tedesca, che ha preso il nome di ordoliberalismo, e quella americana. Sono sostanzialmente diverse, ma hanno come punto centrale l’autoregolazione del mercato, e quindi che lo Stato influisca il meno possibile sulla vita sociale ed economica delle persone. È importante questa distinzione, che vedremo tra un attimo, perché ha una sua valenza.
-
-<span class="tc">0:15:04</span>
 
 <a id="p56"></a>Questa situazione politica ed economica sta cominciando a far montare – non so se l’avete notato anche voi, un po’ tutti no, ma qualche economista comincia a paventarlo – questo evento, cioè l’arrivo nella situazione economica di quella che si chiama deflazione: i prezzi che, invece di aumentare, diminuiscono. La deflazione è qualcosa che tutti gli economisti, di destra e di sinistra, paventano, perché è un mostro che nessuno riesce a governare bene. Sostanzialmente tutti rimandano gli acquisti, perché pensano che domani le cose costeranno meno; e quindi è un circolo vizioso che si avvita su se stesso, dando origine alla recessione. È già quello che è avvenuto in Grecia: i prezzi al consumo sono da un anno e mezzo in deflazione, sotto la linea dello zero, e quindi vuol dire che la roba il giorno dopo costa meno.
 
@@ -257,15 +219,11 @@ Che conseguenze sociali può avere il suo progressivo immiserimento?
 
 ![Immagine 12 – Poveri buoni e poveri cattivi](img/012.jpg){ loading=lazy style="width:47%" }
 
-<span class="tc">0:16:16</span>
-
 <a id="p63"></a>Ritorno al concetto di neoliberismo tedesco: questo è uno dei massimi economisti tedeschi. Che cosa dice invece? Che la deflazione può aiutare: è il frutto delle politiche che stiamo vedendo, per esempio, sulla Grecia. Il problema è che ora sulla deflazione sembra si stia allineando anche la Francia: negli ultimi due mesi la Francia si sta allineando alle posizioni tedesche su questa impostazione economica. E Hollande – a parte le problematiche di carattere privato – ha detto letteralmente che l’offerta crea la domanda. Che cosa vuol dire? Vuol dire che stimolare la domanda – che in soldoni, per noi, significherebbe aumento degli stipendi e aumento della capacità di spesa – passa solo attraverso l’offerta: una delle politiche che ha fatto, per esempio, il governo Monti, aumentando la pressione fiscale e riducendo la capacità d’acquisto delle persone.
 
 ![Immagine 13 – Poveri buoni e poveri cattivi](img/013.jpg){ loading=lazy style="width:36%" }
 
 ![Immagine 14 – Poveri buoni e poveri cattivi](img/014.jpg){ loading=lazy style="width:39%" }
-
-<span class="tc">0:17:30</span>
 
 <a id="p64"></a>La deflazione fu anche un fenomeno che contribuì a caratterizzare il ventennio di Mussolini, che dopo la crisi del ’29 si trovò proprio di fronte a questo tema ostico e cattivo della deflazione. Nel 1930, a seguito della crisi del ’29 – si arrivò al ’32 che i disoccupati erano letteralmente raddoppiati – lui impose ai commercianti di ridurre il prezzo delle merci, pena l’espulsione dal Partito Fascista. Sostanzialmente questo contribuì ad avvitare i problemi, finché non si arrivò al default, cioè al mancato rimborso del debito pubblico dello Stato, perché non c’erano più soldi per pagare. È un processo terribile dal punto di vista economico; e questo nonostante ci fossero già degli economisti che avevano studiato e messo in luce le possibili contromosse a questa deflazione, che provocò tanti poveri e tanta povertà in più.
 
@@ -293,8 +251,6 @@ Solo i debiti continuavano a salire per effetto dei tassi d’interesse, fino a 
 
 </div>
 
-<span class="tc">0:18:49</span>
-
 <a id="p71"></a>C’è una speranza in tutto quello che vi ho detto? Anch’io me la sono andata a cercare, perché altrimenti non si riesce a capire bene; e secondo me è interessante quello che hanno studiato in questi anni in America, durante il governo Obama. Questa donna, non so se l’avete presente, è la nuova governatrice della Fed, la Federal Reserve, quindi l’omologa della BCE europea: entrerà in carica tra quindici giorni, credo, come presidente della Fed, della banca centrale americana. Obama di lei ha detto: «Gli americani avranno una paladina dei loro interessi, che capisce che il fine ultimo della politica economica è migliorare le vite dei lavoratori e delle loro famiglie». Questo, attribuito a un banchiere centrale, nel caso della Yellen...
 
 ![Immagine 16 – Poveri buoni e poveri cattivi](img/016.jpg){ loading=lazy style="width:37%" }
@@ -321,11 +277,7 @@ Ma c’è una speranza in questo contesto ideologico? Interessante da questo pun
 
 </div>
 
-<span class="tc">0:20:00</span>
-
 <a id="p79"></a>Quali sono le differenze tra il neoliberismo tedesco e quello americano? La Fed, per esempio, la banca centrale americana, ha per statuto il compito di combattere la disoccupazione e di regolare il cambio: almeno questi due compiti li ha. La BCE per statuto ha come obiettivo solo l’inflazione, il compito di combattere l’inflazione, quindi di agire solo sull’aumento dei prezzi; invece la Fed, la Federal Reserve, ha quello di combattere la disoccupazione. Infatti negli ultimi due anni hanno immesso sul mercato una media, credo, di 40 miliardi ogni mese per stimolare l’economia; e infatti l’America ora è tornata a un 6,5% di disoccupazione, mentre in Italia credo si sia intorno al 12%, se non ricordo male.
-
-<span class="tc">0:21:01</span>
 
 <a id="p80"></a>Quali sono i filoni di ricerca promossi dalla Yellen? Che chi resta senza lavoro, e quindi in uno stato di povertà, per periodi prolungati corre due rischi: finisce per scoraggiarsi, e quindi non cerca più un posto ed esce da tutte le statistiche; e allo stesso modo si accontenta di lavori sempre meno pagati, perde sempre più forza contrattuale e contribuisce quindi alla stagnazione dell’economia. Un discorso del genere, fatto da un banchiere centrale, in questo caso la Yellen – se qui in Italia lo dice Vendola, forse gli sparano: sono discorsi che, estrapolati dal contesto, sono quasi da comunista, discorsi di un certo senso. L’esempio di ieri dell’Electrolux: sta succedendo anche in Italia, si accettano sempre di più lavori meno pagati e con più produttività, proprio per andare incontro alla direzione che l’economia sta prendendo.
 
@@ -344,8 +296,6 @@ Questi sono discorsi da comunista…
 </div>
 
 ![Immagine 17 – Poveri buoni e poveri cattivi](img/017.jpg){ loading=lazy style="width:46%" }
-
-<span class="tc">0:22:28</span>
 
 <a id="p84"></a>Questo era per fare un cappello sulla nuova povertà che, speriamo di no, si sta comunque introducendo nel nostro modo di vivere di oggi. Solo per dire che nella seconda parte faremo, come abbiamo accennato all’inizio, un po’ tutta la storia della povertà in Occidente; e per fare questo, almeno io nella mia parte, mi sono fatto aiutare da un libro di don Vincenzo Paglia – è un prete, era vescovo, ora è arcivescovo – che è molto interessante: ha fatto una *Storia dei poveri in Occidente* che attraversa un po’ tutti i secoli. Prendendo spunto da questo saggio interessantissimo di Vincenzo Paglia, proveremo poi a raccontare questa storia nel corso dei secoli. Su questo ti lascio la parola, Lorenzo.
 
@@ -373,67 +323,35 @@ Presidente del Pontificio consiglio per la famiglia; ex vescovo di Terni.
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">0:23:31</span>
-
 <a id="p91"></a><span class="chi">Lorenzo Poggi</span> Grazie. L’argomento è vastissimo, per quanto lo affrontiamo. Cominciamo a stabilire una cosa: l’impressione nostra, oggi, è di trovarci di fronte a una condizione data dall’andamento dell’economia globale, dell’economia mondiale, sulla quale non si può quasi intervenire. L’esempio che faceva prima Paolo della Federal Reserve è un tentativo di intervenire nell’economia e quindi di modificare l’atteggiamento liberista, il *laissez-faire* di Colbert; ed è un atteggiamento fortemente contestato negli Stati Uniti. Obama è stato fortemente contestato per questo indirizzo. Perché? Perché ormai il sistema liberista del capitalismo finanziario avanzato è sentito come il modo naturale di essere dell’economia: è così, non c’è un’alternativa, è naturale che sia così.
-
-<span class="tc">0:24:42</span>
 
 <a id="p92"></a>E quando una cosa diventa naturale, ideologica, in questo modo, non sorgono nemmeno le idee per cambiarla. Gli Stati Uniti hanno un’eredità, l’eredità di Roosevelt, che si trovò a fronteggiare la crisi e che, andando anche oltre Keynes, intervenne proprio a sostegno dei disoccupati, della popolazione. Ma questo non cambia il quadro del sistema: il sistema dominante è quello del capitalismo avanzato, è il nostro, che ormai è il modo naturale dell’economia. E questo andamento dell’economia ha tutto il potere, la forza, quasi fosse un destino, la provvidenza.
 
-<span class="tc">0:25:40</span>
-
 <a id="p93"></a>Noi parliamo anche dei tempi in cui c’era il povero; ma il povero era tale perché era sottomesso alla provvidenza divina, c’era l’ordine divino del mondo. Non si poteva uscire da questo. Il povero deve esserci, non può essere eliminato, perché è una conseguenza del peccato originale: quindi i poveri ci devono essere, non c’è niente da fare. E chi pensa di poterli eliminare va contro natura: pensate alla *Rerum novarum* di Leone XIII, contro chi pensa di togliere dal mondo le disuguaglianze sociali ecc.
-
-<span class="tc">0:26:24</span>
 
 <a id="p94"></a>Quindi i poveri ci sono, ci sono sempre stati, e hanno preso la condizione di bianti, gente che va vagabonda, i *vagatores*. E quando sono più fitti, più insistenti, nella storia? Quando ci sono le crisi, è chiaro: le crisi colpiscono di più e danno luogo a questi fenomeni di incremento dei *vagatores*, di coloro che si spostano e vanno in cerca, tentano di uscire fuori da una condizione. Già Giustiniano, quando comincia a sentirsi in qualche modo la crisi dell’Impero, fa una legge contro coloro che vagano nell’Impero. La legge di Giustiniano prevede che siano rimandati nelle loro zone d’origine: si rimandano a casa, perché si spostano troppo nell’Impero. Nulla di nuovo, nulla è inventato.
 
-<span class="tc">0:27:38</span>
-
 <a id="p95"></a>Hanno quindi questa condizione. Il Medioevo la accentua, perché il Medioevo è una società molto totalizzante, chiusa. La società si preoccupa dei suoi membri ed è responsabile dei suoi membri. Prima Paolo ha messo in evidenza quel discorso sull’individualità, sulla responsabilità individuale: la responsabilità individuale si sviluppa con lo svilupparsi della società moderna. Nel Medioevo non c’è questa evidenza della responsabilità individuale: ognuno ha una responsabilità individuale, ma ha soprattutto una responsabilità collettiva; fa parte di un gruppo, di una società ristretta, di un gruppo sociale, e risponde per quello. E tutte le società, le corporazioni, le associazioni, i gruppi tendono a essere perfetti al loro interno e a eliminare quelli che deviano.
-
-<span class="tc">0:29:02</span>
 
 <a id="p96"></a>Ecco perché nel Medioevo tutti quelli che non fanno parte della società sono stranieri, sono visti con sospetto, perché non si sa a quali regole e a quali leggi rispondano, e non c’è uno Stato sovrano che fa sì che tutti rispondano alle sue. Quindi i *viatores*, i bianti, i *peregrini et advenae* sono sospetti già di per sé, perché non sono riconducibili a una condizione precisa. Poi ci sono delle categorie che si spostano e che sono tollerate: i pellegrini che vanno a Santiago di Galizia o da qualche altra parte; ci sono i mercanti, che cominciano a spostarsi quando ci sarà lo sviluppo della mercatura...
 
-<span class="tc">0:30:01</span>
-
 <a id="p97"></a>E poi ci sono le meretrici, che vanno soprattutto a Roma – sono soprattutto «romee» – perché Roma le attira: c’è il più grande concentrato di maschi che hanno fatto voto di castità, maschi liberi, no? E quindi è il mercato più importante. Ogni tanto qualche papa ci ha provato – sapete, c’è stato qualche papa che ha tentato, dicendo «ma come, a Roma tutte queste? No, non va bene»; ci provò lo stesso Leone X, il papa Medici, con tutte le critiche che gli venivano: «Ma come si fa?». Poi qualcuno gli fece presente: «Guardi, si potrebbero anche cacciare tutte le meretrici da Roma, ma fra loro e l’indotto...» – oggi si direbbe: bisogna pensare anche alla disoccupazione, sennò sono proprio poveri – «...fra loro e l’indotto cacceremo circa 25.000 persone da Roma», sulla popolazione che c’era allora; «praticamente torneremo a farci pascolare le pecore». Meglio di no: ci ritornarono sopra, su questi pensieri.
-
-<span class="tc">0:31:33</span>
 
 <a id="p98"></a>Si spostano anche i soldati; però questi in qualche modo sono tollerati, gli altri sono sempre visti con grande sospetto. Ma il sospetto aumenta, la ricerca di sicurezza aumenta, quando comincia ad affermarsi la società mercantile e quando la povertà comincia effettivamente ad assumere un segno e una caratteristica più evidenti. Perché nella società medievale il povero in qualche modo è il servo che ha avuto un raccolto andato male, una qualche disgrazia dovuta al tempo: in qualche modo lo si conosce, fa parte della comunità. Ma quando la società diventa società mercantile e cittadina, il povero intanto è più evidente, perché va a chiedere l’elemosina sul sagrato della chiesa, vicino al ricco mercante vestito di broccato, di stoffe preziose, che va a messa. Quindi le due condizioni sono visibilmente vicine. Nell’alto Medioevo il servo è lontano dal signore, per cui non c’è questa immediata visibilità della differenza sociale.
 
-<span class="tc">0:33:08</span>
-
 <a id="p99"></a>E poi succede una cosa, quella a cui accennava Paolo: l’individualità della responsabilità. Perché? Perché quando comincia ad affermarsi il modo di produzione capitalistico moderno, con le prime forme di manifattura nelle città del basso Medioevo, intorno al 1200 – due minuti da professore, ma due minuti soltanto – che cosa comincia? Quelle che erano attività umane legate all’appartenenza a una società, a un gruppo, vengono pagate. Pagate vuol dire che ogni attività viene distinta dalle altre, separata come lavoro, e ha un valore in denaro. Quello che era azione umana, atteggiamento umano, diventa qualcosa di esterno all’individuo: una merce che può essere venduta, separata dall’individuo, altra rispetto all’individuo che la porta. Per cui l’individualità diventa sempre più ristretta: non ci si identifica più con quello che siamo nella società; quello che facciamo diventa sempre più merce sottoposta alle condizioni del mercato. E l’uomo nella sua interezza si riduce sempre di più, perde sostanza, diventa sempre più magro, anche perché mangia di meno.
-
-<span class="tc">0:35:06</span>
 
 <a id="p100"></a>«L’aria della città rende liberi», dice il vecchio adagio: rende liberi perché libera dalla dipendenza personale che caratterizzava la società di prima, e rende le dipendenze tutte economiche, legate al possesso o al non possesso di denaro. Quindi un potere che non ha più nulla di umano e di personale, una forza che trascende le esigenze umane, che ha poco a che fare con queste, che sottrae all’individuo la sua capacità di agire sul mondo, la riduce a merce e su quella costruisce un altro mondo.
 
-<span class="tc">0:35:57</span>
-
 <a id="p101"></a>E che crea un insieme di senza lavoro, li caccia dalle campagne. La rivolta dei contadini è la rivolta contro i mercanti, quelli della città, quelli che hanno soldi e che comprano le terre che prima erano dei signori. E i signori le vendono perché non possono più campare con quello che rendono le terre, con i servi, ma devono in qualche modo, per i nuovi costumi, avere soldi. Quindi vendono ai mercanti; ma il mercante, quando compra la terra, non vuol saperne dei servi che ci sono sopra: ha bisogno semmai di manodopera. Guardate che ancora oggi – c’è anche un film – gli operai si chiamano «capitale umano»: sono capitale come l’altro; si chiamano «umani» solo per distinguerli da quello impiegato nell’acquisto dei software, ma insomma è un aggettivo: poi sono soldi.
-
-<span class="tc">0:37:17</span>
 
 <a id="p102"></a>I contadini svevi, nei «Dodici articoli» – siamo nel 1525 – si oppongono a questa trasformazione: vogliono vivere all’antica, vogliono che il bosco resti non loro, ma del signore, però che ci si possa fare legnatico, portarci i maiali a mangiare le ghiande: è bene comune. Ma se viene venduto, il mercante lo acquista, lo recinta e non vuole che ci si portino gli animali a pascolare e ci si faccia legna. E allora questa massa di poveri lascia il proprio luogo, si sposta e dà luogo al fenomeno dei bianti, di coloro che in qualche modo vivono...
 
-<span class="tc">0:38:15</span>
-
 <a id="p103"></a>Ecco il libro di Teseo Pini, scritto alla fine del Quattrocento, riscoperto e riproposto da Piero Camporesi, carissimo collega che ho avuto la fortuna di conoscere perché dividevamo una cattedra: cioè la cattedra di Camporesi la occupavo io come supplente; e quindi, finché lui insegnava all’università, a me andava benissimo, perché così potevo insegnare al liceo. Piero diceva: «Ma chi è questo che conosce il mio libro?», perché non lo conosceva nessuno, *Il libro dei vagabondi*... Vabbè, comunque è un discorso estremamente interessante quello di Piero. Ha scoperto questo testo di Teseo Pini, lo *Speculum cerretanorum*, lo specchio: come c’è il *Malleus* contro le streghe, c’è anche lo specchio dei cerretani, cioè dei poveri non più buoni, non più condizione umana, simbolo dell’essere dell’uomo povero rispetto alla provvidenza divina e quindi sottomesso a Dio, ma di quelli che sono invece in qualche modo condizione dell’esistenza del peccato, del diavolo: sono ingannatori, sono quelli che...
-
-<span class="tc">0:40:00</span>
 
 <a id="p104"></a>...che hanno le «ragie»: la ragia, la resina che appiccica, la pegola per impegolare quelli che ci credono, come si fa con la pegola per gli uccelli, che rimangono con le zampe attaccate al ramo impegolato. Così loro hanno le ragie per attirare quelli in buona fede e carpire loro i soldi, farsi dare i beni, le elemosine. E Teseo Pini elenca in ordine alfabetico le ragie con cui i poveri cattivi, ingannatori, ingannano il prossimo. È un trattato veramente eccezionale: le ha messe in ordine alfabetico, allampadati, accadenti, falsi bordoni... Ne parliamo di due o tre; bisognerà vederle insieme, perché sono attualissime. Sono attualissime, solo che oggi abbiamo uno spostamento della comunicazione, che non avviene se non in misura molto ridotta attraverso la persona, ma avviene attraverso i mezzi di comunicazione: allora questo tipo di ragie vengono fatte con la televisione o via web, ma sono rimaste le stesse.
 
-<span class="tc">0:41:38</span>
-
 <a id="p105"></a>Ci sono gli iucchi, i falsi bordoni – ne parleremo, sono eccezionali. Si chiamano cerretani da Cerreto – non Cerreto Guidi: Cerreto di Spoleto, in Umbria – un posto dove c’era il tempio della dea Cerere, e i sacerdoti della dea Cerere andavano a raccogliere dai contadini le primizie per dedicarle alla dea che faceva crescere le messi; e questi sacerdoti, che facevano grandi cose e facevano vedere i miracoli della dea, si chiamavano appunto cerretani, perché venivano da là, dal posto dove c’era il tempio di Cerere. Da «cerretano» a «ciarlatano» ecc.: è arrivato fino a noi – c’è anche la ciarla. Ma sono i falsari, i felsi, gli iucchi.
-
-<span class="tc">0:42:34</span>
 
 <a id="p106"></a>Sapete chi sono gli iucchi? Sono gli ebrei che si sono convertiti al cristianesimo e si sono fatti battezzare; e quando si fanno battezzare è un trionfo per la fede, bisogna fare loro un regalo, perché sono abbandonati dalla loro comunità. Ci sono degli iucchi, dice Teseo Pini, che per farsi battezzare hanno consumato più acqua di un mulino per macinare la farina: tante volte si sono fatti ribattezzare, in una città, in un’altra, in un’altra ancora, per mettere insieme di volta in volta i regali. È una ragia un po’ desueta; ma io mi ricordo di un giornalista che era musulmano e che si è messo anche il nome di «Cristiano». Oggi non avviene direttamente come qui, non è ripetuta, però avviene via cavo; ma come vedete le ragie sono sempre quelle. Riprendiamo dopo il discorso sulle ragie, sui cerretani e sui poveri che diventano cattivi.
 
@@ -443,8 +361,6 @@ Presidente del Pontificio consiglio per la famiglia; ex vescovo di Terni.
 </div>
 
 <div class="turno s-paolo" markdown>
-
-<span class="tc">1:07:05</span>
 
 <a id="p107"></a><span class="chi">Paolo Marcucci</span> Bene, riprendiamo. Allora, c’eravamo lasciati prima con il saggio di Vincenzo Paglia, *Storia dei poveri in Occidente*. L’ho preso solo come spunto e come traccia, per poi inserirci qualche altro argomento; comunque il libro parte dalla nascita di Cristo e viene in avanti. Avete visto che sulla copertina di questo libro c’è San Martino che divide il mantello con il povero: non a caso. Il dipinto è di Simone Martini, un bellissimo dipinto che raffigura il tema di questa sera. Tra l’altro Simone Martini è anche uno degli autori più profondamente legati al tema della serata saltata a dicembre, che era quella sull’arte civica; se riprenderemo quella serata, ne parleremo un po’ più approfonditamente.
 
@@ -463,8 +379,6 @@ Presidente del Pontificio consiglio per la famiglia; ex vescovo di Terni.
 <a id="p111"></a>Copertina: Simone Martini, *San Martino divide il mantello con il povero*. La cappella di San Martino, nella basilica inferiore di San Francesco d’Assisi, fu interamente affrescata da Simone Martini nel 1313-1318 (commissionata e finanziata dal cardinale Gentile Partino da Montefiore).
 
 </div>
-
-<span class="tc">1:08:25</span>
 
 <a id="p112"></a>Nella ricostruzione che Paglia fa della povertà si parte dal III secolo, e si racconta di un pranzo che Pammachio – come narra Paolino di Nola – serve ai poveri, donando tutto quello che aveva in casa. Poi c’è un altro episodio, per esempio nel 520, di Cesario di Arles, in Francia, che accoglie vari prigionieri della guerra di quel tempo e, per sfamare tutta questa popolazione di vagabondi che erano diventati dopo la guerra, vende i vasi sacri. Viene contestato, però ha questa idea del cristianesimo come carità ed elemosina.
 
@@ -492,13 +406,9 @@ Presidente del Pontificio consiglio per la famiglia; ex vescovo di Terni.
 
 </div>
 
-<span class="tc">1:09:17</span>
-
 <a id="p123"></a>Carità ed elemosina che sono ritornate ora con papa Bergoglio, per esempio, perché ha ripristinato l’ufficio dell’elemosiniere in Vaticano. C’è una persona – non so se l’avete visto in televisione, non so nemmeno se è passato – l’elemosiniere del Vaticano, che la notte va nelle periferie di Roma e distribuisce 10-20 euro alle persone per comprarsi un paio di scarpe, una maglia, qualsiasi cosa. È quindi un’istituzione antichissima, risale all’anno Mille, e papa Bergoglio l’ha resuscitata.
 
 ![Immagine 20 – Poveri buoni e poveri cattivi](img/020.jpg){ loading=lazy style="width:40%" }
-
-<span class="tc">1:10:00</span>
 
 <a id="p124"></a>Questo per dire come avveniva nel monastero di Fleury-sur-Loire; le regole dicono questo: «L’ospitalità venga affidata a un religioso spiritualmente sensibile» – quindi non a qualcuno magari un po’ tentato dai soldi – «liberato dai pericoli del mondo» – quindi che non cadesse in tentazione – «come un abile navigatore fuori del turbinio del secolo e approdato ormai alla *stabilitas* del monastero; in tale modo egli potrà provare più compassione e umanità verso i poveri e i pellegrini». Questo era tra il 1020 e il 1030.
 
@@ -512,13 +422,9 @@ La figura dell’*eleemosynarius* nasce intorno all’anno Mille. Il compito del
 
 </div>
 
-<span class="tc">1:10:44</span>
-
 <a id="p127"></a>È rimasta famosa – non so se qualcuno di voi se la ricorda, di una decina di anni fa – l’immagine del banchiere Fazio, governatore della Banca d’Italia di quel tempo, che a New York, a una riunione del Fondo Monetario Internazionale, fu colto mentre faceva l’elemosina a un povero per la strada. Fazio era noto per essere un banchiere cattolico, di area cattolica, e non si sottraeva a questa idea della carità che c’è sempre stata nella religione cattolica.
 
 ![Immagine 21 – Poveri buoni e poveri cattivi](img/021.jpg){ loading=lazy style="width:59%" }
-
-<span class="tc">1:11:19</span>
 
 <a id="p128"></a>Nella ricostruzione di Paglia si arriva quindi al XII secolo e – quello che aveva già introdotto prima Lorenzo – a questa divisione tra la città e la campagna: si arriva alla satira del villano, cioè il villano viene sbeffeggiato in tutte le rappresentazioni; anche nel Boccaccio, per esempio, ci sono varie novelle da questo punto di vista. Questa è un’immagine del Trecento, per esempio, in cui si vede l’angelo che dona il villano al padrone: viene creato il villano, sostanzialmente, e viene dato in dono al padrone, che poi il villano dovrà servire. E l’ha accennato prima Lorenzo in modo particolare: si inserisce una concezione della povertà quasi punitiva, la miseria nasce quasi da una colpa, se non tua almeno dei tuoi genitori. E questo concetto si ritrova costantemente, attraverso i secoli. Faccio un’altra citazione...
 
@@ -550,23 +456,17 @@ Questi atteggiamenti ripescavano l’antica concezione punitiva di Dio: la miser
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">1:12:44</span>
-
 <span class="chi">Lorenzo Poggi</span> Si può tornare un attimo all’immagine? Scusate. Ecco, guardate l’angelo, notate una cosa: è un angelo del tempo presente, insomma, dopo l’incarnazione di Dio. E l’angelo, quando indica il servo, guardate come tiene la mano: non con un dito solo, ma con due, perché sta annunciando che la natura umana e la natura divina si sono unite; e le altre dita stanno in quella posizione piegata perché Dio è uno e trino. Quindi un trattato di teologia in un gesto.
 
 </div>
 
 <div class="turno s-paolo" markdown>
 
-<span class="tc">1:13:29</span>
-
 <a id="p137"></a><span class="chi">Paolo Marcucci</span> Questa concezione della povertà si ritrova, dicevo, trasversalmente: per esempio anche nel famosissimo saggio di Le Roy Ladurie su Montaillou, quel paese della Francia che è stato ricostruito con una concezione che ribalta la storia, facendola dal basso invece che dall’alto. È la storia inventata dalle «Annales» francesi, e questo ne è un simbolo. È la storia di un paese, Montaillou, un paese dell’Occitania francese, al confine tra la Spagna e la Francia.
 
 ![Immagine 23 – Poveri buoni e poveri cattivi](img/023.jpg){ loading=lazy style="width:47%" }
 
 ![Immagine 24 – Poveri buoni e poveri cattivi](img/024.jpg){ loading=lazy style="width:47%" }
-
-<span class="tc">1:14:22</span>
 
 <a id="p138"></a>Perché questo si lega bene al nostro tema? Innanzitutto perché questa regione è quella dove prende corpo l’eresia catara, quindi è una regione sovversiva rispetto all’ordinamento ecclesiastico; e infatti nella ricostruzione di questo paese si trovano un paio di passaggi interessanti da questo punto di vista. Sui preti, per esempio, dice Bélibaste: «Il papa succhia il sudore e il sangue della povera gente, e allo stesso modo agiscono i vescovi e i preti, che sono ricchi, onorati, gaudenti, mentre San Pietro aveva abbandonato sua moglie, i suoi figli, i suoi campi, le sue vigne e le sue proprietà per seguire Cristo»; e lo mette in contrapposizione al concetto di povertà che dovrebbe avere la Chiesa. Il povero chi è? È il mendicante, il vagabondo, o lo zotico di infimo rango, che non ha nessun possesso, né di animali né di terra: è il povero che emerge da questo racconto di Montaillou.
 
@@ -590,8 +490,6 @@ Questi atteggiamenti ripescavano l’antica concezione punitiva di Dio: la miser
 
 </div>
 
-<span class="tc">1:15:43</span>
-
 <a id="p146"></a>Perché è importante anche Montaillou da questo punto di vista? Perché proprio per combattere anche l’eresia catara nascono gli ordini mendicanti: uno è quello di San Francesco, l’altro è quello dei domenicani, di Domenico di Guzmán, che nasce proprio anche per combattere l’eresia catara. E come doveva farlo? Predicando, e proponendo un modello di vita di severità di costumi e di consumi, molto vicino al concetto di povertà. Infatti fu da lì, da questo spunto, che partì la lotta all’eresia catara.
 
 <div class="riquadro" markdown>
@@ -610,11 +508,7 @@ Questi atteggiamenti ripescavano l’antica concezione punitiva di Dio: la miser
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">1:16:47</span>
-
 <a id="p151"></a><span class="chi">Lorenzo Poggi</span> Dante, quando parla di San Francesco, ricordate? Dice che la povertà, «privata del primo marito, / millecent’anni e più dispetta e scura / fino a costui si stette sanza invito»: la donna che Francesco sposa. Dice Dante che lui «per tal donna, giovinetto, in guerra / del padre corse, a cui, come a la morte, / la porta del piacer nessun diserra». È Madonna Povertà che Francesco abbraccia. Però dice Dante che fino a lui questa donna, Madonna Povertà, privata del primo marito, cioè di Cristo, era rimasta «dispetta e scura»: la Chiesa, fino a Francesco, non aveva voluto accogliere Madonna Povertà, non l’aveva accolta. E Dante, attraverso questo discorso su Francesco, fa quindi una critica terribile alla Chiesa del suo tempo, che non l’ha sposata.
-
-<span class="tc">1:18:07</span>
 
 <a id="p152"></a>«Sì che, dove Maria rimase giuso, / ella con Cristo pianse in su la croce», ed è rimasta con lui fino a quando? Fino a quando ha trovato il novello Cristo, l’innovatore, portatore di una rivoluzione, quella della povertà, che è appunto Francesco d’Assisi, che nasce come il sole, come l’angelo dell’Apocalisse, l’angelo giovane. «Però chi d’esso loco fa parole» – parlando di Assisi – «non dica Ascesi, ché direbbe corto, / ma Oriente, se proprio dir vuole»: quindi dove sorge il sole, il sole del rinnovamento del mondo, che sorge quando sorge Francesco. Ma fino ad allora la Chiesa non l’ha accolta, e Dante ha poche speranze che l’accolga anche dopo. No, è un tema questo che attraversa, vedete, tutta la storia. Scusate l’interruzione, tanto mi scappano.
 
@@ -622,15 +516,11 @@ Questi atteggiamenti ripescavano l’antica concezione punitiva di Dio: la miser
 
 <div class="turno s-paolo" markdown>
 
-<span class="tc">1:19:23</span>
-
 <a id="p153"></a><span class="chi">Paolo Marcucci</span> Nascono appunto gli ordini mendicanti, che si identificano con i poveri, con quelli che vanno in giro, e prendono il nome proprio da qui. Quello di San Francesco è forse il più vicino, il più conosciuto. Per esempio ad Assisi ci sono le allegorie francescane – allegoria della Povertà, della Castità e dell’Obbedienza, e l’apoteosi di San Francesco: guarderemo un attimo questa allegoria della Povertà, che è il tema di stasera.
 
 ![Immagine 25 – Poveri buoni e poveri cattivi](img/025.jpg){ loading=lazy style="width:47%" }
 
 ![Immagine 26 – Poveri buoni e poveri cattivi](img/026.jpg){ loading=lazy style="width:47%" }
-
-<span class="tc">1:20:00</span>
 
 <a id="p154"></a>Ci sono due o tre cose interessanti. Qui, ai piedi, la figura della Povertà è tra i rovi, che però, con l’insegnamento di San Francesco, diventano rose e fioriscono. Qua c’è l’esempio del mantello: si vede un giovane che divide il mantello con un povero per aiutarlo. Sull’altro lato, invece, c’è un angelo che vuole portare con sé i tre giovani che sono il simbolo della superbia, dell’invidia e dell’avarizia, e loro gli voltano le spalle e se ne vanno. In basso si vede anche un cane e un bambino che prende di mira la Povertà. È una figura di Giotto che racconta il tema della povertà secondo la concezione di San Francesco.
 
@@ -652,8 +542,6 @@ Questi atteggiamenti ripescavano l’antica concezione punitiva di Dio: la miser
 
 </div>
 
-<span class="tc">1:21:26</span>
-
 <a id="p161"></a>Tra il XII e il XIII secolo nasce anche l’ospedale dei poveri, dove si cominciano ad accogliere i poveri viandanti che transitavano lungo le strade. La distinzione tra malato e povero sostanzialmente quasi non c’era: questa è una raffigurazione tra il 1200 e il 1300; vedete, da una parte si mangia e dall’altra si viene curati, quindi c’è un grande guazzabuglio da questo punto di vista.
 
 ![Immagine 28 – Poveri buoni e poveri cattivi](img/028.jpg){ loading=lazy style="width:59%" }
@@ -670,11 +558,7 @@ Questi atteggiamenti ripescavano l’antica concezione punitiva di Dio: la miser
 
 </div>
 
-<span class="tc">1:22:07</span>
-
 <a id="p166"></a>E quindi già tra il Trecento e il Quattrocento ci sono cristiani che si proclamano contro la Chiesa ricca e la combattono: per esempio, Gerson scrive, al concilio di Reims del 1408: «Quale dolore! I cani dei vescovi sono meglio nutriti dei poveri»; perché c’era questa sterminata platea di poveri che vagavano, magari, al di là dei cancelli del luogo in cui si stava tenendo il concilio.
-
-<span class="tc">1:22:45</span>
 
 <a id="p167"></a>Nel Quattrocento nascono anche i primi Monti di Pietà. Sono una sorta di banche, nate in quel periodo, che qualcuno considera le antesignane delle banche cooperative, che forse sarà il tema che affronteremo la prossima volta. È interessante che nascano come momenti di colletta pubblica: si faceva una colletta tra tutti, si costituiva il primo fondo e con quello si finanziava poi chi ne aveva bisogno; per questo si chiamano Monti di Pietà. Qualcuno li individua come quelli da cui traggono spunto anche le moderne cooperative bancarie e finanziarie.
 
@@ -700,15 +584,11 @@ L’erezione del monte seguiva in genere uno schema fisso: si radunavano i fedel
 
 </div>
 
-<span class="tc">1:23:43</span>
-
 <a id="p176"></a>È anche il momento dei poveri vergognosi. C’è un altro saggio interessante da questo punto di vista, di Bronisław Geremek, *La pietà e la forca*. Sono quei poveri – l’ha un po’ accennato prima Lorenzo – perché vergognosi, *verecundi*? Perché arrivano a essere poveri partendo da una posizione in cui prima non lo erano: erano persone normali per il tempo, che però cadono in miseria; e questi godono ancora di una certa considerazione sociale. Per questo sono i poveri vergognosi.
 
 ![Immagine 29 – Poveri buoni e poveri cattivi](img/029.jpg){ loading=lazy style="width:47%" }
 
 ![Immagine 30 – Poveri buoni e poveri cattivi](img/030.jpg){ loading=lazy style="width:47%" }
-
-<span class="tc">1:24:29</span>
 
 <a id="p177"></a>Tra il XIV e il XV secolo nascono anche le confraternite per aiutare tutti i poveri che c’erano. Però queste confraternite sostanzialmente si limitavano ad aiutare i poveri, ma non si spingevano mai a capire perché ci fosse la povertà, questa condizione sociale: avevano solo il compito di aiutare i poveri. Alcune sono ancora in piedi: la più famosa è a Bologna, si chiama Opera Pia dei Poveri Vergognosi, e tuttora nel simbolo, nel logo, mantiene quello originario, che è del Quattrocento.
 
@@ -740,19 +620,13 @@ L’infermità ha un effetto socialmente degradante, per lo meno nel senso che s
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">1:25:18</span>
-
 <a id="p185"></a><span class="chi">Lorenzo Poggi</span> In via del Presto di San Martino, a Firenze, i Buonomini di San Martino avevano la finestra con il lume acceso: quando erano finiti i soldi... da qui l’espressione «siamo al lumicino», cioè sono finiti i soldi per aiutare, e chi poteva faceva di nuovo l’offerta. I Buonomini, insomma... è una condizione. Ma il concetto è questo: la povertà è condizione umana, esemplare, non può essere eliminata, fa parte della condizione umana. Sono ideologie sbagliate quelle che pensano di eliminare la povertà e stabilire un’uguaglianza fra gli uomini: non esiste. Oltretutto, dice Leone XIII, se non ci fossero i poveri, come si farebbe a esercitare la virtù? Guardate, siamo alla fine dell’Ottocento, è Leone XIII, la *Rerum novarum*: lui ce l’ha con i socialisti. Ma scherziamo?
-
-<span class="tc">1:26:33</span>
 
 <a id="p186"></a>Allora io mi sono chiesto: ma quale virtù? Da parte dei ricchi è facile: la carità. E da parte dei poveri? Non riuscivo a trovare la virtù che questi dovevano esercitare per l’esistenza dei ricchi. Perché, insomma, io credo che l’esercizio della virtù debba essere reciproco, no? E se la povertà è condizione per l’esercizio della virtù, mi viene in mente soltanto la non invidia; ma mi sembra un po’ scarsina. Comunque erano solo letture di... Scusate, mi taccio, perché sennò interrompo Paolo.
 
 </div>
 
 <div class="turno s-paolo" markdown>
-
-<span class="tc">1:27:15</span>
 
 <a id="p187"></a><span class="chi">Paolo Marcucci</span> No, anzi... C’è quindi la necessità di distinguere tra i poveri onesti e i poveri disonesti. Un po’ tutti si rifanno a questo *Decretum Gratiani*, che aveva dato le regole e a cui tutti si rifacevano su questo tema. Qui si vede San Domenico di Guzmán che fa la carità ai poveri buoni: è un dipinto della chiesa di San Domenico a Torino.
 
@@ -778,8 +652,6 @@ Seicento anni dopo, negli anni Settanta del Novecento, la stessa cosa assunse il
 
 </div>
 
-<span class="tc">1:28:00</span>
-
 <a id="p194"></a>Interessante forse questo tema, che ci permette di fare una battuta sul nostro tempo. Tra le dispute del tempo c’era anche quella sulla necessità, da parte dei poveri, di rubare, quindi una sorta di rivendicazione di quello che spettava loro perché morivano di fame; e c’era chi sosteneva che il furto in questo caso fosse necessario, non una colpa. Se ci pensate, è un po’ quello che è avvenuto nel nostro periodo con quelli che si sono chiamati espropri proletari. Mi è venuto in mente, di questi espropri proletari, un episodio simpatico: quello che successe al Parco Lambro. Il Parco Lambro è forse la manifestazione giovanile degli anni Settanta più conosciuta, dove ci fu proprio un esproprio proletario che nasceva da questa concezione: siccome lì dentro dovevano essere tutti compagni, anche i prezzi dovevano essere adeguati all’idea che c’era a monte del raduno. Successe invece che i «compagni esercenti» – si chiamavano proprio così – avevano prezzi troppo alti, e allora ci fu un esproprio proletario all’interno dello stesso raduno proletario. Fu famoso il dibattito filosofico che ne seguì; ma si rifaceva anche a questa idea che c’è sempre stata nella storia, che il povero possa rubare o autoridursi il prezzo delle merci se non ha soldi per soddisfare i suoi bisogni principali.
 
 ![Immagine 35 – Poveri buoni e poveri cattivi](img/035.jpg){ loading=lazy style="width:59%" }
@@ -799,8 +671,6 @@ La partecipazione era variegata, dal seguace delle religioni orientali all’arr
 Autoriduzione: forma di protesta, in genere collettiva, contro il costo giudicato eccessivo di un bene o di un servizio, che consiste nell’applicarvi arbitrariamente una forte riduzione al momento del pagamento.
 
 </div>
-
-<span class="tc">1:29:54</span>
 
 <a id="p197"></a>In questi secoli, tra il Trecento e il Cinquecento, il povero sta seduto alle porte delle chiese; come diceva prima Lorenzo, è sporco, puzza, è brutto e fa anche paura: anche i cani lo mordono e lo scacciano. C’è un dipinto che siamo andati a vedere con Lorenzo un paio di anni fa a Firenze, questo di Masaccio nella Cappella Brancacci: qui è San Pietro che passa e cura con la sua ombra, vero, Lorenzo? Miracolosa. Vedete, questo è un particolare: ci sono questi storpi, i vagabondi poveri che stanno ai margini delle strade, delle chiese, a chiedere continuamente l’elemosina. Questo è un lebbroso, che fa parte della schiera di questo mondo e ha la campana per avvertire della sua presenza: qui siamo nel XIV secolo.
 
@@ -828,8 +698,6 @@ Autoriduzione: forma di protesta, in genere collettiva, contro il costo giudicat
 
 </div>
 
-<span class="tc">1:30:56</span>
-
 <a id="p205"></a>Quindi il povero è quasi diabolico, come diceva prima Lorenzo; e anche la simulazione delle malattie era ritenuta blasfema, era considerata una sottomissione a Satana, quindi al peccato, perché i falsi poveri sottraevano il necessario ai veri bisognosi, che invece lo meritavano. E su questo c’è tutta una letteratura, oltre a quella che poi ci racconta Lorenzo: per esempio c’è *La piazza universale di tutte le professioni del mondo*, dove Garzoni, nel 1585, racconta tutti i mestieri del mondo, ma anche quelli di chi non lavorava, cioè «de gli otiosi di piazza, ovvero del mestiere di Michelazzo», che consisteva nel «mangiare, bevere e andare a sollazzo». È tutta una categoria di personaggi che vengono raccontati in questo libro.
 
 ![Immagine 39 – Poveri buoni e poveri cattivi](img/039.jpg){ loading=lazy style="width:59%" }
@@ -849,8 +717,6 @@ Autoriduzione: forma di protesta, in genere collettiva, contro il costo giudicat
 <a id="p211"></a>Mille pagine, oltre cinquecento arti, mestieri e occupazioni. Di recente sono state pubblicate due edizioni de *La piazza universale*: l’edizione Olschki e un’edizione a cura di Paolo Cherchi e Beatrice Collina (Torino, Einaudi, 1996). Nei centocinquantaquattro discorsi in cui il trattato è suddiviso sfilano ogni sorta di professioni e umane condizioni: principi e uomini di legge, banchieri e orologiai, grammatici e sibille, formaggiai e beccai, tintori e bombardieri, inquisitori ed eretici, maestri di dadi e professori di geroglifici, fino ai beccamorti, alle prostitute, ai boia e ai semplici furfanti. Di ognuno di questi mestieri Garzoni dà l’etimologia, cenni della sua storia e, quando possibile, lo stato giuridico. Ne vengono ricordati i principali rappresentanti antichi e moderni, enumerati e soppesati i vizi e le virtù, citati detti ed episodi; e se ne descrivono minutamente gli strumenti.
 
 </div>
-
-<span class="tc">1:32:02</span>
 
 <a id="p212"></a>Avvicinandosi al nostro tempo, nel XVII secolo, la povertà diventa invece quasi un’ossessione, e bisogna imprigionarla. Foucault dirà che è l’epoca della grande reclusione dei poveri: nascono qui le grandi carceri e comincia anche il lavoro come riabilitazione e nobilitazione. In tutta Europa si diffondono queste carceri, che sono anche dei campi di lavoro. In Germania, per esempio, c’era scritto: «Con il lavoro mi nutro, con il lavoro mi punisco»: sono le parole dell’iscrizione sulla porta della casa di lavoro di Amburgo. Qua c’è anche quello della Francia: «Non temete! Non mi vendico del male, ma costringo al bene». È tutta una concezione che porta a questo tema del carcere come strumento con cui la società tenta di difendersi dalla povertà.
 
@@ -876,8 +742,6 @@ Autoriduzione: forma di protesta, in genere collettiva, contro il costo giudicat
 
 </div>
 
-<span class="tc">1:33:19</span>
-
 <a id="p220"></a>In questo modo si ottengono anche due cose fondamentali, tenendo la povertà a un certo livello nella società: innanzitutto chi lavorava, avendo come concorrente una massa di poveri, doveva accontentarsi di salari più bassi – è un concetto, se volete, che c’è ancora, come abbiamo visto all’inizio; e poi lo Stato, la nazione, lo «staterello» del tempo, era più competitivo sul mercato internazionale, perché anche a quel tempo si vendevano le merci e si faceva concorrenza sul mercato.
 
 <div class="riquadro" markdown>
@@ -893,8 +757,6 @@ Autoriduzione: forma di protesta, in genere collettiva, contro il costo giudicat
 <a id="p225"></a>L’interesse nazionale richiedeva che le masse fossero tenute in uno stato di povertà permanente: una dottrina dell’utilità della povertà che giustificò i pesanti provvedimenti contro i poveri.
 
 </div>
-
-<span class="tc">1:34:06</span>
 
 <a id="p226"></a>Per finire questa parte, qualche rappresentazione della povertà. In questo caso è famoso questo Jacques Callot, il *Ciclo dei pezzenti*: questa è un’immagine. Però volevo chiudere con questo dipinto bellissimo di Caravaggio, la *Madonna dei Pellegrini*, o di Loreto, dei primi del Seicento, in cui si riconosce il tratto tipico di Caravaggio. Quello che ci dà il senso di questo dipinto, agganciandolo al tema di questa sera, sono i piedi in primo piano di questi due poveri che chiedono la grazia a questa Madonna. Vedete i piedi: quando fu esposto, questo quadro suscitò un clamore eccezionale, perché era ritenuto irriverente verso la fede cristiana. Invece i piedi nudi e gonfi sono un «dogma» fondamentale di quella corrente pauperistica a cui Caravaggio aderiva: sono il simbolo dell’ubbidienza e della devozione. Per finire, la Madonna è una prostituta che mi sembra fosse amica, diciamo amante, di Caravaggio.
 
@@ -926,83 +788,43 @@ Autoriduzione: forma di protesta, in genere collettiva, contro il costo giudicat
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">1:35:45</span>
-
 <a id="p235"></a><span class="chi">Lorenzo Poggi</span> La ritroviamo anche nel *Riposo durante la fuga in Egitto*: è la stessa donna. E alcuni critici dicono che è la stessa che nella *Morte della Vergine* è distesa, morta, con la pancia gonfia: sempre lei, un po’ più avanti con gli anni. E si pensa che sia proprio a causa di questa donna che poi Caravaggio uccise il Tomassoni. Notate che ha per sé una bella Madonna; insomma, qui non si vede tanto, nel *Riposo* in Egitto si vede di più.
-
-<span class="tc">1:36:32</span>
 
 <a id="p236"></a>Ah sì, dicevo, visto che continuiamo un attimo il nostro discorso: ci sono i poveri che erano condizione dell’esistenza umana, perché l’uomo rispetta Dio e la provvidenza. È *pauper*; oltre che povero è anche *infirmus*, perché è malfermo di salute; ed è anche pellegrino, perché tutti siamo pellegrini su questa terra, destinati a un’altra condizione. La povertà diventa invece povertà cattiva quando ci sono questi sconvolgimenti sociali, come dicevamo, e il povero per sopravvivere ricorre qualche volta anche all’astuzia.
 
-<span class="tc">1:37:23</span>
-
 <a id="p237"></a>Intanto notiamo una cosa: in quello che stiamo vedendo è presente, e ha un’importanza determinante, il corpo, la relazione diretta tra le persone. La povertà non è una condizione spirituale, è una condizione fisica, corporea, dell’esistenza. Il povero ha le piaghe; il povero è pezzente, cioè è coperto di pezzi sudici e strappati di stoffa; il povero è piagato: è una condizione fisica, di rapporto con il corpo. E i peccati, in questa società, in questo mondo, sono ancora peccati legati al corpo; benché si dicano peccati dell’anima, il corpo rispecchia le condizioni dell’anima. La lebbra è la più forte e terribile malattia del corpo, però è simbolica: denuncia la decadenza della carne. Perché? Perché in qualche modo denuncia che c’è stato un peccato, il più grave dei peccati della carne, l’incesto. Quindi la lebbra è punizione del peccato, ma si risolve sempre in un elemento del corpo.
-
-<span class="tc">1:38:52</span>
 
 <a id="p238"></a>E il povero – abbiamo visto i poveri risanati dall’ombra di San Pietro, come San Pietro fa la carità – questi soprattutto non camminano. Non camminano perché non possono andare verso la fede, verso la luce della verità. «Alzati e cammina», e «Seguimi», dice Cristo; ma come faccio a seguirlo se non cammino? Quindi chi non cammina ha una malattia fisica, è povero nel fisico, però è il corpo che denuncia la malattia dell’anima. C’è quindi questa condizione che attraversa tutto. Ma pensate anche ai peccati: il peccato di gola. Come si fa oggi a fare un peccato di gola con un cheeseburger e la cipolla? Non c’è verso. Pensate invece ai peccati di gola nel Medioevo, quando il signore mangia un cibo che è di per sé qualcosa di esaltante...
 
-<span class="tc">1:40:00</span>
-
 <a id="p239"></a>Il nostro padre Dante: «ebbe la Santa Chiesa in le sue braccia: / dal Torso fu» – papa Martino IV, mi sembra, francese, di Tours – «e purga per digiuno / l’anguille di Bolsena e la vernaccia». Ci sono le anguille di Bolsena cotte nella vernaccia, del fiume Marta: siamo a un livello elevatissimo, altro che cheeseburger, è un’altra cosa. Per il peccato di gola ci vuole una società che è impostata sul corpo e non sull’astrazione. Abbiamo fatto una serata sul cibo: è fondamentale, questo. E così anche coloro che chiedono si avvalgono prima di tutto di questa condizione in cui è in primo piano il corpo, la salute, il rapporto fisico.
-
-<span class="tc">1:41:11</span>
 
 <a id="p240"></a>Dicevamo prima dei falsi bordoni. Nell’elenco in ordine alfabetico di Teseo Pini ci sono le ragie: importantissimi i falsi bordoni, i falsi ecclesiastici, i falsi frati, preti – veramente, se sono preti di un certo tipo sono gli «spettini»; ma oltre agli spettini ci sono i falsi bordoni, che sono eccezionali. I falsi bordoni dicono di dover sciogliere un voto o di fare delle offerte a una chiesa.
 
-<span class="tc">1:42:00</span>
-
 <a id="p241"></a>C’è un falso bordone citato, un certo Rotondo da Ascoli, che fuori dalla chiesa, dopo la messa, chiede a un gruppo di donne che si sono riunite a parlare fra loro di fare un’offerta: dopo aver fatto un lungo discorso sul perché deve offrire un calice d’argento alla Madonna, chiede alle signore di versare un obolo per fare questo calice d’argento. Però, dice Rotondo, «mi raccomando: nessuna di voi che abbia qualche peccato carnale o abbia fatto le corna al marito osi dare l’offerta, perché solo quelle che sono oneste possono fare l’offerta». E quindi l’offerta la danno tutte, e fanno a gara, anzi: chi offre di più. Questa è la ragia di Rotondo, falso bordone. Ma vedete una società in cui la religione, il rapporto con la trascendenza, e quindi l’esistenza dell’uomo, è legata anche al fisico, al corpo.
-
-<span class="tc">1:43:26</span>
 
 <a id="p242"></a>Dicevo, c’è un altro falso bordone famosissimo: fra’ Iacopone d’Altopascio, che portava anche il segno degli ospitalieri del Tau, che c’erano ancora ad Altopascio, il famoso calderone. Fra’ Iacopone d’Altopascio è uno in gamba, perché gli piace una suora – non è mai successo al mondo che a un frate, caso strano, piaccia una suora! La suora però non si vuole concedere a fra’ Iacopone d’Altopascio, perché ha paura di rimanere incinta, e insomma le scoccerebbe moltissimo abortire, è una cosa che non può sopportare. Allora fra’ Iacopone d’Altopascio che cosa fa? Si presenta e le dice che è riuscito ad avere due oggetti. Ecco, vedete l’oggetto: il valore delle cose non sta nel valore, ma è proprio l’oggetto di per sé che acquista in questa società un valore simbolico.
 
-<span class="tc">1:44:57</span>
-
 <a id="p243"></a>Il primo è un contraccettivo femminile, una pillola ante litteram. Fra’ Iacopone d’Altopascio ha questa fialetta da tenere al collo con un liquido dentro: il liquido è orina di mula. Siccome la mula è sterile, l’orina di mula... La si faceva anche in pillole: c’è anche la pillola, nel Medioevo, la contraccezione femminile, fatta con la farina di lupini e l’orina di mula. È una cosa terribile: a quella che la prende passa la fantasia di fare l’amore, poi... ma lasciamo stare. Il discorso è che la mula è sterile, no? E quindi questo si capisce benissimo. E i lupini sono maledetti dalla Vergine Maria: sono una pianta maledetta dalla Vergine Maria, perché – lo sapete? – si misero a suonare, a far rumore, mentre lei si nascondeva con il Bambino: «Nessuno si sfamerà con voi». Uno può mangiare i lupini e non si sfama: sono sterili come capacità di saziare. E allora farina di lupini.
-
-<span class="tc">1:46:31</span>
 
 <a id="p244"></a>E allora che cosa succede? Inoltre, dice fra’ Iacopone, ha trovato anche uno scritto con una preghiera miracolosa, che deve rimanere segreta, con la quale avvolge la fialetta e la mette al collo della monaca, che naturalmente rimane incinta. Naturalmente rimane incinta. La monaca legge il breve, e il breve portava scritto questo: «Se il piede entra nello stivale, questa preghiera più non vale». Cioè: va bene, è sicuramente incinta. E questo è, come vedete, fra’ Iacopone d’Altopascio.
 
-<span class="tc">1:47:17</span>
-
 <a id="p245"></a>Ce ne sono molti: ci sono per esempio gli iucchi, quelli di cui dicevamo prima, che si fanno ribattezzare; e ci sono gli spettini. In una società che si regge sulla provvidenza divina, sull’ordine divino del mondo, l’aiuto per tutto può venire soltanto dal santo – avevamo fatto anche un discorso sui santi, sui santi patroni. E quindi gli spettini che cosa fanno? \[…\] miracoloso, dove si venerano santi importanti: uno dei più importanti è Sant’Antonio Abate, per i contadini, perché protegge gli animali e protegge dal fuoco. Sant’Antonio Abate è universale.
-
-<span class="tc">1:49:00</span>
 
 <a id="p246"></a>E questi riescono a farsi dare da una donna, raggirata da loro, un pannolino, una pezza di panno di lino. Il marito della donna torna a casa, lei gli racconta di questi santi uomini che sono venuti e a cui ha dato un pannolino; il marito le dice: «Questi sono dei truffatori!», rimprovera la moglie e si dà all’inseguimento di questi, che dovrebbero essere nei dintorni. Questi sentono arrivare i cavalli di chi li insegue: che cosa fanno? Mettono dentro il pannolino una scintilla, una brace infuocata. Questo arriva, e loro dicono: «No, non l’abbiamo preso: la signora ce l’ha regalato per il tempio, per la chiesa, per Sant’Antonio Abate»...
 
-<span class="tc">1:50:00</span>
-
 <a id="p247"></a>«...ma se lei lo rivuole, noi glielo ridiamo; però non sia mai che poi Sant’Antonio se la rifaccia con lei». Glielo ridanno. Questo prende il pannolino, se ne va a casa, e nel frattempo la brace all’interno... Quando arriva, il panno è praticamente infuocato, e lui cade a terra, colpito dal miracolo: «Oh, Sant’Antonio ce l’ha con me!». Torna da questi e farà un’offerta; e questi furbi eccezionali avranno le loro offerte. Questi sono gli spettini.
-
-<span class="tc">1:50:38</span>
 
 <a id="p248"></a>Poi ci sono i cagnabaldi, un’altra ragia. I cagnabaldi prendono il nome da Ubaldo da Spoleto, il grande signore di Spoleto ingannato da costoro: «cagnabaldi» perché hanno «cambiato» una cosa con questo Ubaldo da Spoleto. Sono quelli che scambiano gioielli falsi: fanno vedere gioielli veri e in cambio si fanno consegnare merci, soprattutto spezie, perché le spezie hanno un grande valore nel Medioevo. Vanno nella bottega dello speziale e dicono: «Non abbiamo denari, ma abbiamo una collana d’oro»; lo speziale fa un prezzo molto conveniente per lui, facendola valutare e dicendo che vale molto di meno; e poi al momento opportuno sostituiscono la collana vera con una falsa. È una vecchia ragia, credo praticata ancora oggi, una delle più praticate al mondo.
 
-<span class="tc">1:51:54</span>
-
 <a id="p249"></a>E ci sono il culto delle immagini, le immagini che fanno miracoli, le icone; i venditori di indulgenze; gli allampadati. Gli allampadati sono quelli che raccolgono l’olio per le lampade votive, soprattutto per il tempio di San Biagio. San Biagio è a febbraio, mi sembra. San Biagio dà due cibi, due sostanze miracolose: l’olio e la pagnotta, il pane, il pezzettino di pane benedetto di San Biagio che si fa mangiare ai bambini perché non abbiano mal di gola – pane antibiotico – e la gola che viene unta con l’olio di San Biagio.
-
-<span class="tc">1:53:20</span>
 
 <a id="p250"></a>Per ungere bisogna raccogliere l’olio: lo fanno gli allampadati, per la lampada votiva e per l’olio di San Biagio. Naturalmente l’olio lo raccolgono in grande quantità, con il trucco di avere sempre due secchie quasi piene, ci manca poco: «Qui si viene a fare l’offerta: se lei fa l’offerta, la secchia piena sarà ancora più apprezzata, perché ci manca pochissimo»; e la secchia si mantiene sempre a quel livello. E poi pubblicamente tutti vedono la grande quantità d’olio, perché nell’orcio si mette l’olio sopra e l’acqua sotto: quindi un orcio enorme con l’olio raccolto; e naturalmente si unge solamente con questo.
 
-<span class="tc">1:54:30</span>
-
 Altre ragie: affarfanti, affarinati. Questi raccolgono la farina – vabbè, tanto poi le vedete in televisione: gli affarinati raccolgono la farina per fare le ostie, e naturalmente la farina è importantissima; poi loro la vendono, e ne raccolgono grandi quantità, perché sono ragie ben congegnate.
-
-<span class="tc">1:55:05</span>
 
 <a id="p251"></a>E poi ci sono i pellegrini, ecco, questo è importante: i pellegrini che sono veri e propri ciarlatani, come dire, i più specializzati di tutti. Una sola. Un certo Giovanni Pellegrino, ciarlatano, va in una città con il cappello e il mantello da pellegrino, dice che sta andando a Santiago di Galizia e chiede della persona più importante della città, che è il vescovo. Si fa ricevere dal vescovo e dice di aver trovato per la strada un sacchetto con 300 scudi, una grossa cifra. Dice: «Siccome io sono pellegrino, sono persona onesta, vado a Santiago di Galizia per farmi rimettere i peccati, penso che sia stato smarrito da qualche mercante, da qualcuno che viaggiava; e io non voglio portare con me denaro, perché ho fatto voto di campare soltanto accattando, a sconto dei miei peccati. Quindi lo lascio a lei, vescovo, che indaghi; anzi, domani alla messa chieda se qualcuno sa di qualcuno che l’ha perso, perché vorrei che tornasse al proprietario». Pensate: 300 scudi, una fortuna, e questo pellegrino lascia tutto e dice: «Io nulla. Se ho la carità per andare avanti, vado avanti, altrimenti no, perché il mio voto è proprio di vivere di questo».
 
-<span class="tc">1:57:10</span>
-
 <a id="p252"></a>Il vescovo naturalmente esalta questo gesto, fa la predica ecc., e la mattina, di fronte a questa cosa, anche il signore del luogo dà una grande elemosina a questo pellegrino così onesto, così sincero; e lui il giorno dopo, raccolti tutti questi soldi, riparte contento. Naturalmente il giorno dopo arriva il compare del pellegrino, che sa benissimo che cosa c’è nella borsa, perché l’hanno messa insieme: va lì, descrive il contenuto della borsa e dice: «Io sono un mercante, ho perduto questa borsa di denari»; e loro gliela restituiscono. E tutti e due, felici e contenti, vanno a bere all’osteria del paese vicino.
-
-<span class="tc">1:58:01</span>
 
 <a id="p253"></a>Questo è importante: è una ragia, credo, praticabilissima, legata a questa società ancora ristretta. Ma sono ragie, e poveri, ancora legati a una società che ha questa relazione diretta fra gli uomini. Questo nel nostro tempo non si mantiene più: le nostre relazioni non sono più legate a questo, il corpo e la relazione diretta entrano sempre meno nelle nostre relazioni. E questo credo sia il carattere saliente del nostro tempo. Guardiamo a questi anche con un po’ di nostalgia, a un mondo ancora legato a questi caratteri, a questi valori primi, dove la vita, la fame, la povertà sono qualcosa di tangibile, non soltanto certi avvenimenti legati alla finanza, in un mondo che sfugge quasi incontrollabile. Qui perlomeno c’è la provvidenza divina, alla quale in qualche modo si può accedere, che è vicina.
 
@@ -1013,19 +835,13 @@ Altre ragie: affarfanti, affarinati. Questi raccolgono la farina – vabbè, tan
 
 <div class="turno s-paolo" markdown>
 
-<span class="tc">2:26:22</span>
-
 <span class="chi">Paolo Marcucci</span> Lorenzo ora ci vuole dire qualcosa sui dolci, perché quest’anno abbiamo preso l’abitudine di abbinare a ogni serata i dolci al tema del giorno. Vi prego di fare un applauso agli amici del Caffè Centofiori che ci hanno preparato i dolci.
 
 </div>
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">2:26:43</span>
-
 <a id="p254"></a><span class="chi">Lorenzo Poggi</span> Allora, intanto abbiamo questi cantuccini, dove ci sono due elementi simbolici della povertà, perché sono dolci della Quaresima; però sono simbolici il pane e la mandorla: Cristo, che è la mandorla, e il pane, che è il corpo di Cristo. Quindi non è solo il cantuccino, ma qualcosa di più simbolico, e più buono. Poi ci sono le chiacchiere, fritte; e poi l’altro elemento, il vino, che è un vino passito, quindi della passione, della sofferenza, ma anche della resurrezione di Cristo, con il cantuccino alla mandorla: se li mettete insieme, avete insieme passione e promessa di resurrezione. Il simbolismo è così: siamo in Quaresima.
-
-<span class="tc">2:27:58</span>
 
 <a id="p255"></a>La mandorla è Cristo perché la mandorla ha l’esterno verde, amaro, immangiabile, e l’interno dolce, nutriente; e tra l’esterno verde e immangiabile, che è l’apparenza prima, e l’interno c’è il legno, il guscio: il legno della croce. Quindi Cristo: apparenza umana, la parte esterna; all’interno Dio; e tra le due nature, il sacrificio della croce. Quindi non è un cantuccino qualsiasi, insomma: siamo al limite.
 
@@ -1035,8 +851,6 @@ Altre ragie: affarfanti, affarinati. Questi raccolgono la farina – vabbè, tan
 </div>
 
 <div class="turno s-paolo" markdown>
-
-<span class="tc">2:35:45</span>
 
 <a id="p256"></a><span class="chi">Paolo Marcucci</span> E poi ci salutiamo. Nella carrellata che abbiamo fatto mancavano sostanzialmente l’Ottocento e il Novecento, per arrivare a oggi. L’Ottocento è il momento in cui nascono i primi movimenti organizzati di rivendicazione salariale, operaia: nascono per esempio le società di mutuo soccorso. Alcune sono ancora in piedi: questa di Rifredi è forse una delle più famose in zona, risale al 1883, la SMS di Rifredi.
 
@@ -1084,8 +898,6 @@ Passa una laicizzazione dell’amore verso il prossimo, come l’umanitarismo e 
 
 </div>
 
-<span class="tc">2:36:37</span>
-
 <a id="p272"></a>È anche il momento, l’Ottocento, in cui la pittura è educativa, cioè i poveri vanno educati a una vita sana. Questo, per esempio, è il Pitocchetto, Giacomo Ceruti – tra l’altro è anche il pittore della copertina del libro di cui parlava prima Lorenzo – detto il Pitocchetto perché ritraeva sempre gli umili, i poveri, i bisognosi. Il bello di questi due quadri, se vedete, è questo interno con un gruppo di donne che lavorano in casa; però al centro, in tutti e due i quadri, ci sono due libri, simbolo dell’educazione, dell’imparare a leggere e scrivere. In quello di destra c’è una bambina sul grembo della donna, in quello di sinistra invece una bambina un po’ più grande che tiene in mano il libro. Ecco, è questa la concezione della povertà: bisogna lavorare e studiare per emanciparsi.
 
 ![Immagine 44 – Poveri buoni e poveri cattivi](img/044.jpg){ loading=lazy style="width:59%" }
@@ -1109,8 +921,6 @@ Due quadri, entrambi dedicati a donne che lavorano, mostrano delle giovani impeg
 <a id="p277"></a>Accanto a questa rappresentazione sopravvivono anche interpretazioni classiche: Antonio Cifrondi, *Il ciabattino* (1720-1730 circa). Questa pittura, diversa da quella del Pitocchetto, mette in rilievo l’espressione comico-grottesca del povero lavoratore.
 
 </div>
-
-<span class="tc">2:37:54</span>
 
 <a id="p278"></a>Poi ci sarà tutto il Novecento, con le organizzazioni dei lavoratori e la nascita delle società cooperative, con tutto quello che ne consegue, anche dal punto di vista della pittura. Solo un cenno alla pittura francese: questo è Gustave Courbet, *Le vagliatrici di grano* (1854); in tutto l’Ottocento si rappresenta la vita della povertà, delle persone più umili, in tutta la loro realtà. Questo è Jean-François Millet, l’*Angelus* (1857-1859); e questo invece è Honoré Daumier, con il *Vagone di terza classe* (1864). Poi ci sarà tutta l’esplosione del XX secolo, con altri momenti in cui la povertà si identifica in maniera diversa, fino a oggi. Quello che abbiamo cercato di fare stasera è rappresentarvi un po’ tutto questo concetto nel mondo occidentale; per tirare qualche conclusione ci facciamo aiutare dal nostro maestro – lui non vuole che lo si chiami così – il nostro maestro di storia e di filosofia, Lorenzo.
 
@@ -1168,27 +978,17 @@ Nel XX secolo vanno distinte alcune fasi:
 
 <div class="turno s-lorenzo" markdown>
 
-<span class="tc">2:39:23</span>
-
 <a id="p291"></a><span class="chi">Lorenzo Poggi</span> Io sono studente. Comunque le conclusioni sono queste. Evidentemente, man mano che esaminiamo questi momenti e questi aspetti della società del passato, ci rendiamo conto delle profonde differenze rispetto alla nostra. Ci sono differenze profonde, perché sono sempre diminuiti i contatti: le relazioni tra le persone, la relazione e l’individualità sono spesso ridotte alla funzione che si esercita. Per dire chi si è, per esprimere se stessi, si dice subito, dopo il nome, la professione, che è la relazione che abbiamo all’interno del mondo del lavoro, o del mondo delle relazioni che esiste oggi nella società. Quindi prima di tutto la nostra individualità è oggi legata a questo. Qui invece è un mondo in cui l’individualità, l’essere uomini, ha ancora almeno una parte di rapporto diretto tra persone; e abbiamo visto come vi entrino il corpo, anche il cibo, la relazione diretta.
-
-<span class="tc">2:40:57</span>
 
 <a id="p292"></a>Questo oggi tende a essere sempre meno importante: le relazioni sono sempre più astratte, sempre più legate a ciò che non è direttamente esperito, ma rappresentato o visto attraverso le immagini, attraverso le biografie, le trasmissioni dei media e così via. Quindi il mutamento è profondo e oggettivo. Rimane forse in comune questo senso di dipendenza da una forza rispetto alla quale non possiamo decidere o agire, rispetto alla quale dobbiamo in qualche modo tentare di trovare dei rimedi, di barcamenarci, di inserirci nel miglior modo possibile, ma che non possiamo mutare. Elementi creati dall’uomo per controllare il mondo, la realtà, se stesso – come l’economia, l’industria, la tecnica, la scienza – a un certo punto sono diventati elementi che sembrano andare avanti secondo leggi loro, le leggi del mercato, le leggi della ricerca o le leggi della tecnica, e che sfuggono alla possibilità di essere determinati in funzione umana. Per cui le condizioni umane di esistenza e di vita sono possibili solo se si relazionano alle possibilità dell’economia, dello sviluppo, alle possibilità concesse da questi altri elementi. Questo è uno dei caratteri avvertiti, salienti, del nostro tempo, che ci rende in qualche modo simili a quei tempi in cui tutto si decideva in una prospettiva sacra, nella dipendenza dal divino, nella prospettiva della provvidenza divina che regge il mondo.
 
-<span class="tc">2:43:02</span>
-
 <a id="p293"></a>A conclusione, un’ultima ragia, perché non si può terminare senza un’ultima ragia: quella degli affrati. Gli affrati sono falsi frati, che quindi hanno – come il tema di stasera – la povertà da praticare, come si è detto prima; perché tra i voti ci sono anche la castità e l’obbedienza, ma insomma, la castità lasciamo stare, l’obbedienza è molto relativa, però la povertà è fondamentale. Allora questi hanno la povertà: vanno mendicando vestiti di bigello, con la corda e i piedi scalzi, e chiedono alle donne – perché nella società medievale le donne sono più sensibili a questa cosa – quando ce ne sono alcune riunite, in modo che la loro azione sia subito vista, testimoniata e diffusa, un po’ di pane secco per sostentarsi e una ciotola d’acqua.
-
-<span class="tc">2:44:23</span>
 
 Viene dato loro il pane secco e la ciotola d’acqua; intingono il pane nella ciotola, lo mangiano, e poi restituiscono la ciotola dell’acqua da cui hanno bevuto un sorso: e non è più acqua, ma vino. Hanno fra i denti delle cose che schiacciano mentre bevono e che colorano l’acqua della ciotola; e le tonte gridano al miracolo: «Hanno trasformato l’acqua in vino! Sono santi!». E loro allora le chiamano e dicono: «No, per favore, non dite nulla, che non si sappia! Non vogliamo che si sappia che abbiamo fatto questo miracolo». Se vuoi far sapere una cosa in giro, devi dire a una donna di non dirlo a nessuno. E infatti da quel momento tutti lo sanno, e raccolgono elemosine, offerte, cominciano a fare miracoli... e così sbarcano il lunario, secondo quella che è la loro legge: «Con arte e con inganno si campa mezzo l’anno; con inganno e con arte si campa l’altra parte». Bene, ci lasciamo qui. Grazie.
 
 </div>
 
 <div class="turno s-paolo" markdown>
-
-<span class="tc">2:45:50</span>
 
 <span class="chi">Paolo Marcucci</span> Grazie, grazie, arrivederci e buonanotte.
 

@@ -1,192 +1,86 @@
 ---
-title: Lezioni di Montelupo
+title: I pensieri di Montelupo
 hide:
   - navigation
-  - toc
 ---
 
-<div class="hero" markdown>
+# I pensieri di Montelupo { .titolo-home }
 
-# Lezioni di Montelupo
+## Il progetto
 
-<p class="hero-sub">Le trascrizioni degli incontri di Paolo Marcucci e Lorenzo Poggi a Montelupo Fiorentino: filosofia, economia, arte e storia raccontate a due voci.</p>
+Nel 2009 abbiamo pensato a quanto fosse importante creare uno spazio culturale aperto all’indagine e alla divulgazione di temi legati al pensiero dell’uomo e connessi a tutti gli ambiti del sapere: arte, filosofia, economia, storia, in un discorso organico che trovasse collegamenti nascosti dall’abituale rappresentazione.
 
-<div class="numeri">
-<div><strong>22</strong><span>incontri</span></div>
-<div><strong>2012–2026</strong><span>anni</span></div>
-<div><strong>920</strong><span>immagini</span></div>
-<div><strong>1201</strong><span>autori citati</span></div>
-</div>
+È nato così *Pensieri a tavola*, perché proprio durante la condivisione del cibo si è più vicini gli uni agli altri e diventa più naturale conoscersi, scambiare idee e opinioni e lasciar emergere le domande che rendono più interessante il nostro vivere. L’iniziativa di *Pensieri a Tavola* si è conclusa a gennaio del 2020 con la pandemia, ma non è morta la volontà di proseguire questo cammino, così, due anni dopo, nel dicembre del 2021, abbiamo ricominciato con le serate de *La Torre dei saperi*, che tuttora proseguono. È stato un percorso lungo e affascinante (a oggi oltre cento serate), di cui conserviamo molte registrazioni audio e materiali; proprio per questo è nato in noi il desiderio di rendere il contenuto di queste serate disponibile per i molti amici che sono venuti a sentire le parole e le immagini che l’hanno caratterizzato.
 
-[Sfoglia gli incontri](incontri/index.md){ .md-button .md-button--primary }
-[Cerca negli indici](indici/index.md){ .md-button }
+È con questo intento che abbiamo iniziato a lavorare a questo sito, strutturato per permettere a ciascuno di immergersi nel percorso che abbiamo costruito insieme, seguendo ciascuno degli interventi nell’ordine o muovendosi da un argomento all’altro grazie agli indici che seguono ciascuna lezione. Ogni intervento infatti è arricchito, oltre che dalle immagini e dal contenuto delle slide che hanno accompagnato le lezioni, da un indice dei contenuti che permette di approfondire i singoli temi affrontati.
 
-</div>
+Anche questo sarà un lavoro che richiederà del tempo per essere completato, ma iniziare è già vedere il percorso: *Un viaggio di mille miglia inizia con un singolo passo* (Lao Tzu).
 
-## Come leggere le trascrizioni
+## I relatori
 
-Ogni intervento ha uno sfondo del colore di chi parla, lo stesso in tutti gli incontri: <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span> <span class="leg s-pubblico">Pubblico</span>. Gli ospiti hanno ciascuno un proprio colore (vedi [Relatori e ospiti](relatori.md)). I numeri come <span class="tc">0:12:54</span> indicano il minuto della registrazione; i riquadri riportano il testo delle slide proiettate.
+<div class="relatori" markdown>
 
-## Gli incontri
+<div class="relatore s-lorenzo" markdown>
 
-### 2012
+### Lorenzo Poggi
 
-<div class="grid cards" markdown>
+Lastrigiano, è stato docente di storia e filosofia presso il liceo scientifico “Il Pontormo” di Empoli, affiancando all'attività didattica un significativo impegno nella divulgazione culturale. I suoi interessi spaziano dalla storia del pensiero filosofico all'estetica, con particolare attenzione ai rapporti tra arte e conoscenza, bellezza e verità, immaginazione e intelletto.
 
--   **[Il genio](incontri/2012-04-26-il-genio/index.md)**<br><span class="card-sub">La genialità nel tempo dell’informazione globale</span>
+Ha tenuto conferenze e partecipato a iniziative promosse da amministrazioni comunali, biblioteche e associazioni culturali del territorio fiorentino ed empolese, affrontando tanto i classici della filosofia occidentale, come Cartesio, quanto le avanguardie artistiche del Novecento. Particolarmente interessante è il suo impegno nell'integrazione tra formazione scolastica ed esperienza artistica.
 
-    ---
+Nel 2007 ha dedicato due incontri al dadaismo, all'astrattismo e alla riflessione filosofica sull'arte presso la Fornace Pasquinucci di Capraia Fiorentina.
 
-    <span class="card-meta">26 aprile 2012</span>
+Nel 2012 ha curato, insieme a Daniela Petri, un progetto sul libro d'artista, realizzato dagli studenti del Pontormo ed esposto presso l'Università di Firenze.
 
--   **[La follia](incontri/2012-05-31-la-follia/index.md)**<br><span class="card-sub">Variazione della dimensione della salute, o nuova dimensione della vita</span>
+Nel 2014 ha presentato il catalogo scientifico della mostra *Pontormo e il suo seguito nelle terre d’Empoli*.
 
-    ---
-
-    <span class="card-meta">31 maggio 2012</span>
-
--   **[Il cibo](incontri/2012-11-15-il-cibo/index.md)**<br><span class="card-sub">Scambio, relazione, contatto, contagio</span>
-
-    ---
-
-    <span class="card-meta">15 novembre 2012</span>
-
--   **[La profezia della fine](incontri/2012-12-13-la-profezia-della-fine/index.md)**<br><span class="card-sub">Il mondo viene dal nulla e al nulla ritorna quando esaurisce il progetto divino</span>
-
-    ---
-
-    <span class="card-meta">13 dicembre 2012</span>
+È un intellettuale dalla formazione umanistica e dagli interessi interdisciplinari, impegnato a promuovere il dialogo tra filosofia, espressione artistica e formazione delle giovani generazioni, mantenendo uno stretto rapporto con le istituzioni culturali del territorio.
 
 </div>
 
-### 2013
+<div class="relatore s-paolo" markdown>
 
-<div class="grid cards" markdown>
+### Paolo Marcucci
 
--   **[L’Occidente](incontri/2013-01-31-l-occidente/index.md)**<br><span class="card-sub">Identità dell’Occidente. L’ombra, il tramonto sono nel nome,  sono anche il carattere della nostra cultura</span>
+Vice presidente e volontario della Pubblica Assistenza di Montelupo Fiorentino.
 
-    ---
+Ha svolto tutta la sua esperienza lavorativa nel mondo bancario. È stato relatore a convegni e incontri a carattere economico; ha svolto attività di docenza a master universitari sul risk management.
 
-    <span class="card-meta">31 gennaio 2013</span>
+Per dieci anni è stato consigliere comunale e poi assessore alla cultura e all’industria del Comune di Montelupo Fiorentino.
 
--   **[Debito e colpa](incontri/2013-02-28-debito-e-colpa/index.md)**<br><span class="card-sub">Quando tutto è monetizzabile, il debito è peccato  e il paradiso pareggio di bilancio nel libro contabile di Dio</span>
-
-    ---
-
-    <span class="card-meta">28 febbraio 2013</span>
-
--   **[Emozioni e passioni](incontri/2013-03-28-emozioni-e-passioni/index.md)**<br><span class="card-sub">Quando la comunicazione prevale sull’espressione</span>
-
-    ---
-
-    <span class="card-meta">28 marzo 2013</span>
-
--   **[Il gioco degli scacchi](incontri/2013-04-23-il-gioco-degli-scacchi/index.md)**
-
-    ---
-
-    <span class="card-meta">23 aprile 2013</span><br><span class="card-meta">con Daniele</span>
-
--   **[Santi in paradiso](incontri/2013-05-30-santi-in-paradiso/index.md)**<br><span class="card-sub">Virtù dei protettori, caratteri e vizi dei protetti</span>
-
-    ---
-
-    <span class="card-meta">30 maggio 2013</span>
+Da sempre interessato alla storia e all’economia locale, ha pubblicato: *Turbone 1944: una piccola storia*; *Turbone: storia di un paese dalla viabilità medievale a territorio culturale* (con Cesare Baccetti, Fausto Berti e Cristiano Mazzanti); *Il volto di pietra. Storia di un paese toscano, dal Medioevo ad oggi* (Gello di Bibbiena, Ar); *Storia della Banca Cooperativa di Capraia Montelupo e Vitolini*.
 
 </div>
 
-### 2014
-
-<div class="grid cards" markdown>
-
--   **[Poveri buoni e poveri cattivi](incontri/2014-01-30-poveri-buoni-e-poveri-cattivi/index.md)**
-
-    ---
-
-    <span class="card-meta">30 gennaio 2014</span>
-
--   **[Cooperazione e denaro](incontri/2014-02-27-cooperazione-e-denaro/index.md)**
-
-    ---
-
-    <span class="card-meta">27 febbraio 2014</span><br><span class="card-meta">con Francesco Bosio</span>
-
--   **[Il potere e l’impero digitale](incontri/2014-03-27-il-potere-e-l-impero-digitale/index.md)**
-
-    ---
-
-    <span class="card-meta">27 marzo 2014</span>
-
--   **[L’istruzione, il lavoro, la scuola](incontri/2014-04-17-l-istruzione-il-lavoro-la-scuola/index.md)**
-
-    ---
-
-    <span class="card-meta">17 aprile 2014</span>
-
--   **[Il pensiero](incontri/2014-05-29-il-pensiero/index.md)**
-
-    ---
-
-    <span class="card-meta">29 maggio 2014</span>
-
--   **[Le immagini del potere, il potere delle immagini](incontri/2014-12-18-le-immagini-del-potere-il-potere-delle-immagini/index.md)**
-
-    ---
-
-    <span class="card-meta">18 dicembre 2014</span>
-
 </div>
 
-### 2015
+<p class="intervengono"><strong>Intervengono:</strong> Ugo Biggeri, Francesco Bosio, Silva Cioni, Daniele Corsini, Simone Londi, Mario Mancini, Federica Paoletti.</p>
 
-<div class="grid cards" markdown>
+## Gli interventi
 
--   **[Buoni e cattivi](incontri/2015-01-29-buoni-e-cattivi/index.md)**<br><span class="card-sub">Quando i capitali non sono più vizi e i vizi non sono più quelli di una volta</span>
+<div class="interventi" markdown>
 
-    ---
-
-    <span class="card-meta">29 gennaio 2015</span><br><span class="card-meta">con Daniele Corsini</span>
-
--   **[Il diavolo](incontri/2015-02-26-il-diavolo/index.md)**<br><span class="card-sub">L’immagine del male</span>
-
-    ---
-
-    <span class="card-meta">26 febbraio 2015</span>
-
--   **[Visita al Museo Novecento di Firenze](incontri/2015-03-14-visita-al-museo-novecento-di-firenze/index.md)**
-
-    ---
-
-    <span class="card-meta">14 marzo 2015</span>
-
--   **[C’è ancora posto per l’utopia e per la rivoluzione?](incontri/2015-03-26-c-e-ancora-posto-per-l-utopia-e-per-la-rivoluzione/index.md)**
-
-    ---
-
-    <span class="card-meta">26 marzo 2015</span>
-
--   **[Che cos’è la pop art?](incontri/2015-04-23-che-cos-e-la-pop-art/index.md)**
-
-    ---
-
-    <span class="card-meta">23 aprile 2015</span>
-
--   **[Tra arte e filosofia](incontri/2015-05-28-tra-arte-e-filosofia/index.md)**<br><span class="card-sub">Le avventure della verità</span>
-
-    ---
-
-    <span class="card-meta">28 maggio 2015</span>
-
-</div>
-
-### 2026
-
-<div class="grid cards" markdown>
-
--   **[Capitalismo e territori](incontri/2026-05-12-capitalismo-e-territori/index.md)**<br><span class="card-sub">L’economia e il sociale, dai territori al mondo</span>
-
-    ---
-
-    <span class="card-meta">12 maggio 2026</span><br><span class="card-meta">con Ugo Biggeri, Federica Paoletti, Simone Londi, Mario Mancini, Silva Cioni, Rossana</span>
+1. [Il genio](incontri/2012-04-26-il-genio/index.md)
+1. [La follia](incontri/2012-05-31-la-follia/index.md)
+1. [Il cibo](incontri/2012-11-15-il-cibo/index.md)
+1. [La profezia della fine](incontri/2012-12-13-la-profezia-della-fine/index.md)
+1. [L’Occidente](incontri/2013-01-31-l-occidente/index.md)
+1. [Debito e colpa](incontri/2013-02-28-debito-e-colpa/index.md)
+1. [Emozioni e passioni](incontri/2013-03-28-emozioni-e-passioni/index.md)
+1. [Il gioco degli scacchi](incontri/2013-04-23-il-gioco-degli-scacchi/index.md)
+1. [Santi in paradiso](incontri/2013-05-30-santi-in-paradiso/index.md)
+1. [Poveri buoni e poveri cattivi](incontri/2014-01-30-poveri-buoni-e-poveri-cattivi/index.md)
+1. [Cooperazione e denaro](incontri/2014-02-27-cooperazione-e-denaro/index.md)
+1. [Il potere e l’impero digitale](incontri/2014-03-27-il-potere-e-l-impero-digitale/index.md)
+1. [L’istruzione, il lavoro, la scuola](incontri/2014-04-17-l-istruzione-il-lavoro-la-scuola/index.md)
+1. [Il pensiero](incontri/2014-05-29-il-pensiero/index.md)
+1. [Le immagini del potere, il potere delle immagini](incontri/2014-12-18-le-immagini-del-potere-il-potere-delle-immagini/index.md)
+1. [Buoni e cattivi](incontri/2015-01-29-buoni-e-cattivi/index.md)
+1. [Il diavolo](incontri/2015-02-26-il-diavolo/index.md)
+1. [Visita al Museo Novecento di Firenze](incontri/2015-03-14-visita-al-museo-novecento-di-firenze/index.md)
+1. [C’è ancora posto per l’utopia e per la rivoluzione?](incontri/2015-03-26-c-e-ancora-posto-per-l-utopia-e-per-la-rivoluzione/index.md)
+1. [Che cos’è la pop art?](incontri/2015-04-23-che-cos-e-la-pop-art/index.md)
+1. [Tra arte e filosofia](incontri/2015-05-28-tra-arte-e-filosofia/index.md)
+1. [Capitalismo e territori](incontri/2026-05-12-capitalismo-e-territori/index.md)
 
 </div>

@@ -64,3 +64,14 @@
 .md-typeset small.anno { color: var(--md-default-fg-color--light); }
 .md-typeset .colonne ul { columns: 2; column-gap: 2rem; }
 @media (max-width: 600px) { .md-typeset .colonne ul { columns: 1; } .md-typeset .turno { padding: .1rem .7rem; } }
+
+/* Homepage */
+.md-typeset .titolo-home { font-weight: 700; color: var(--md-default-fg-color); margin-bottom: 1.2rem; }
+.md-typeset .relatori { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin: 1rem 0; }
+.md-typeset .relatore { background: var(--bg); border-top: 4px solid var(--ac); border-radius: 0 0 6px 6px; padding: .2rem 1.2rem .6rem; }
+.md-typeset .relatore h3 { margin-top: .8rem; color: var(--ac); }
+[data-md-color-scheme="slate"] .md-typeset .relatore h3 { filter: brightness(1.35); }
+.md-typeset .intervengono { margin: 1.2rem 0 2rem; }
+.md-typeset .interventi ol { columns: 2; column-gap: 2.5rem; }
+.md-typeset .interventi li { break-inside: avoid; margin-bottom: .4em; }
+@media (max-width: 760px) { .md-typeset .relatori { grid-template-columns: 1fr; } .md-typeset .interventi ol { columns: 1; } }

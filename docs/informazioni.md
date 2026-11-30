@@ -1,11 +1,5 @@
 # Informazioni
 
-## Il progetto
-
-Questo sito raccoglie le trascrizioni di 22 incontri pubblici tenuti tra il 26 aprile 2012 e il 12 maggio 2026, per la maggior parte a Montelupo Fiorentino (MMAB, Montelupo Fiorentino; MMAB, Museo della Ceramica, Montelupo Fiorentino; Montelupo Fiorentino; Museo Archeologico, Montelupo Fiorentino; Museo Novecento, Firenze; Museo della Ceramica, Montelupo; Museo della Ceramica, Montelupo Fiorentino).
-
-Ogni trascrizione riporta il parlato degli interventi, il testo delle slide proiettate e le immagini mostrate durante la serata.
-
 ## Criteri di trascrizione
 
 - **Interlocutori.** Ogni intervento si apre con il nome di chi parla ed è evidenziato con il suo colore. Il colore resta lo stesso in tutti gli incontri. Gli interventi del pubblico sono anonimi e hanno tutti lo stesso colore grigio.

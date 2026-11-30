@@ -4,7 +4,7 @@ Le persone che intervengono negli incontri, con il colore che le identifica nell
 
 ## <span class="leg s-paolo">Paolo Marcucci</span> { #paolo }
 
-Relatore e ideatore degli incontri. Interviene in 21 incontri.
+Interviene in 21 incontri.
 
 <div class="colonne" markdown>
 
@@ -34,7 +34,7 @@ Relatore e ideatore degli incontri. Interviene in 21 incontri.
 
 ## <span class="leg s-lorenzo">Lorenzo Poggi</span> { #lorenzo }
 
-Relatore degli incontri; guida la visita al Museo Novecento. Interviene in 21 incontri.
+Interviene in 21 incontri.
 
 <div class="colonne" markdown>
 

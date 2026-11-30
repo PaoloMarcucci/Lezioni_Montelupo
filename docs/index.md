@@ -1,5 +1,4 @@
 ---
-title: I pensieri di Montelupo
 hide:
   - navigation
 ---

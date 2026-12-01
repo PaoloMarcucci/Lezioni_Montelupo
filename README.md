@@ -2,7 +2,7 @@
 
 Trascrizioni dei 22 incontri di **Paolo Marcucci** e **Lorenzo Poggi** a Montelupo Fiorentino (2012–2026), con le slide e le immagini proiettate e gli indici di concetti, autori e luoghi.
 
-**Sito:** https://paolomarcucci.github.io/pensieri_di_Montelupo/
+**Sito:** https://paolomarcucci.github.io/Pensieri_di_Montelupo/
 
 ## Incontri
 

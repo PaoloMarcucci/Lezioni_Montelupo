@@ -15,6 +15,8 @@ description: "Variazione della dimensione della salute, o nuova dimensione della
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2012-05-31-la-follia.md)
+
 </div>
 
 <div class="turno s-paolo" markdown>

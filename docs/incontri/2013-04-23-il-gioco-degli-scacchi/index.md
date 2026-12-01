@@ -13,6 +13,8 @@ description: "Il gioco degli scacchi"
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span> <span class="leg s-daniele-artigiano">Daniele</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2013-04-23-il-gioco-degli-scacchi.md)
+
 </div>
 
 <div class="turno s-paolo" markdown>

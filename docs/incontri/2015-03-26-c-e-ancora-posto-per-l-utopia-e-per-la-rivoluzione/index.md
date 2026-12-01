@@ -13,6 +13,8 @@ description: "C’è ancora posto per l’utopia e per la rivoluzione?"
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2015-03-26-c-e-ancora-posto-per-l-utopia-e-per-la-rivoluzione.md)
+
 </div>
 
 ![Immagine 1 – C’è ancora posto per l’utopia e per la rivoluzione?](img/001.jpg){ loading=lazy style="width:48%" }

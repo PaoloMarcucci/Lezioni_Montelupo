@@ -75,3 +75,13 @@
 .md-typeset .interventi ol { columns: 2; column-gap: 2.5rem; }
 .md-typeset .interventi li { break-inside: avoid; margin-bottom: .4em; }
 @media (max-width: 760px) { .md-typeset .relatori { grid-template-columns: 1fr; } .md-typeset .interventi ol { columns: 1; } }
+
+/* Indici dei singoli interventi */
+.md-typeset .voci-intervento ul { columns: 2; column-gap: 2rem; list-style: none; margin-left: 0; padding-left: 0; }
+.md-typeset .voci-intervento li { break-inside: avoid; margin: 0 0 .3em; }
+.md-typeset .voci-intervento .occ a { margin-left: .25em; }
+.md-typeset .voci-intervento details.altre { display: inline !important; margin: 0 !important; border: 0 !important; box-shadow: none !important; background: none !important; padding: 0 !important; font-size: inherit !important; overflow: visible !important; }
+.md-typeset .voci-intervento details.altre > summary { display: inline !important; cursor: pointer; color: var(--md-typeset-a-color) !important; background: none !important; padding: 0 .25em !important; margin: 0 !important; min-height: 0 !important; border: 0 !important; font-weight: 700; list-style: none; }
+[dir] .md-typeset .voci-intervento details.altre > summary::before, [dir] .md-typeset .voci-intervento details.altre > summary::after { display: none !important; content: none !important; }
+.md-typeset .voci-intervento details.altre > summary::-webkit-details-marker { display: none; }
+@media (max-width: 560px) { .md-typeset .voci-intervento ul { columns: 1; } }

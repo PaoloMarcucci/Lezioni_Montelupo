@@ -13,6 +13,8 @@ description: "Le immagini del potere, il potere delle immagini"
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2014-12-18-le-immagini-del-potere-il-potere-delle-immagini.md)
+
 </div>
 
 ![Immagine 1 – Le immagini del potere, il potere delle immagini](img/001.jpg){ loading=lazy style="width:46%" }

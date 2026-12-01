@@ -13,6 +13,8 @@ description: "Poveri buoni e poveri cattivi"
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2014-01-30-poveri-buoni-e-poveri-cattivi.md)
+
 </div>
 
 <div class="turno s-paolo" markdown>

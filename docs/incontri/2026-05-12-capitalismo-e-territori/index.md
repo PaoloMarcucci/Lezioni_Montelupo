@@ -14,6 +14,8 @@ description: "L’economia e il sociale, dai territori al mondo"
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-pubblico">Pubblico</span> <span class="leg s-ugo-biggeri">Ugo Biggeri</span> <span class="leg s-federica-paoletti">Federica Paoletti</span> <span class="leg s-simone-londi">Simone Londi</span> <span class="leg s-mario-mancini">Mario Mancini</span> <span class="leg s-silva-cioni">Silva Cioni</span> <span class="leg s-rossana">Rossana</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2026-05-12-capitalismo-e-territori.md)
+
 </div>
 
 <div class="turno s-paolo" markdown>

@@ -15,6 +15,8 @@ description: "L’immagine del male"
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span> <span class="leg s-pubblico">Pubblico</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2015-02-26-il-diavolo.md)
+
 </div>
 
 <div class="turno s-paolo" markdown>

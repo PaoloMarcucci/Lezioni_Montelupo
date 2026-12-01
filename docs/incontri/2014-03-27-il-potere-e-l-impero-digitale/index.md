@@ -13,6 +13,8 @@ description: "Il potere e l’impero digitale"
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2014-03-27-il-potere-e-l-impero-digitale.md)
+
 </div>
 
 <div class="turno s-paolo" markdown>

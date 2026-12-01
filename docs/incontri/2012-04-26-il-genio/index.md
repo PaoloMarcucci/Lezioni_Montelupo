@@ -15,6 +15,8 @@ description: "La genialità nel tempo dell’informazione globale"
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2012-04-26-il-genio.md)
+
 </div>
 
 <div class="turno s-paolo" markdown>

@@ -15,6 +15,8 @@ description: "Il mondo viene dal nulla e al nulla ritorna quando esaurisce il pr
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span> <span class="leg s-pubblico">Pubblico</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2012-12-13-la-profezia-della-fine.md)
+
 </div>
 
 <div class="turno s-paolo" markdown>

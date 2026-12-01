@@ -13,6 +13,8 @@ description: "L’istruzione, il lavoro, la scuola"
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2014-04-17-l-istruzione-il-lavoro-la-scuola.md)
+
 </div>
 
 ![Immagine 1 – L’istruzione, il lavoro, la scuola](img/001.jpg){ loading=lazy style="width:59%" }

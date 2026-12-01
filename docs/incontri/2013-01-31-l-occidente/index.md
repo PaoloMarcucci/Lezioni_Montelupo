@@ -15,6 +15,8 @@ description: "Identità dell’Occidente. L’ombra, il tramonto sono nel nome, 
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span> <span class="leg s-pubblico">Pubblico</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2013-01-31-l-occidente.md)
+
 </div>
 
 <div class="turno s-paolo" markdown>

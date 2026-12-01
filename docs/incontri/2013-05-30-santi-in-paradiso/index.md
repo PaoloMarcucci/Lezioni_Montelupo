@@ -15,6 +15,8 @@ description: "Virtù dei protettori, caratteri e vizi dei protetti"
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2013-05-30-santi-in-paradiso.md)
+
 </div>
 
 <div class="turno s-paolo" markdown>

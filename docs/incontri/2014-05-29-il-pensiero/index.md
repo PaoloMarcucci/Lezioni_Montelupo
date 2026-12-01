@@ -13,6 +13,8 @@ description: "Il pensiero"
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2014-05-29-il-pensiero.md)
+
 </div>
 
 ![Immagine 1 – Il pensiero](img/001.jpg){ loading=lazy style="width:59%" }

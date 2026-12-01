@@ -16,6 +16,8 @@ description: "Quando i capitali non sono più vizi e i vizi non sono più quelli
 
 **Interventi:** <span class="leg s-paolo">Paolo Marcucci</span> <span class="leg s-lorenzo">Lorenzo Poggi</span> <span class="leg s-daniele-corsini">Daniele Corsini</span>
 
+**Indice dell’intervento:** [concetti chiave, autori e luoghi](../../indici/interventi/2015-01-29-buoni-e-cattivi.md)
+
 </div>
 
 ![Immagine 1 – Buoni e cattivi](img/001.jpg){ loading=lazy style="width:49%" }

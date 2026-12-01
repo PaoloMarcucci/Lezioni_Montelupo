@@ -1,8 +1,8 @@
 site_name: I pensieri di Montelupo
 site_description: Trascrizioni degli incontri di Paolo Marcucci e Lorenzo Poggi a Montelupo Fiorentino
-site_url: https://paolomarcucci.github.io/Lezioni_Montelupo/
-repo_url: https://github.com/PaoloMarcucci/Lezioni_Montelupo
-repo_name: PaoloMarcucci/Lezioni_Montelupo
+site_url: https://paolomarcucci.github.io/pensieri_di_Montelupo/
+repo_url: https://github.com/PaoloMarcucci/pensieri_di_Montelupo
+repo_name: PaoloMarcucci/pensieri_di_Montelupo
 copyright: Trascrizioni degli incontri di Montelupo Fiorentino · le immagini appartengono ai rispettivi autori
 
 theme:

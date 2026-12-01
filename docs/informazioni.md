@@ -12,8 +12,8 @@
 
 I testi sono trascrizioni degli interventi dei relatori e degli ospiti, che ne mantengono i diritti. Le immagini appartengono ai rispettivi autori e titolari e sono riprodotte a solo scopo documentario e didattico, come furono proiettate durante gli incontri.
 
-Se sei titolare dei diritti di un contenuto e desideri che venga rimosso o corretto, puoi [aprire una segnalazione]( https://github.com/PaoloMarcucci/Lezioni_Montelupo/issues) e provvederemo al più presto.
+Se sei titolare dei diritti di un contenuto e desideri che venga rimosso o corretto, puoi [aprire una segnalazione]( https://github.com/PaoloMarcucci/pensieri_di_Montelupo/issues) e provvederemo al più presto.
 
 ## Segnalare un errore
 
-Hai trovato un errore di trascrizione? [Apri una segnalazione](https://github.com/PaoloMarcucci/Lezioni_Montelupo/issues) indicando l'incontro e il minutaggio.
+Hai trovato un errore di trascrizione? [Apri una segnalazione](https://github.com/PaoloMarcucci/pensieri_di_Montelupo/issues) indicando l'incontro e il minutaggio.

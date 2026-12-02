@@ -85,3 +85,8 @@
 [dir] .md-typeset .voci-intervento details.altre > summary::before, [dir] .md-typeset .voci-intervento details.altre > summary::after { display: none !important; content: none !important; }
 .md-typeset .voci-intervento details.altre > summary::-webkit-details-marker { display: none; }
 @media (max-width: 560px) { .md-typeset .voci-intervento ul { columns: 1; } }
+
+/* Tutte le lezioni (elenco non cliccabile) */
+.md-typeset .tutte-lezioni ul { columns: 2; column-gap: 2.5rem; }
+.md-typeset .tutte-lezioni li { break-inside: avoid; margin-bottom: .4em; }
+@media (max-width: 760px) { .md-typeset .tutte-lezioni ul { columns: 1; } }

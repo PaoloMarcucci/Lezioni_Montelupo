@@ -88,109 +88,109 @@ Da sempre interessato alla storia e all’economia locale, ha pubblicato: *Turbo
 
 <div class="tutte-lezioni" markdown>
 
-- I BENI DEL MONDO, IN NOME DI DIO E DEL GUADAGNO
-- LO STATO DEGLI ANTICHI E LO STATO DEI MODERNI: NASCITA DELLA BIOPOLITICA
-- DAL CATENACCIO ALL’ALBERO DI NATALE, DALLA MARCATURA A UOMO AL 4-3-1-2
-- SCIENZA E FEDE
-- ARTE E BELLEZZA, CONSIDERAZIONI E DISCORSI INTORNO AL CONCETTO DI BELLO
-- LA MUSICA: MERAVIGLIA, INGANNO, CONSOLAZIONE
-- VALORI E DISVALORI DEL RISORGIMENTO
-- POLITICA E ETICA, DAL LOGOS DIVINO ALLA RAGIONE DI STATO
-- IL DENARO NON HA ODORE. KEYNES, LA RICCHEZZA E I PIRATI
-- SIMBOLI E SEGNI. VIAGGIO ALL'ORIZZONTE DELLA COSCIENZA RAZIONALE
-- DONNE E UOMINI: IL PENSIERO DELLA DIFFERENZA
-- LO STATO NAZIONALE AL TEMPO DELLA GLOBALIZZAZIONE
-- LO SPAZIO E IL SUO DOPPIO. RIFLESSIONI IN MARGINE ALLA RAPPRESENTAZIONE DEL REALE DAL QUATTROCENTO A LUCIO FONTANA
-- L’ETICA DEL MERCANTE E LA CULTURA DEL RINASCIMENTO
-- IL BELLO DELL’ISLAM. IMMAGINARE L’ESSENZA AVVICINA AD ALLAH
-- DOVE VA LA STORIA. ASSEGNARE UNA DESTINAZIONE AL TEMPO NELL’EPOCA DELLA MOLTEPLICITA’ CULTURALE
-- L’ARTE CONCETTUALE. LA DISTRUZIONE DELL’OGGETTO
-- LA GENIALITA’ NEL TEMPO DELL’INFORMAZIONE GLOBALE
-- LA FOLLIA VARIAZIONE DELLA DIMENSIONE DELLA SALUTE, O NUOVA DIMENSIONE DELLA VITA
-- IL CIBO: SCAMBIO, RELAZIONE, CONTATTO, CONTAGIO
-- La profezia della fine. Il mondo viene dal nulla e al nulla ritorna quando esaurisce il progetto divino
-- Identità dell’Occidente. L’ombra, il tramonto sono nel nome, sono anche il carattere della nostra cultura
-- DEBITO E COLPA. Quando tutto è monetizzabile, il debito è peccato e il paradiso pareggio di bilancio nel libro contabile di Dio
-- Emozioni e passioni. Quando la comunicazione prevale sull’espressione
-- Il gioco degli scacchi. La trama della scacchiera come lo spazio dell’esistenza
-- SANTI IN PARADISO. VIRTÙ DEI PROTETTORI, CARATTERI E VIZI DEI PROTETTI
-- ARTE CIVICA. LE IMMAGINI DEL POTERE E IL POTERE DELLE IMMAGINI, NEL TEMPO DEL TRIONFO DELLA VISIONE
-- POVERI BUONI E POVERI CATTIVI
-- COOPERAZIONE E DENARO
-- IL POTERE E L’IMPERO DIGITALE. IL POTERE E LA DIMENSIONE PUBBLICA NELL’EPOCA DELLE RETI
-- L’ISTRUZIONE, IL LAVORO, LA SCUOLA
-- IL PENSIERO
-- Il viaggio. Lontano da dove Diverso da chi
-- LE IMMAGINI DEL POTERE, IL POTERE DELLE IMMAGINI
-- BUONI E CATTIVI. QUANDO I CAPITALI NON SONO PIU’ VIZI E I VIZI NON SONO PIU’ QUELLI DI UNA VOLTA
-- IL DIAVOLO, L’IMMAGINE DEL MALE
-- C’È ANCORA POSTO PER L’UTOPIA E PER LA RIVOLUZIONE?
-- CHE COS’E’ LA POP ART?
-- TRA ARTE E FILOSOFIA, LE AVVENTURE DELLA VERITA’
-- FEDELTA’ E TRADIMENTO NELLA VITA AMOROSA
-- LA VITA IN VETRINA: MODA, PUBBLICITA’, SPETTACOLO
-- FILOSOFIA DELL’IGNORANZA. QUANDO CONOSCIAMO SENTIAMO CHE C’E’ ALTRO DA CONOSCERE, MA COME SAPPIAMO CHE C’E’ ALTRO SE NON LO CONOSCIAMO?
-- PAURE E MANIE DEGLI ITALIANI
-- «L’OSPITE INQUIETANTE». IDENTIFICARE SE STESSI AL TEMPO DELLA SCOMPARSA DEI VALORI
-- LA PERCEZIONE DEL COLORE FRA STORIA SIMBOLICA E INNOVAZIONI TECNICHE
-- DALL’ORIGINALE ALL’ORINALE BREVE VIAGGIO NELL’ARTE A CAVALLO DI DUE SECOLI
-- L'AMORE: VIVERE VITE DIVERSE CON LO STESSO PARTNER O VIVERE LA STESSA VITA CON PARTNER DIVERSI?
-- IDOLATRIA DI OGGI: DAL VOLTO DI DIO AI SELFIE
-- Seduzione e dissolutezza del potere. Adulatori e cortigiane
-- ALLA FINE DIVENTERAI QUELLO CHE TUTTI PENSANO TU SIA
-- IL Capro espiatorio: IN AMORE, FINANZA, POLITICA
-- è lecito sperare? IL BISOGNO DI SPERANZA FRA RAGIONE E FANATISMO
-- La follia è dentro di noi, ad essa attingiamo nella creatività e nell' amorE
-- Il sapere del sapore. Possibile filosofia del gusto
-- ESSERE AL MONDO. SENSIBILITA’ LAICA E SENSIBILITA’ RELIGIOSA
-- IL SAGGIO E’ TORMENTATO DAL SOSPETTO DI ESSERE IMBECILLE. L’IMBECILLE E’ FIERO DI SE?
-- IL MASCHIO SELVATICO. FEMMINILIZZAZIONE DEL MASCHIO IN OCCIDENTE
-- LODE DEL NULLA E DEL SILENZIO
-- AMORE E TRADIMENTO, APPRODI E NAUFRAGI NELLA RELAZIONE D'AMORE
-- SCIENZA E FEDE: LA COSTOLA DI ADAMO
-- Emozioni e passioni. Quando la comunicazione prevale sull’espressione
-- L’ETICA DEL MERCANTE E LA CULTURA DEL RINASCIMENTO
-- IL GIOCO DEGLI SCACCHI. LA TRAMA DELLA SCACCHIERA COME LO SPAZIO DELL'ESISTENZA
-- IL PENSIERO: A COSA SERVE LA FILOSOFIA?
-- SENZA PASSATO NON C'E' FUTURO. LA FINE DELLA STORIA
-- LABIRINTO: IL VIAGGIO DELLA VITA
-- LIBERTA’. TRA CAPITALISMO E DEMOCRAZIA (rimandata per Covid)
+- I beni del mondo, in nome di Dio e del guadagno
+- Lo Stato degli antichi e lo Stato dei moderni: nascita della biopolitica
+- Dal catenaccio all’albero di Natale, dalla marcatura a uomo al 4-3-1-2
+- Scienza e fede
+- Arte e bellezza, considerazioni e discorsi intorno al concetto di bello
+- La musica: meraviglia, inganno, consolazione
+- Valori e disvalori del Risorgimento
+- Politica ed etica, dal logos divino alla ragione di Stato
+- Il denaro non ha odore – Keynes, la ricchezza e i pirati
+- Simboli e segni – Viaggio all’orizzonte della coscienza razionale
+- Donne e uomini: il pensiero della differenza
+- Lo Stato nazionale al tempo della globalizzazione
+- Lo spazio e il suo doppio – Riflessioni in margine alla rappresentazione del reale dal Quattrocento a Lucio Fontana
+- L’etica del mercante e la cultura del Rinascimento
+- Il bello dell’Islam – Immaginare l’essenza avvicina ad Allah
+- Dove va la storia – Assegnare una destinazione al tempo nell’epoca della molteplicità culturale
+- L’arte concettuale – La distruzione dell’oggetto
+- La genialità nel tempo dell’informazione globale
+- La follia – Variazione della dimensione della salute, o nuova dimensione della vita
+- Il cibo: scambio, relazione, contatto, contagio
+- La profezia della fine – Il mondo viene dal nulla e al nulla ritorna quando esaurisce il progetto divino
+- Identità dell’Occidente – L’ombra, il tramonto sono nel nome, sono anche il carattere della nostra cultura
+- Debito e colpa – Quando tutto è monetizzabile, il debito è peccato e il paradiso pareggio di bilancio nel libro contabile di Dio
+- Emozioni e passioni – Quando la comunicazione prevale sull’espressione
+- Il gioco degli scacchi – La trama della scacchiera come lo spazio dell’esistenza
+- Santi in paradiso – Virtù dei protettori, caratteri e vizi dei protetti
+- Arte civica – Le immagini del potere e il potere delle immagini, nel tempo del trionfo della visione
+- Poveri buoni e poveri cattivi
+- Cooperazione e denaro
+- Il potere e l’impero digitale – Il potere e la dimensione pubblica nell’epoca delle reti
+- L’istruzione, il lavoro, la scuola
+- Il pensiero
+- Il viaggio – Lontano da dove, diverso da chi
+- Le immagini del potere, il potere delle immagini
+- Buoni e cattivi – Quando i capitali non sono più vizi e i vizi non sono più quelli di una volta
+- Il diavolo, l’immagine del male
+- C’è ancora posto per l’utopia e per la rivoluzione?
+- Che cos’è la pop art?
+- Tra arte e filosofia, le avventure della verità
+- Fedeltà e tradimento nella vita amorosa
+- La vita in vetrina: moda, pubblicità, spettacolo
+- Filosofia dell’ignoranza – Quando conosciamo sentiamo che c’è altro da conoscere, ma come sappiamo che c’è altro se non lo conosciamo?
+- Paure e manie degli italiani
+- «L’ospite inquietante» – Identificare se stessi al tempo della scomparsa dei valori
+- La percezione del colore fra storia simbolica e innovazioni tecniche
+- Dall’originale all’orinale – Breve viaggio nell’arte a cavallo di due secoli
+- L’amore: vivere vite diverse con lo stesso partner o vivere la stessa vita con partner diversi?
+- Idolatria di oggi: dal volto di Dio ai selfie
+- Seduzione e dissolutezza del potere – Adulatori e cortigiane
+- Alla fine diventerai quello che tutti pensano tu sia
+- Il capro espiatorio: in amore, finanza, politica
+- È lecito sperare? Il bisogno di speranza fra ragione e fanatismo
+- La follia è dentro di noi, ad essa attingiamo nella creatività e nell’amore
+- Il sapere del sapore – Possibile filosofia del gusto
+- Essere al mondo – Sensibilità laica e sensibilità religiosa
+- Il saggio è tormentato dal sospetto di essere imbecille – L’imbecille è fiero di sé?
+- Il maschio selvatico – Femminilizzazione del maschio in Occidente
+- Lode del nulla e del silenzio
+- Amore e tradimento, approdi e naufragi nella relazione d’amore
+- Scienza e fede: la costola di Adamo
+- Emozioni e passioni – Quando la comunicazione prevale sull’espressione
+- L’etica del mercante e la cultura del Rinascimento
+- Il gioco degli scacchi – La trama della scacchiera come lo spazio dell’esistenza
+- Il pensiero: a cosa serve la filosofia?
+- Senza passato non c’è futuro – La fine della storia
+- Labirinto: il viaggio della vita
+- Libertà – Tra capitalismo e democrazia (rimandata per Covid)
 - Dante e l’economia, con la chiarezza della ragione e la bellezza della parola
-- LA FOLLIA DELL’AMBROGIANA
-- SIAMO TUTTI RICCHI? START UP E MITI DEL CAPITALE
-- IL GIGLIO ED IL FICO: CARATTERI DELLA SESSUALITA’ MEDIEVALE
-- I PRETI OPERAI TRA FEDE E CAPITALISMO
-- La Fede nella Scienza: modi di conoscenza di fronte all’esistere
-- IL MOSTRO DI FIRENZE, TRA ATROCITA’ E PERFIDIA
-- L’ORO IN BOCCA: I MITI DELLA PAROLA
-- IL CORPO E LA Medicina MODERNA: C’ERA UNA VOLTA IL MEDICO CONDOTTO
-- L’UOMO LIBERO E SOLO: SENZA SANTI, PARTITI, NOTAI, E TRA DISINTERMEDIAZIONE E CRIPTOVALUTE
-- BANCHE E DENARI LOCALI: ESISTONO ANCORA?
-- DEMOCRAZIA E IL DIRITTO DI UCCIDERE. LA PENA DI MORTE E LA FESTA DELLA TOSCANA
-- I SERIAL KILLER sono folli? STORIE DI PERSONE (STRA)ORDINARIAMENTE BANALI
-- IL PASSATO, Nostalgia di un futuro?
-- LA NUOVA ARTE E IL NUOVO CAPITALISMO: FRATELLI SIAMESI? ARTE E CAPITALISMO NEL CIBERSPAZIO
-- l’UOMO E L’ISTINTO dell’immortalità. tra pensiero E scienza, TRA ARTE e fede
-- IL DESTINO (a volte cambia la vita)
-- GEOPOLITICA DEL PRESENTE, TRA PASSATO E FUTURO DELLA STORIA
-- LA TENTAZIONE DEL MALE: UN VIAGGIO NEL BUIO
-- La moneta dell’eredità: spirituale o Patrimoniale?
-- il sangue DELL’UOMO: iconografia, pensiero e DNA
-- INTELLIGENZA ARTIFICIALE
-- L’ALDILA’
-- LA SCUOLA E L’ISTRUZIONE: L’ARMA PIU’ POTENTE DELL’UMANITA’
-- LA CLIT: PARLIAMO DI PIACERE. TRA SESSUALITA’, BENESSERE E SEX TOYS
-- IL CALCIO, STORIE E PASSIONI
-- PERCHE' I TASSI SALGONO E SCENDONO? L'ARTE DEL BANCHIERE CENTRALE
-- La scienza e l’uomo. le staminali tra vecchia e nuova frontiera per la cura della persona
-- IL CALCIO DEI PORTIERI. IL GOL DA UN’ALTRA PROSPETTIVA
-- UN VIAGGIO NEL DESIDERIO. COME CAMBIA LA SESSUALITÀ NEL CORSO DELLA VITA
-- LAVORO E GIUSTIZIA SOCIALE: Sono le facce della stessa moneta?
-- L’INIZIO (E IL CONCETTO DI...). Quando tutto comincia: la storia, l'amore, la filosofia, L’arte
-- MICHELANGELO E I MEDICI: ARTE E POTERE NEL RINASCIMENTO
-- LE CARTE DEI TAROCCHI. Una serata per persone intelligenti che non credono ai Tarocchi (ma forse dovrebbero)
+- La follia dell’Ambrogiana
+- Siamo tutti ricchi? Start up e miti del capitale
+- Il giglio e il fico: caratteri della sessualità medievale
+- I preti operai tra fede e capitalismo
+- La fede nella scienza: modi di conoscenza di fronte all’esistere
+- Il mostro di Firenze, tra atrocità e perfidia
+- L’oro in bocca: i miti della parola
+- Il corpo e la medicina moderna: c’era una volta il medico condotto
+- L’uomo libero e solo: senza santi, partiti, notai, e tra disintermediazione e criptovalute
+- Banche e denari locali: esistono ancora?
+- Democrazia e il diritto di uccidere – La pena di morte e la Festa della Toscana
+- I serial killer sono folli? Storie di persone (stra)ordinariamente banali
+- Il passato, nostalgia di un futuro?
+- La nuova arte e il nuovo capitalismo: fratelli siamesi? Arte e capitalismo nel ciberspazio
+- L’uomo e l’istinto dell’immortalità – Tra pensiero e scienza, tra arte e fede
+- Il destino (a volte cambia la vita)
+- Geopolitica del presente, tra passato e futuro della storia
+- La tentazione del male: un viaggio nel buio
+- La moneta dell’eredità: spirituale o patrimoniale?
+- Il sangue dell’uomo: iconografia, pensiero e DNA
+- Intelligenza artificiale
+- L’aldilà
+- La scuola e l’istruzione: l’arma più potente dell’umanità
+- La Clit: parliamo di piacere – Tra sessualità, benessere e sex toys
+- Il calcio, storie e passioni
+- Perché i tassi salgono e scendono? L’arte del banchiere centrale
+- La scienza e l’uomo – Le staminali tra vecchia e nuova frontiera per la cura della persona
+- Il calcio dei portieri – Il gol da un’altra prospettiva
+- Un viaggio nel desiderio – Come cambia la sessualità nel corso della vita
+- Lavoro e giustizia sociale: sono le facce della stessa moneta?
+- L’inizio (e il concetto di…) – Quando tutto comincia: la storia, l’amore, la filosofia, l’arte
+- Michelangelo e i Medici: arte e potere nel Rinascimento
+- Le carte dei tarocchi – Una serata per persone intelligenti che non credono ai tarocchi (ma forse dovrebbero)
 - Capitalismo e visioni del mondo nei territori
-- INTELLIGENZA ARTIFICIALE: PAURE O SPERANZE?
-- MONTELUPOFORTEDEIMARMI. QUANDO IL MARE BAGNA PITTORI E SCRITTORI
+- Intelligenza artificiale: paure o speranze?
+- MontelupoFortedeiMarmi – Quando il mare bagna pittori e scrittori
 
 </div>

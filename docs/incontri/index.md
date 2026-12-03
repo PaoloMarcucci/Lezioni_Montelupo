@@ -47,4 +47,4 @@ Tutti gli incontri in ordine cronologico, con i relatori e gli ospiti che sono i
 
 | Data | Incontro | Con | Luogo |
 |---|---|---|---|
-| 12 maggio 2026 | [Capitalismo e territori – L’economia e il sociale, dai territori al mondo](2026-05-12-capitalismo-e-territori/index.md) | Paolo Marcucci, Ugo Biggeri, Federica Paoletti, Simone Londi, Mario Mancini, Silva Cioni, Rossana | – |
+| 12 maggio 2026 | [Capitalismo e territori – L’economia e il sociale, dai territori al mondo](2026-05-12-capitalismo-e-territori/index.md) | Paolo Marcucci, Ugo Biggeri, Federica Paoletti, Simone Londi, Mario Mancini, Silva Cioni, Rossana | Circolo della Torre dei saperi |
